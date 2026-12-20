@@ -1,0 +1,151 @@
+// Validação local: node tests/kai-porah.cjs (Edge, ou BROWSER_PATH).
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const os=require('node:os');
+const http=require('node:http');
+const {spawn}=require('node:child_process');
+const root=path.resolve(__dirname,'..');
+const expected={
+  epigraph:'“Não se atreva a caçar na floresta sem antes fazer uma oferenda ao Caipora.” — Raposo Tavares Capitão do Mato',
+  paragraphs:[
+    'O jeito mais fácil de conseguir amizade de um kai’porah é oferecendo a eles o fumo que eles tanto veneram. Esses pequeninos seres mágicos, com cabelos vermelhos, normalmente usam roupas feitas de folhas e cascas de árvores, que os ajuda se camuflarem facilmente entre a vegetação, tornam-se quase invisíveis aos olhos dos outros. Eles tendem a ser pacíficos e amigáveis com os outros povos da floresta, tendo os Floratas como importante aliados.',
+    'Por sua natureza mágica, possuem habilidade natural em realizar truques de ilusão, que combinada com a capacidade de se camuflar na floresta, os torna excelentes exploradores. No entanto, eles também são facilmente manipulados por magias que afetem a mente.',
+    'Os Kai’porahs também possuem uma habilidade especial de se comunicar com animais, e por isso é comum fazerem amizades com esses seres silvestre, garantindo informações preciosas sobre ameaças que estejam perambulando por suas terras. Quando ameaçados, eles podem enganar seus perseguidores, criando armadilhas, atacando furtivamente em bandos, o encarando seus inimigos montados em javalis.',
+    'Os Kai’porahs são raros nos grandes centros urbanos de Pindorama, preferindo viver em pequenas aldeias escondidas na floresta silvestre, onde dividem tarefas e cuidam uns dos outros. Seu conhecimento da flora e fauna local permitem viver com facilidade nesses locais.'
+  ],
+  traits:[
+    ['Pequeno Enganador.','Seu tamanho é Pequeno (veja a página ##) e seu deslocamento é 6m. Você recebe +2 em Enganação e pode usar Destreza como atributo-chave de Atletismo (em vez de Força).'],
+    ['Seres da Mata.','Kai’porahs possuem +2 em testes de Furtividade em florestas e matas e têm visão na penumbra.'],
+    ['Magia Natural.','Você pode lançar duas das magias a seguir (atributo-chave Carisma): Criar Ilusão, Imagem Duplicata, Névoa e Amedrontar. Caso aprenda novamente uma dessas magias, seu custo diminui em –1 PM.'],
+    ['Empatia com Animais.','Você pode se compreender e se comunicar verbalmente com animais. Você pode usar Adestramento para mudar atitude e persuasão com animais (veja Diplomacia, na página ##). Caso receba esta habilidade novamente, recebe +2 em Adestramento.'],
+    ['Encantáveis.','Você sofre uma penalidade de -2 em testes de resistência de Vontade contra efeitos mágicos.']
+  ]
+};
+const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+(async()=>{
+  const artifacts=fs.mkdtempSync(path.join(os.tmpdir(),'pindorama-kai-qa-'));
+  const failures=[];
+  const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.ttf':'font/ttf'};
+  const server=http.createServer((req,res)=>{
+    if(req.url==='/favicon.ico'){res.writeHead(204).end();return;}
+    const requested=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));
+    if(!requested.startsWith(root+path.sep)){res.writeHead(403).end();return;}
+    fs.readFile(requested,(error,body)=>{if(error){failures.push(req.url);res.writeHead(404).end();return;}res.writeHead(200,{'Content-Type':types[path.extname(requested)]||'application/octet-stream'});res.end(body);});
+  });
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  const base='http://127.0.0.1:'+server.address().port;
+  const browser=spawn(process.env.BROWSER_PATH||'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',[
+    '--headless','--disable-gpu','--no-sandbox','--remote-debugging-port=0','--user-data-dir='+path.join(artifacts,'profile'),'about:blank'
+  ],{stdio:'ignore'});
+  let socket;
+  try{
+    let debugPort;
+    for(let i=0;i<80;i++){try{debugPort=fs.readFileSync(path.join(artifacts,'profile','DevToolsActivePort'),'utf8').split('\n')[0];break;}catch{await delay(100);}}
+    assert.ok(debugPort,'O navegador deve iniciar');
+    let tab;
+    for(let i=0;i<40;i++){tab=(await(await fetch('http://127.0.0.1:'+debugPort+'/json')).json()).find(t=>t.type==='page');if(tab)break;await delay(100);}
+    socket=new WebSocket(tab.webSocketDebuggerUrl);
+    await new Promise((resolve,reject)=>{socket.onopen=resolve;socket.onerror=reject;});
+    let serial=0;const pending=new Map(),runtimeErrors=[];
+    socket.onmessage=event=>{const message=JSON.parse(event.data);if(message.method==='Runtime.exceptionThrown')runtimeErrors.push(message.params.exceptionDetails);if(pending.has(message.id)){const promise=pending.get(message.id);pending.delete(message.id);message.error?promise.reject(message.error):promise.resolve(message.result);}};
+    const command=(method,params={})=>new Promise((resolve,reject)=>{const id=++serial;pending.set(id,{resolve,reject});socket.send(JSON.stringify({id,method,params}));});
+    const evaluate=async expression=>{const result=await command('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});assert.ok(!result.exceptionDetails,JSON.stringify(result.exceptionDetails));return result.result.value;};
+    await command('Page.enable');await command('Runtime.enable');
+    await command('Network.enable');await command('Network.setCacheDisabled',{cacheDisabled:true});
+    const navigate=async file=>{await command('Page.navigate',{url:base+'/'+file});for(let i=0;i<60;i++){if(await evaluate(`document.readyState==='complete' && !!document.querySelector('.ancestry-floating')`))return;await delay(100);}throw Error('Tempo excedido: '+file);};
+    const press=async(x,y,touch)=>{
+      if(touch){
+        await command('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});
+        await command('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+      }else{
+        await command('Input.dispatchMouseEvent',{type:'mousePressed',x,y,button:'left',clickCount:1});
+        await command('Input.dispatchMouseEvent',{type:'mouseReleased',x,y,button:'left',clickCount:1});
+      }
+      await delay(50);
+    };
+    for(const width of [1440,820,390,320]){
+      await command('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<600});
+      await command('Emulation.setTouchEmulationEnabled',{enabled:width<600});
+      await navigate('kai-porah.html');
+      await evaluate(`document.fonts.ready`);
+      assert.equal(await evaluate(`document.fonts.check('700 30px "Pindorama Titles"')`),true,'Fonte decorativa carregada');
+      assert.equal(await evaluate(`(()=>{const h=document.querySelector('.ancestry-heading h1').getBoundingClientRect(),r=document.querySelector('.ancestry-heading').getBoundingClientRect();return h.right<=r.right+1&&h.bottom<=r.bottom;})()`),true,'Nome cabe no título');
+      assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open`),false,'Índice fechado ao entrar');
+      assert.equal(await evaluate(`document.querySelectorAll('.sidebar, [data-ancestry-list]').length`),0,'Sem quadro fixo');
+      assert.deepEqual(await evaluate(`(()=>{const text=node=>node.textContent.replace(/\\s+/g,' ').trim();return {epigraph:text(document.querySelector('#epigraph')),paragraphs:[...document.querySelectorAll('#story p')].map(text),traits:[...document.querySelectorAll('.trait')].map(t=>[text(t.querySelector('h3')),text(t.querySelector('p'))])};})()`),expected,'Conteúdo integral');
+      const layout=await evaluate(`(()=>{const img=document.querySelector('.characters img'),r=img.getBoundingClientRect(),canvas=document.createElement('canvas');canvas.width=canvas.height=1;const ctx=canvas.getContext('2d');ctx.drawImage(img,0,0);return {title:document.querySelector('h1').textContent,loaded:img.complete&&img.naturalWidth>0,ratio:r.width/r.height,naturalRatio:img.naturalWidth/img.naturalHeight,alpha:ctx.getImageData(0,0,1,1).data[3],overflow:document.documentElement.scrollWidth>innerWidth,float:getComputedStyle(img.parentElement).float,selected:[...document.querySelectorAll('[aria-current=page]')].map(a=>a.textContent),icons:document.querySelectorAll('.kai-medallion use').length};})()`);
+      assert.equal(layout.title,'Kai’porah');assert.ok(layout.loaded);assert.equal(layout.alpha,0);assert.ok(Math.abs(layout.ratio-layout.naturalRatio)<0.01);assert.equal(layout.overflow,false);assert.equal(layout.float,width<=600?'none':'right');assert.deepEqual(layout.selected,['Kai’porah']);assert.equal(layout.icons,5);
+      assert.equal(await evaluate(`(()=>{const image=document.querySelector('.characters img').getBoundingClientRect();for(const paragraph of document.querySelectorAll('#story p')){const range=document.createRange();range.selectNodeContents(paragraph);for(const line of range.getClientRects()){if(line.top<image.bottom&&line.bottom>image.top&&line.left<image.right&&line.right>image.left)return true;}}return false;})()`),false,'Texto sem sobreposição com a ilustração');
+      await evaluate(`document.querySelector('.ancestry-floating').focus();document.querySelector('.ancestry-floating').click()`);
+      assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open`),true);
+      assert.equal(await evaluate(`getComputedStyle(document.querySelector('#ancestry-dialog')).backgroundImage`),'none');
+      await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
+      await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
+      assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open`),false);
+      assert.equal(await evaluate(`document.activeElement.classList.contains('ancestry-floating')`),true);
+      await evaluate(`document.querySelector('.ancestry-open').click()`);
+      const inside=await evaluate(`(()=>{const r=document.querySelector('#ancestry-dialog').getBoundingClientRect();return {x:r.left+6,y:r.top+6};})()`);
+      await press(inside.x,inside.y,width<600);
+      assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open`),true,'Toque dentro mantém a janela');
+      await press(2,2,width<600);
+      assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open`),false,'Clique/toque fora fecha a janela');
+      await evaluate(`document.querySelector('#search-open').click();document.querySelector('#search-input').value='encantaveis';document.querySelector('#search-input').dispatchEvent(new Event('input'));`);
+      assert.equal(await evaluate(`document.querySelector('#search-results a').getAttribute('href')`),'#traco-5');
+      await evaluate(`document.querySelector('#search-results a').click()`);
+      assert.equal(await evaluate(`document.querySelector('#search-dialog').open`),false);
+      assert.equal(await evaluate(`location.hash`),'#traco-5');
+      await evaluate(`scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'})`);
+      await delay(150);
+      await evaluate(`Promise.all([...document.images].map(image=>image.decode()))`);
+      assert.equal(await evaluate(`[...document.images].every(image=>image.complete&&image.naturalWidth>0)`),true,'Todas as imagens carregadas');
+      await evaluate(`scrollTo({top:0,behavior:'instant'})`);
+      const metrics=await command('Page.getLayoutMetrics');
+      const shot=await command('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{x:0,y:0,width,height:Math.ceil(metrics.cssContentSize.height),scale:1}});
+      fs.writeFileSync(path.join(artifacts,'kai-'+width+'.png'),Buffer.from(shot.data,'base64'));
+      console.log('PASS conteúdo, layout, índice inicialmente fechado, toque dentro/fora, Esc e pesquisa:',width+'px');
+    }
+    for(const page of ['index.html','mundo.html']){
+      await navigate(page);
+      if(page==='index.html'){
+        await evaluate(`document.fonts.ready`);
+        assert.equal(await evaluate(`document.fonts.check('700 30px "Pindorama Titles"')`),true,'Mesma fonte nos Floratas');
+        const clip=await evaluate(`(()=>{const r=document.querySelector('.ancestry-heading').getBoundingClientRect();return {x:r.x,y:r.y+scrollY,width:r.width,height:r.height};})()`);
+        const image=await command('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{...clip,scale:1}});
+        fs.writeFileSync(path.join(artifacts,'floratas-heading-320.png'),Buffer.from(image.data,'base64'));
+      }
+      if(page==='index.html')assert.equal(await evaluate(`JSON.stringify([...document.querySelectorAll('#story p')].map(p=>p.textContent))===JSON.stringify(FLORATAS.paragraphs)`),true,'Floratas preservados');
+      await evaluate(`document.querySelector('.ancestry-open').click()`);
+      assert.equal(await evaluate(`document.querySelector('#ancestry-index a[href^="kai-porah.html"]').textContent`),'Kai’porah');
+      await evaluate(`document.querySelector('#ancestry-index a[href^="kai-porah.html"]').click()`);
+      for(let i=0;i<40;i++){if(await evaluate(`location.pathname.endsWith('/kai-porah.html') && document.readyState==='complete'`))break;await delay(100);}
+      assert.equal(await evaluate(`document.querySelector('h1').textContent`),'Kai’porah');
+      assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open || !!document.querySelector('.sidebar')`),false,'Chegada sem quadro aberto');
+      console.log('PASS navegação para Kai’porah a partir de',page);
+    }
+    const optimized=JSON.parse(fs.readFileSync(path.join(root,'scripts/image-optimization.json'),'utf8'));
+    const variants=new Map(optimized.flatMap(entry=>entry.variants.map(variant=>[variant.file,entry])));
+    const variantDimensions=new Map(optimized.flatMap(entry=>entry.variants.map(variant=>[variant.file,variant])));
+    for(const [width,dpr] of [[1440,1],[390,1],[390,2]])for(const page of ['index.html','kai-porah.html','mundo.html']){
+      await command('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:dpr,mobile:width<600});
+      await navigate(page);
+      await evaluate(`document.fonts.ready`);
+      await evaluate(`(async()=>{for(const image of document.images){image.scrollIntoView({behavior:'instant'});await new Promise(resolve=>setTimeout(resolve,80));await image.decode();}scrollTo({top:0,behavior:'instant'});})()`);
+      const resources=await evaluate(`[...new Set(performance.getEntriesByType('resource').map(entry=>new URL(entry.name).pathname.slice(1)).filter(name=>/\.(png|webp)$/.test(name)))]`);
+      assert.ok(resources.length>2);
+      assert.equal(resources.some(name=>name.endsWith('.png')||name.endsWith('.opt.webp')),false,'Sem download dos arquivos antigos');
+      assert.equal(await evaluate(`document.documentElement.scrollWidth>innerWidth`),false,'Sem rolagem horizontal');
+      const images=await evaluate(`[...document.images].map(image=>({src:new URL(image.currentSrc).pathname.slice(1),width:image.getBoundingClientRect().width,height:image.getBoundingClientRect().height,naturalWidth:image.naturalWidth,naturalHeight:image.naturalHeight}))`);
+      for(const image of images){const source=variantDimensions.get(image.src)||{width:image.naturalWidth,height:image.naturalHeight};assert.ok(image.naturalWidth>0);assert.ok(Math.abs(image.width/image.height-source.width/source.height)<.01,'Proporção mantida: '+JSON.stringify(image));}
+      if(width===390&&dpr===1)assert.ok(images.filter(image=>variants.has(image.src)).every(image=>image.src.endsWith('.small.webp')),'Celular usa variantes menores');
+      const bytes=resources.reduce((sum,file)=>sum+fs.statSync(path.join(root,file)).size,0);
+      const before=resources.reduce((sum,file)=>sum+(variants.get(file)?.beforeBytes||fs.statSync(path.join(root,file)).size),0);
+      assert.ok(bytes<before,'Menor peso total das imagens');
+      console.log('PASS imagens responsivas, carregamento e proporção:',page,width+'px @'+dpr+'x',Math.round(before/1024)+' -> '+Math.round(bytes/1024)+' KB');
+    }
+    const svg=fs.readFileSync(path.join(root,'assets/ancestralidades/kai-porah/tracos.svg'),'utf8');
+    for(const id of ['astucia','mata','magia','animais','encanto'])assert.ok(svg.includes('id="'+id+'"'));
+    assert.deepEqual(failures,[],'Recursos sem erro HTTP');assert.deepEqual(runtimeErrors,[],'JavaScript sem exceções');
+    console.log('PASS cinco símbolos SVG, recursos HTTP e JavaScript; capturas em '+artifacts);
+  }finally{if(socket)socket.close();browser.kill();await new Promise(resolve=>server.close(resolve));}
+})().catch(error=>{console.error(error);process.exitCode=1;});

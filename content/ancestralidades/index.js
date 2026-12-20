@@ -15,3 +15,9 @@ window.ANCESTRALIDADES = [
   "Tupiniquins",
   "Unhabá"
 ];
+
+// Adicione os links das ancestralidades quando estiverem prontas.
+window.ANCESTRALIDADE_LINKS = {
+  'Floratas': 'index.html#floratas',
+  'Kai’porah': 'kai-porah.html#kai-porah'
+};

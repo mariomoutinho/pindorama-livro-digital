@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 76">
+  <defs>
+    <g id="ring" fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="38" cy="38" r="31"/>
+      <circle cx="38" cy="38" r="27" stroke-dasharray="2 4"/>
+    </g>
+  </defs>
+  <symbol id="astucia" viewBox="0 0 76 76">
+    <use href="#ring"/>
+    <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19 28q10 5 19 0 9 5 19 0l-3 18q-6 12-16 7-10 5-16-7z"/>
+      <path d="M25 36q5-3 9 1m8 0q4-4 9-1M31 45q7 7 14 0"/>
+    </g>
+  </symbol>
+  <symbol id="mata" viewBox="0 0 76 76">
+    <use href="#ring"/>
+    <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M38 57V25m0 20C19 47 19 33 21 24c11 0 18 7 17 17m0-6c-2-12 5-18 15-18 4 15-3 23-15 23m0 11c3-12 11-16 19-13-1 14-10 19-19 16M26 31l12 14m10-20-10 13m12 7-12 9"/>
+    </g>
+  </symbol>
+  <symbol id="magia" viewBox="0 0 76 76">
+    <use href="#ring"/>
+    <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+      <path d="M39 38c-6-6-12 4-5 8 11 7 21-7 13-17-13-16-35 0-26 17 8 17 33 14 36-6M48 18v8m-4-4h8M22 21v6m-3-3h6"/>
+    </g>
+  </symbol>
+  <symbol id="animais" viewBox="0 0 76 76">
+    <use href="#ring"/>
+    <g fill="currentColor">
+      <ellipse cx="23" cy="32" rx="4" ry="6" transform="rotate(-25 23 32)"/>
+      <ellipse cx="33" cy="25" rx="4" ry="6"/>
+      <ellipse cx="44" cy="25" rx="4" ry="6"/>
+      <ellipse cx="54" cy="32" rx="4" ry="6" transform="rotate(25 54 32)"/>
+      <path d="M26 45c3-2 5-10 12-10s9 8 12 10c7 9-1 14-7 10-4-2-6-2-10 0-6 4-14-1-7-10z"/>
+    </g>
+  </symbol>
+  <symbol id="encanto" viewBox="0 0 76 76">
+    <use href="#ring"/>
+    <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M28 57v-9c-5-3-8-8-8-14a17 17 0 0 1 34-1l4 9h-6v8H41v7M36 33c5-5 12 1 8 6-5 7-16 0-12-8 4-10 20-5 19 5M57 19v8m-4-4h8"/>
+    </g>
+  </symbol>
+</svg>

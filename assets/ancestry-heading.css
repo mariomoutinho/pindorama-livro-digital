@@ -1,0 +1,44 @@
+@font-face{
+  font-family:'Pindorama Titles';
+  src:url('fonts/CinzelDecorative-Bold.ttf') format('truetype');
+  font-weight:700;
+  font-style:normal;
+  font-display:swap;
+}
+
+/* Título comum: nome em HTML e galho da arte original dos Floratas. */
+.ancestry-heading{
+  position:relative;
+  isolation:isolate;
+  container-type:inline-size;
+  width:min(100%,720px);
+  aspect-ratio:3 / 1;
+  margin:0 0 20px;
+}
+.ancestry-heading::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:url('ancestralidades/floratas/titulo-ilustrado.screen.webp') center / contain no-repeat;
+  /* Preserva as flores e o galho, ocultando o nome incorporado à imagem. */
+  clip-path:polygon(0 0,34% 0,34% 55%,100% 55%,100% 100%,0 100%);
+  pointer-events:none;
+}
+.ancestry-heading h1{
+  position:absolute;
+  left:35%;
+  top:15%;
+  max-width:65%;
+  margin:0;
+  color:#702a21;
+  font-family:'Pindorama Titles',Georgia,serif;
+  font-weight:700;
+  font-size:clamp(22px,10cqw,72px);
+  line-height:1.15;
+  letter-spacing:-.045em;
+  white-space:nowrap;
+  text-shadow:1px 1px 0 #dfb361,2px 2px 0 #54231b;
+}
+@media(max-width:600px){.ancestry-heading{margin-bottom:14px}}
+
+@media(max-width:600px){.ancestry-heading::before{background-image:url('ancestralidades/floratas/titulo-ilustrado.small.webp')}}

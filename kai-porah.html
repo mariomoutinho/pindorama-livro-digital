@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Kai’porah — ancestralidade de Pindorama RPG.">
+  <meta name="theme-color" content="#263521">
+  <title>Kai’porah | Pindorama RPG</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/ancestry-heading.css">
+  <link rel="stylesheet" href="assets/kai-porah.css">
+  <script src="content/ancestralidades/index.js" defer></script>
+  <script src="assets/navigation.js" defer></script>
+  <script src="assets/kai-porah.js" defer></script>
+  <link rel="preload" as="image" href="assets/ancestralidades/floratas/floresta.small.webp" media="(max-width:600px)"
+    fetchpriority="high">
+  <link rel="preload" as="image" href="assets/ancestralidades/floratas/floresta.screen.webp" media="(min-width:601px)"
+    fetchpriority="high">
+</head>
+
+<body class="kaiporah-page" data-ancestry="Kai’porah">
+  <a class="skip" href="#kai-porah">Ir para o conteúdo</a>
+  <div class="book" id="inicio">
+    <header class="masthead">
+      <div class="brand"><img src="assets/marca.webp" alt=""><span>PINDORAMA<small>RPG DE FANTASIA
+            BRASILEIRA</small></span></div>
+    </header>
+    <nav class="topbar" aria-label="Navegação principal">
+      <a href="index.html#inicio">Início</a>
+      <div class="world-menu"><a href="mundo.html">O Mundo</a><button class="world-toggle" type="button"
+          aria-label="Abrir submenu O Mundo" aria-expanded="false" aria-controls="world-submenu">▾</button>
+        <div class="world-submenu" id="world-submenu"><a href="mundo.html">Uma breve história de Pindorama</a></div>
+      </div>
+      <button class="ancestry-open active" type="button" aria-haspopup="dialog">Ancestralidades &#9662;</button>
+      <a href="#tracos">Traços Ancestrais</a>
+      <button id="search-open" type="button" aria-label="Pesquisar no livro">⌕</button>
+    </nav>
+    <div class="page">
+      <img decoding="async" width="1500" height="500"
+        srcset="assets/ancestralidades/floratas/moldura-superior.small.webp 800w, assets/ancestralidades/floratas/moldura-superior.screen.webp 1500w"
+        sizes="(max-width:1500px) 100vw, 1500px" class="top-ornament"
+        src="assets/ancestralidades/floratas/moldura-superior.screen.webp" alt="">
+      <div class="layout">
+        <main id="kai-porah">
+          <header class="ancestry-heading">
+            <h1>Kai’porah</h1>
+          </header>
+          <p class="epigraph" id="epigraph"><em>“Não se atreva a caçar na floresta sem antes fazer uma oferenda ao
+              Caipora.”</em> — Raposo Tavares Capitão do Mato</p>
+          <div class="story-layout">
+            <figure class="characters"><img decoding="async"
+                srcset="assets/ancestralidades/kai-porah/kai-porah-grupo.small.webp 640w, assets/ancestralidades/kai-porah/kai-porah-grupo.screen.webp 1000w"
+                sizes="(max-width:600px) calc(100vw - 28px), (max-width:1200px) 43vw, 470px"
+                src="assets/ancestralidades/kai-porah/kai-porah-grupo.screen.webp" width="1393" height="1129"
+                alt="Dois Kai’porah de cabelos vermelhos e orelhas pontudas, com roupas de folhas; um está agachado e o outro em pé.">
+            </figure>
+            <div class="story" id="story">
+              <p>O jeito mais fácil de conseguir amizade de um kai’porah é oferecendo a eles o fumo que eles tanto
+                veneram. Esses pequeninos seres mágicos, com cabelos vermelhos, normalmente usam roupas feitas de folhas
+                e cascas de árvores, que os ajuda se camuflarem facilmente entre a vegetação, tornam-se quase invisíveis
+                aos olhos dos outros. Eles tendem a ser pacíficos e amigáveis com os outros povos da floresta, tendo os
+                Floratas como importante aliados.</p>
+              <p>Por sua natureza mágica, possuem habilidade natural em realizar truques de ilusão, que combinada com a
+                capacidade de se camuflar na floresta, os torna excelentes exploradores. No entanto, eles também são
+                facilmente manipulados por magias que afetem a mente.</p>
+              <p>Os Kai’porahs também possuem uma habilidade especial de se comunicar com animais, e por isso é comum
+                fazerem amizades com esses seres silvestre, garantindo informações preciosas sobre ameaças que estejam
+                perambulando por suas terras. Quando ameaçados, eles podem enganar seus perseguidores, criando
+                armadilhas, atacando furtivamente em bandos, o encarando seus inimigos montados em javalis.</p>
+              <p>Os Kai’porahs são raros nos grandes centros urbanos de Pindorama, preferindo viver em pequenas aldeias
+                escondidas na floresta silvestre, onde dividem tarefas e cuidam uns dos outros. Seu conhecimento da
+                flora e fauna local permitem viver com facilidade nesses locais.</p>
+            </div>
+          </div>
+          <section class="traits" id="tracos" aria-labelledby="traits-title">
+            <h2 id="traits-title">Traços Ancestrais</h2>
+            <div id="traits-list">
+              <article class="trait" id="traco-1">
+                <svg class="medallion kai-medallion" aria-hidden="true" viewBox="0 0 76 76">
+                  <use href="assets/ancestralidades/kai-porah/tracos.svg#astucia"></use>
+                </svg>
+                <div>
+                  <h3>Pequeno Enganador.</h3>
+                  <p>Seu tamanho é Pequeno (veja a página ##) e seu deslocamento é 6m. Você recebe +2 em Enganação e
+                    pode usar Destreza como atributo-chave de Atletismo (em vez de Força).</p>
+                </div>
+              </article>
+              <article class="trait" id="traco-2">
+                <svg class="medallion kai-medallion" aria-hidden="true" viewBox="0 0 76 76">
+                  <use href="assets/ancestralidades/kai-porah/tracos.svg#mata"></use>
+                </svg>
+                <div>
+                  <h3>Seres da Mata.</h3>
+                  <p>Kai’porahs possuem +2 em testes de Furtividade em florestas e matas e têm visão na penumbra.</p>
+                </div>
+              </article>
+              <article class="trait" id="traco-3">
+                <svg class="medallion kai-medallion" aria-hidden="true" viewBox="0 0 76 76">
+                  <use href="assets/ancestralidades/kai-porah/tracos.svg#magia"></use>
+                </svg>
+                <div>
+                  <h3>Magia Natural.</h3>
+                  <p>Você pode lançar duas das magias a seguir (atributo-chave Carisma): <em>Criar Ilusão, Imagem
+                      Duplicata, Névoa e Amedrontar.</em> Caso aprenda novamente uma dessas magias, seu custo diminui em
+                    –1 PM.</p>
+                </div>
+              </article>
+              <article class="trait" id="traco-4">
+                <svg class="medallion kai-medallion" aria-hidden="true" viewBox="0 0 76 76">
+                  <use href="assets/ancestralidades/kai-porah/tracos.svg#animais"></use>
+                </svg>
+                <div>
+                  <h3>Empatia com Animais.</h3>
+                  <p>Você pode se compreender e se comunicar verbalmente com animais. Você pode usar Adestramento para
+                    mudar atitude e persuasão com animais (veja Diplomacia, na página ##). Caso receba esta habilidade
+                    novamente, recebe +2 em Adestramento.</p>
+                </div>
+              </article>
+              <article class="trait" id="traco-5">
+                <svg class="medallion kai-medallion" aria-hidden="true" viewBox="0 0 76 76">
+                  <use href="assets/ancestralidades/kai-porah/tracos.svg#encanto"></use>
+                </svg>
+                <div>
+                  <h3>Encantáveis.</h3>
+                  <p>Você sofre uma penalidade de -2 em testes de resistência de Vontade contra efeitos mágicos.</p>
+                </div>
+              </article>
+            </div>
+          </section>
+        </main>
+      </div>
+      <img decoding="async" width="1500" height="500"
+        srcset="assets/ancestralidades/floratas/vegetacao-inferior.small.webp 800w, assets/ancestralidades/floratas/vegetacao-inferior.screen.webp 1500w"
+        sizes="(max-width:1500px) 100vw, 1500px" loading="lazy" class="bottom-ornament"
+        src="assets/ancestralidades/floratas/vegetacao-inferior.screen.webp" alt="">
+    </div>
+    <footer>Pindorama RPG · Livro digital em desenvolvimento</footer>
+  </div>
+  <dialog id="ancestry-dialog" aria-labelledby="ancestry-title">
+    <div class="dialog-top">
+      <h2 id="ancestry-title">Povos de Pindorama</h2><button type="button" class="ancestry-close"
+        aria-label="Fechar">×</button>
+    </div>
+    <p>Escolha uma ancestralidade:</p>
+    <ul id="ancestry-index"></ul>
+  </dialog>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-top">
+      <h2 id="search-title">Pesquisar no livro</h2><button type="button" data-close aria-label="Fechar">×</button>
+    </div><label for="search-input">O que você procura?</label><input id="search-input" type="search"
+      autocomplete="off">
+    <div id="search-results" aria-live="polite"></div>
+  </dialog>
+</body>
+
+</html>

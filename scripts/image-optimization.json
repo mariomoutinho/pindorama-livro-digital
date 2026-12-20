@@ -1,0 +1,224 @@
+[
+  {
+    "original": "assets/ancestralidades/floratas/floresta.png",
+    "before": "assets/ancestralidades/floratas/floresta.opt.webp",
+    "beforeBytes": 228482,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/floratas/floresta.screen.webp",
+        "width": 1440,
+        "height": 480,
+        "bytes": 184652
+      },
+      {
+        "file": "assets/ancestralidades/floratas/floresta.small.webp",
+        "width": 768,
+        "height": 256,
+        "bytes": 58592
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/floratas/moldura-superior.png",
+    "before": "assets/ancestralidades/floratas/moldura-superior.opt.webp",
+    "beforeBytes": 219694,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/floratas/moldura-superior.screen.webp",
+        "width": 1500,
+        "height": 500,
+        "bytes": 199820
+      },
+      {
+        "file": "assets/ancestralidades/floratas/moldura-superior.small.webp",
+        "width": 800,
+        "height": 267,
+        "bytes": 66856
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/floratas/vegetacao-inferior.png",
+    "before": "assets/ancestralidades/floratas/vegetacao-inferior.opt.webp",
+    "beforeBytes": 213390,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/floratas/vegetacao-inferior.screen.webp",
+        "width": 1500,
+        "height": 500,
+        "bytes": 195080
+      },
+      {
+        "file": "assets/ancestralidades/floratas/vegetacao-inferior.small.webp",
+        "width": 800,
+        "height": 267,
+        "bytes": 64420
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/floratas/titulo-ilustrado.png",
+    "before": "assets/ancestralidades/floratas/titulo-ilustrado.opt.webp",
+    "beforeBytes": 156664,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/floratas/titulo-ilustrado.screen.webp",
+        "width": 1200,
+        "height": 400,
+        "bytes": 151264
+      },
+      {
+        "file": "assets/ancestralidades/floratas/titulo-ilustrado.small.webp",
+        "width": 720,
+        "height": 240,
+        "bytes": 64634
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/floratas/personagens.png",
+    "before": "assets/ancestralidades/floratas/personagens.opt.webp",
+    "beforeBytes": 633660,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/floratas/personagens.screen.webp",
+        "width": 1000,
+        "height": 1250,
+        "bytes": 538042
+      },
+      {
+        "file": "assets/ancestralidades/floratas/personagens.small.webp",
+        "width": 640,
+        "height": 800,
+        "bytes": 274820
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/floratas/medalhoes.png",
+    "before": "assets/ancestralidades/floratas/medalhoes.opt.webp",
+    "beforeBytes": 203660,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/floratas/medalhoes.screen.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 41134
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/kai-porah/kai-porah-grupo.png",
+    "before": "assets/ancestralidades/kai-porah/kai-porah-grupo.png",
+    "beforeBytes": 1733042,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/kai-porah/kai-porah-grupo.screen.webp",
+        "width": 1000,
+        "height": 810,
+        "bytes": 193390
+      },
+      {
+        "file": "assets/ancestralidades/kai-porah/kai-porah-grupo.small.webp",
+        "width": 640,
+        "height": 519,
+        "bytes": 91970
+      }
+    ]
+  },
+  {
+    "original": "assets/images/mundo/historia/era-da-criacao/aldeia-suspensa.png",
+    "before": "assets/images/mundo/historia/era-da-criacao/aldeia-suspensa.opt.webp",
+    "beforeBytes": 301494,
+    "variants": [
+      {
+        "file": "assets/images/mundo/historia/era-da-criacao/aldeia-suspensa.screen.webp",
+        "width": 1600,
+        "height": 533,
+        "bytes": 251440
+      },
+      {
+        "file": "assets/images/mundo/historia/era-da-criacao/aldeia-suspensa.small.webp",
+        "width": 800,
+        "height": 267,
+        "bytes": 73030
+      }
+    ]
+  },
+  {
+    "original": "assets/images/mundo/historia/era-da-criacao/quatro-ventos.png",
+    "before": "assets/images/mundo/historia/era-da-criacao/quatro-ventos.opt.webp",
+    "beforeBytes": 206812,
+    "variants": [
+      {
+        "file": "assets/images/mundo/historia/era-da-criacao/quatro-ventos.screen.webp",
+        "width": 720,
+        "height": 720,
+        "bytes": 191606
+      },
+      {
+        "file": "assets/images/mundo/historia/era-da-criacao/quatro-ventos.small.webp",
+        "width": 360,
+        "height": 360,
+        "bytes": 59350
+      }
+    ]
+  },
+  {
+    "original": "assets/images/mundo/historia/era-da-criacao/espiritos-dos-ventos.png",
+    "before": "assets/images/mundo/historia/era-da-criacao/espiritos-dos-ventos.opt.webp",
+    "beforeBytes": 286706,
+    "variants": [
+      {
+        "file": "assets/images/mundo/historia/era-da-criacao/espiritos-dos-ventos.screen.webp",
+        "width": 1200,
+        "height": 600,
+        "bytes": 286706
+      },
+      {
+        "file": "assets/images/mundo/historia/era-da-criacao/espiritos-dos-ventos.small.webp",
+        "width": 800,
+        "height": 400,
+        "bytes": 119360
+      }
+    ]
+  },
+  {
+    "original": "assets/images/mundo/historia/era-da-criacao/tupa-nango-anhum.png",
+    "before": "assets/images/mundo/historia/era-da-criacao/tupa-nango-anhum.opt.webp",
+    "beforeBytes": 325390,
+    "variants": [
+      {
+        "file": "assets/images/mundo/historia/era-da-criacao/tupa-nango-anhum.screen.webp",
+        "width": 720,
+        "height": 960,
+        "bytes": 246968
+      },
+      {
+        "file": "assets/images/mundo/historia/era-da-criacao/tupa-nango-anhum.small.webp",
+        "width": 360,
+        "height": 480,
+        "bytes": 78712
+      }
+    ]
+  },
+  {
+    "original": "assets/images/mundo/historia/era-da-criacao/exu-lua-de-fogo.png",
+    "before": "assets/images/mundo/historia/era-da-criacao/exu-lua-de-fogo.opt.webp",
+    "beforeBytes": 222582,
+    "variants": [
+      {
+        "file": "assets/images/mundo/historia/era-da-criacao/exu-lua-de-fogo.screen.webp",
+        "width": 720,
+        "height": 480,
+        "bytes": 115062
+      },
+      {
+        "file": "assets/images/mundo/historia/era-da-criacao/exu-lua-de-fogo.small.webp",
+        "width": 400,
+        "height": 267,
+        "bytes": 49090
+      }
+    ]
+  }
+]

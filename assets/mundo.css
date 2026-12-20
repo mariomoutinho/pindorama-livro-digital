@@ -2,8 +2,8 @@
 .world-sidebar .toc-subsection a{font-size:15px;padding-left:24px;line-height:1.3}.chapter-section{display:flow-root}.chapter-section h3{color:#702a21;font-size:27px;font-weight:normal;border-bottom:1px solid #b2986c;padding-bottom:10px;margin:10px 0 20px}.chapter-section .era-subtitle{font-style:italic;color:#705b3d;font-size:18px}.chapter-section+.chapter-section{margin-top:42px}.narrative-art{margin:20px 0 28px}.narrative-art.side{float:right;width:min(40%,280px);aspect-ratio:3/4;margin:8px 0 18px 24px}.narrative-art.side.left{float:left;margin:8px 24px 18px 0}.narrative-art.square{float:right;width:min(36%,240px);aspect-ratio:1;margin:8px 0 18px 24px}.narrative-art.wide{clear:both;width:100%;aspect-ratio:2/1}.chapter-section:not(:first-child) p:first-of-type:first-letter{float:none;font-size:inherit;line-height:inherit;margin:0;color:inherit}@media(max-width:600px){.narrative-art.side,.narrative-art.side.left,.narrative-art.square{float:none;width:min(75%,300px);margin:20px auto}.chapter-section h3{font-size:24px}}
 .narration-controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:8px 0 26px}.narration-controls button{border:1px solid #a98550;border-radius:4px;padding:10px 15px;background:#526139;color:#fff0cd;font-weight:bold}.narration-controls button:hover{background:#374a2d}.narration-controls .narration-stop{background:#f0dfbb;color:#672b21}.narration-controls button:disabled{opacity:.6;cursor:not-allowed}.narration-status{font-size:14px;color:#68553a}
 /* Pergaminho contínuo: textura suave e sombras apenas nas bordas verticais. */
-.world-page .world-paper{background-color:#ead2a3;background-image:linear-gradient(to right,rgba(104,66,27,.30),rgba(144,99,48,.08) 5%,transparent 11%,transparent 89%,rgba(144,99,48,.08) 95%,rgba(104,66,27,.30)),url('pergaminho.webp');background-size:100% 100%,512px 512px;background-repeat:no-repeat,repeat}
-.world-page .world-paper{background-image:linear-gradient(to right,rgba(104,66,27,.30),rgba(144,99,48,.08) 5%,transparent 11%,transparent 89%,rgba(144,99,48,.08) 95%,rgba(104,66,27,.30)),url('pergaminho-continuo.svg');background-size:100% 100%,256px 256px}
+
+
 .opening-image{padding:0;overflow:hidden;border:1px solid #a9824e;box-shadow:0 3px 10px #60411e44}.opening-image img{display:block;width:100%;height:auto}
 /* Alinha título, ilustração e leitura em uma mesma coluna editorial. */
 .world-content{max-width:760px;width:100%}
@@ -12,3 +12,32 @@
 .wind-cross-figure{clear:both;display:flex;justify-content:center;align-items:center;margin:2.5rem 0 2.75rem;padding:0;background:transparent;border:0;box-shadow:none}
 .wind-cross-image{display:block;width:100%;max-width:clamp(220px,32vw,320px);height:auto;background:transparent;border:0;box-shadow:none;object-fit:contain}
 @media(max-width:768px){.wind-cross-figure{margin:2rem 0 2.25rem}.wind-cross-image{max-width:min(72vw,300px)}}
+/* Ilustração central com texto em duas regiões e contornos independentes. */
+.center-wrapped-illustration{--illustration-size:340px;--illustration-gap:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:0;position:relative;align-items:start;margin:1.5rem 0}
+.center-wrap-column{min-width:0;display:flow-root}.center-wrap-left{padding-right:10px}.center-wrap-right{padding-left:10px}.center-wrap-shape{display:block;width:calc(var(--illustration-size) / 2 - 10px);height:var(--illustration-size);shape-margin:var(--illustration-gap);pointer-events:none}.center-wrap-left .center-wrap-shape{float:right;shape-outside:polygon(100% 0,65% 3%,38% 10%,18% 22%,6% 39%,2% 52%,12% 70%,30% 84%,62% 96%,100% 100%)}.center-wrap-right .center-wrap-shape{float:left;shape-outside:polygon(0 0,35% 3%,62% 10%,82% 22%,94% 39%,98% 52%,88% 70%,70% 84%,38% 96%,0 100%)}
+.center-wrap-figure{position:absolute;z-index:1;top:0;left:50%;transform:translateX(-50%);width:var(--illustration-size);margin:0;padding:0;pointer-events:none}.center-wrap-figure img{display:block;width:100%;height:auto;border:0;box-shadow:none;background:transparent}.center-wrap-column p:first-of-type:first-letter{float:none!important;font-size:inherit!important;line-height:inherit!important;margin:0!important;color:inherit!important}
+@media(max-width:1050px){.center-wrapped-illustration{display:flex;flex-direction:column;align-items:stretch;gap:0}.center-wrap-figure{position:static;transform:none;order:-1;width:min(72%,320px);align-self:center;margin:1rem 0 2rem}.center-wrap-shape{display:none}.center-wrap-column{padding:0}}
+/* Emblema na margem direita, com o texto fluindo pela silhueta. */
+.center-wrapped-illustration{display:flow-root;margin:1.5rem 0}
+.center-wrap-column{display:contents;padding:0}
+.center-wrap-shape{display:none}
+.center-wrap-figure{position:static;float:right;transform:none;width:min(42%,320px);margin:0 0 1rem 1.2rem;shape-outside:polygon(48% 0,30% 5%,16% 16%,6% 31%,2% 46%,5% 62%,14% 77%,30% 91%,46% 98%,100% 100%,100% 0);shape-margin:12px}
+@media(max-width:1050px){.center-wrapped-illustration{display:flow-root}.center-wrap-figure{float:right;width:min(43%,280px);margin:0 0 1rem 1rem}}
+/* A figura flutua dentro da seção, antes dos parágrafos que a contornam. */
+.winds-right-figure{float:right;width:min(42%,320px);margin:0 0 1rem 1.2rem;padding:0;shape-outside:polygon(48% 0,31% 5%,17% 16%,7% 31%,2% 46%,5% 62%,14% 77%,30% 91%,46% 98%,100% 100%,100% 0);shape-margin:12px;background:none;border:0;box-shadow:none}
+.winds-right-figure img{display:block;width:100%;height:auto;border:0;background:transparent;box-shadow:none}
+@media(max-width:600px){.winds-right-figure{width:43%;margin:0 0 .8rem .7rem;shape-margin:8px}}
+.wind-spirits-figure{float:right;width:min(48%,360px);margin:0 0 1rem 1.2rem;padding:0;shape-outside:polygon(25% 0,12% 12%,4% 30%,0 50%,7% 72%,20% 91%,34% 100%,100% 100%,100% 0);shape-margin:10px;background:transparent;border:0;box-shadow:none}
+.wind-spirits-figure img{display:block;width:100%;height:auto;border:0;background:transparent;box-shadow:none}
+@media(max-width:600px){.wind-spirits-figure{width:45%;margin:0 0 .7rem .7rem;shape-margin:6px}}
+/* Ilustração panorâmica alinhada às margens do texto. */
+.wind-spirits-figure{float:none;clear:both;width:100%;max-width:100%;margin:1.5rem auto;padding:0;shape-outside:none}
+@media(max-width:600px){.wind-spirits-figure{width:100%;margin:1.25rem auto}}
+.thunder-music-figure{float:right;width:min(45%,340px);margin:0 0 1rem 1.2rem;padding:0;shape-outside:polygon(38% 0,23% 5%,15% 14%,8% 26%,4% 40%,8% 55%,5% 70%,12% 85%,28% 96%,45% 100%,100% 100%,100% 0);shape-margin:12px;background:transparent;border:0;box-shadow:none}
+.thunder-music-figure img{display:block;width:100%;height:auto;background:transparent;border:0;box-shadow:none}
+@media(max-width:600px){.thunder-music-figure{width:45%;margin:0 0 .8rem .7rem;shape-margin:8px}}
+.thunder-music-figure{margin-top:1.75em}
+.exu-figure{clear:both;float:left;width:min(48%,360px);margin:0 1.2rem 1rem 0;padding:0;shape-outside:polygon(0 0,65% 0,82% 7%,92% 18%,98% 34%,100% 53%,95% 70%,86% 86%,72% 96%,56% 100%,0 100%);shape-margin:12px;background:transparent;border:0;box-shadow:none}
+.exu-figure img{display:block;width:100%;height:auto;background:transparent;border:0;box-shadow:none}
+@media(max-width:600px){.exu-figure{width:45%;margin:0 .7rem .8rem 0;shape-margin:8px}}
+@media(max-width:600px){.exu-figure{float:none;clear:both;width:100%;max-width:100%;margin:1.2rem auto;shape-outside:none}}
