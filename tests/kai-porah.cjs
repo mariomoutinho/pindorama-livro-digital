@@ -7,7 +7,7 @@ const http=require('node:http');
 const {spawn}=require('node:child_process');
 const root=path.resolve(__dirname,'..');
 const expected={
-  epigraph:'“Não se atreva a caçar na floresta sem antes fazer uma oferenda ao Caipora.” — Raposo Tavares Capitão do Mato',
+  epigraph:"“Não se atreva a caçar na floresta sem antes fazer uma oferenda ao Kai'Porah.” — Raposo Tavares Capitão do Mato",
   paragraphs:[
     'Os Kai’porahs são seres encantados originados pela Confluência em regiões da floresta onde gerações de animais silvestres encontravam alimento, abrigo e proteção. Segundo suas tradições, os primeiros Kai’porahs surgiram da transformação da matéria orgânica acumulada nesses refúgios, herdando uma profunda ligação com a vida animal. Nesses lugares cresciam também os pés de fumo, planta que passaram a venerar e cuja oferta é, até hoje, uma das melhores maneiras de conquistar sua amizade.',
     'De pequena estatura, pele avermelhada e cabelos intensamente rubros, costumam vestir folhas e cascas de árvores, que facilitam sua camuflagem entre a vegetação. Embora ariscos e desconfiados diante de desconhecidos, mantêm relações amistosas com outros povos da floresta, tendo os Floratas como importantes aliados.',
