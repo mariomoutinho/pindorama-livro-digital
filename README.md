@@ -4,7 +4,7 @@ Página estática em HTML, CSS e JavaScript. Abra `index.html` no navegador ou s
 
 ## Títulos das ancestralidades
 
-Floratas e Kai’porah usam `assets/ancestry-heading.css`: fonte Cinzel Decorative Bold hospedada no projeto (licença em `assets/fonts/OFL-CinzelDecorative.txt`) e o mesmo galho da arte original. Para novas páginas, carregue esse CSS depois de `assets/style.css` e use `<header class="ancestry-heading"><h1>Nome da ancestralidade</h1></header>`. O nome permanece em HTML; a decoração é aplicada pelo CSS.
+Floratas e Kai’porah usam as artes completas fornecidas pelo autor em `assets/ancestralidades/cabecalhos/`, com versões WebP responsivas e originais PNG preservados. Não há outro galho ou nome sobreposto. `assets/ancestry-heading.css` controla a apresentação e mantém o nome acessível em um `span.ancestry-name` dentro do `h1`, junto à imagem decorativa (`alt=""`). Para novas páginas, siga esse mesmo cabeçalho e escolha o arquivo correspondente em `ANCESTRALIDADE_CABECALHOS`, no índice oficial. Os 15 cabeçalhos estão preparados; somente as páginas com conteúdo implementado são publicadas.
 
 ## Imagens para a tela
 

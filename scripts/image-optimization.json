@@ -57,25 +57,6 @@
     ]
   },
   {
-    "original": "assets/ancestralidades/floratas/titulo-ilustrado.png",
-    "before": "assets/ancestralidades/floratas/titulo-ilustrado.opt.webp",
-    "beforeBytes": 156664,
-    "variants": [
-      {
-        "file": "assets/ancestralidades/floratas/titulo-ilustrado.screen.webp",
-        "width": 1200,
-        "height": 400,
-        "bytes": 151264
-      },
-      {
-        "file": "assets/ancestralidades/floratas/titulo-ilustrado.small.webp",
-        "width": 720,
-        "height": 240,
-        "bytes": 64634
-      }
-    ]
-  },
-  {
     "original": "assets/ancestralidades/floratas/personagens.png",
     "before": "assets/ancestralidades/floratas/personagens.opt.webp",
     "beforeBytes": 633660,
@@ -218,6 +199,291 @@
         "width": 400,
         "height": 267,
         "bytes": 49090
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/arajuba.png",
+    "before": "assets/ancestralidades/cabecalhos/arajuba.png",
+    "beforeBytes": 382467,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/arajuba.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 122750
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/arajuba.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 58260
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/candango.png",
+    "before": "assets/ancestralidades/cabecalhos/candango.png",
+    "beforeBytes": 377573,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/candango.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 126478
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/candango.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 59552
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/caucazi.png",
+    "before": "assets/ancestralidades/cabecalhos/caucazi.png",
+    "beforeBytes": 377049,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/caucazi.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 124196
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/caucazi.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 57932
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/curinqueas.png",
+    "before": "assets/ancestralidades/cabecalhos/curinqueas.png",
+    "beforeBytes": 371600,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/curinqueas.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 126266
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/curinqueas.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 59486
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/floratas.png",
+    "before": "assets/ancestralidades/cabecalhos/floratas.png",
+    "beforeBytes": 390690,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/floratas.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 126984
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/floratas.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 60320
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/goiazi.png",
+    "before": "assets/ancestralidades/cabecalhos/goiazi.png",
+    "beforeBytes": 378283,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/goiazi.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 120964
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/goiazi.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 60010
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/iakare.png",
+    "before": "assets/ancestralidades/cabecalhos/iakare.png",
+    "beforeBytes": 389358,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/iakare.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 124074
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/iakare.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 60014
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/kaiporah.png",
+    "before": "assets/ancestralidades/cabecalhos/kaiporah.png",
+    "beforeBytes": 407894,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/kaiporah.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 132398
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/kaiporah.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 64040
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/muiraquita.png",
+    "before": "assets/ancestralidades/cabecalhos/muiraquita.png",
+    "beforeBytes": 399451,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/muiraquita.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 132688
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/muiraquita.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 63314
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/oiara.png",
+    "before": "assets/ancestralidades/cabecalhos/oiara.png",
+    "beforeBytes": 372592,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/oiara.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 118294
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/oiara.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 58264
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/orumere.png",
+    "before": "assets/ancestralidades/cabecalhos/orumere.png",
+    "beforeBytes": 409581,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/orumere.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 131888
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/orumere.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 64568
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/saci.png",
+    "before": "assets/ancestralidades/cabecalhos/saci.png",
+    "beforeBytes": 349775,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/saci.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 109786
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/saci.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 53218
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/tapuias.png",
+    "before": "assets/ancestralidades/cabecalhos/tapuias.png",
+    "beforeBytes": 398263,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/tapuias.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 128036
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/tapuias.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 62260
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/tupiniquins.png",
+    "before": "assets/ancestralidades/cabecalhos/tupiniquins.png",
+    "beforeBytes": 412957,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/tupiniquins.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 135102
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/tupiniquins.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 65032
+      }
+    ]
+  },
+  {
+    "original": "assets/ancestralidades/cabecalhos/unhaba.png",
+    "before": "assets/ancestralidades/cabecalhos/unhaba.png",
+    "beforeBytes": 389839,
+    "variants": [
+      {
+        "file": "assets/ancestralidades/cabecalhos/unhaba.screen.webp",
+        "width": 1100,
+        "height": 360,
+        "bytes": 124366
+      },
+      {
+        "file": "assets/ancestralidades/cabecalhos/unhaba.small.webp",
+        "width": 720,
+        "height": 236,
+        "bytes": 59506
       }
     ]
   }

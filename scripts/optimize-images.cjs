@@ -9,7 +9,6 @@ const images=[
   [floratas+'floresta',1440,768,.80],
   [floratas+'moldura-superior',1500,800,.82],
   [floratas+'vegetacao-inferior',1500,800,.82],
-  [floratas+'titulo-ilustrado',1200,720,.80],
   [floratas+'personagens',1000,640,.80],
   [floratas+'medalhoes',320,null,.86],
   ['assets/ancestralidades/kai-porah/kai-porah-grupo',1000,640,.84],
@@ -19,6 +18,9 @@ const images=[
   [world+'tupa-nango-anhum',720,360,.76],
   [world+'exu-lua-de-fogo',720,400,.76]
 ];
+// Os próximos cabeçalhos são preparados sem criar páginas ou conteúdo dos povos.
+const catalog={};require('node:vm').runInNewContext(fs.readFileSync(path.join(root,'content/ancestralidades/index.js'),'utf8'),{window:catalog});
+for(const stem of Object.values(catalog.ANCESTRALIDADE_CABECALHOS))images.push(['assets/ancestralidades/cabecalhos/'+stem,1100,720,.84]);
 const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 (async()=>{
   const temp=fs.mkdtempSync(path.join(os.tmpdir(),'pindorama-encoder-'));
