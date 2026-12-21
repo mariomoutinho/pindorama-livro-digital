@@ -6,6 +6,16 @@ Página estática em HTML, CSS e JavaScript. Abra `index.html` no navegador ou s
 
 Floratas e Kai’porah usam as artes completas fornecidas pelo autor em `assets/ancestralidades/cabecalhos/`, com versões WebP responsivas e originais PNG preservados. Não há outro galho ou nome sobreposto. `assets/ancestry-heading.css` controla a apresentação e mantém o nome acessível em um `span.ancestry-name` dentro do `h1`, junto à imagem decorativa (`alt=""`). Para novas páginas, siga esse mesmo cabeçalho e escolha o arquivo correspondente em `ANCESTRALIDADE_CABECALHOS`, no índice oficial. Os 15 cabeçalhos estão preparados; somente as páginas com conteúdo implementado são publicadas.
 
+## Interface mobile
+
+Até 768 px, `assets/mobile.css` e `assets/mobile-ui.js` adaptam a estrutura existente: cabeçalho compacto com pesquisa, barra inferior, controles de leitura e marcador persistido no armazenamento local por página. O botão de retomar aparece quando há uma posição salva; não há sincronização de dados ou envio ao servidor. As regras desktop continuam nos estilos originais.
+
+`assets/navigation.js` mantém o catálogo oficial e controla o painel de povos, filtro sem acentos, animações, foco, Escape, toque fora e gesto no puxador. O papel do painel e das páginas mobile usa a textura contínua já existente, sem bordas de uma folha finita.
+
+`assets/gallery.js` expõe o componente reutilizável `AncestryGallery(host, items, label)`. `content/ancestralidades/floratas-gallery.js` reúne a dupla original, duas artes do kit de Floratas e as quatro variantes fornecidas em Pindorama-Floratas-galeria: arbóreo, caatinga, floresta florida e manguezal. A galeria só é inicializada em telas mobile; usa miniaturas leves com rolagem horizontal, setas, teclado, gestos e ampliação em diálogo. A figura original continua no desktop. Nenhum texto oficial é substituído.
+
+Validação local: `node tests/kai-porah.cjs` e `node tests/mobile.cjs`. Os testes verificam conteúdo, responsividade, imagens, navegação, teclado, gestos, ampliação, armazenamento local e regressão desktop. Capturas são salvas em uma pasta temporária indicada na saída. Não há comando de deploy automático.
+
 ## Imagens para a tela
 
 Os PNG originais são preservados. As páginas usam cópias WebP `.screen.webp` e `.small.webp`, escolhidas por `srcset`/`sizes` ou pelo CSS em telas pequenas. As imagens abaixo da primeira tela usam carregamento adiado; dimensões explícitas reservam seu espaço durante o carregamento.

@@ -9,7 +9,10 @@ const images=[
   [floratas+'floresta',1440,768,.80],
   [floratas+'moldura-superior',1500,800,.82],
   [floratas+'vegetacao-inferior',1500,800,.82],
-  [floratas+'personagens',1000,640,.80],
+  [floratas+'personagens',1000,640,.80,160],
+  [floratas+'galeria/caatinga',800,480,.82,160],
+  [floratas+'galeria/mata-tropical',800,480,.82,160],
+  ...['arboreo','caatinga','floresta-florida','manguezal'].map(name=>[floratas+'galeria/florata-'+name,800,480,.82,160]),
   [floratas+'medalhoes',320,null,.86],
   ['assets/ancestralidades/kai-porah/kai-porah-grupo',1000,640,.84],
   [world+'aldeia-suspensa',1600,800,.76],
@@ -48,11 +51,11 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
     const command=(method,params={})=>new Promise((resolve,reject)=>{const id=++serial;pending.set(id,{resolve,reject});socket.send(JSON.stringify({id,method,params}));});
     await command('Page.enable');await command('Page.navigate',{url:base});await delay(200);
     const report=[];
-    for(const [stem,large,small,quality] of images){
+    for(const [stem,large,small,quality,thumb] of images){
       const original=stem+'.png';
       const before=fs.existsSync(path.join(root,stem+'.opt.webp'))?stem+'.opt.webp':original;
       const entry={original,before,beforeBytes:fs.statSync(path.join(root,before)).size,variants:[]};
-      for(const [label,maxWidth] of [['screen',large],['small',small]]){
+      for(const [label,maxWidth] of [['screen',large],['small',small],['thumb',thumb]]){
         if(!maxWidth)continue;
         const result=await command('Runtime.evaluate',{awaitPromise:true,returnByValue:true,expression:`(async()=>{
           const image=new Image();image.src=${JSON.stringify(base+'/'+original)};await image.decode();
@@ -78,7 +81,7 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
       console.log(stem+': '+Math.round(entry.beforeBytes/1024)+' KB -> '+entry.variants.map(v=>v.width+'px / '+Math.round(v.bytes/1024)+' KB').join(', '));
     }
     fs.writeFileSync(path.join(__dirname,'image-optimization.json'),JSON.stringify(report,null,2)+'\n');
-    const before=report.reduce((sum,e)=>sum+e.beforeBytes,0),after=report.reduce((sum,e)=>sum+e.variants[0].bytes,0),mobile=report.reduce((sum,e)=>sum+e.variants.at(-1).bytes,0);
+    const before=report.reduce((sum,e)=>sum+e.beforeBytes,0),after=report.reduce((sum,e)=>sum+e.variants[0].bytes,0),mobile=report.reduce((sum,e)=>sum+(e.variants.find(v=>v.file.endsWith('.small.webp'))||e.variants[0]).bytes,0);
     console.log(JSON.stringify({beforeBytes:before,desktopBytes:after,mobileBytes:mobile,reduction:Math.round((1-after/before)*100)+'%'}));
   }finally{if(socket)socket.close();browser.kill();await new Promise(resolve=>server.close(resolve));}
 })().catch(error=>{console.error(error);process.exitCode=1;});

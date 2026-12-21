@@ -39,4 +39,4 @@
 @media(max-width:600px){.layout{padding:55px 14px 5px}.topbar .ancestry-open{padding:8px;font-size:14px}#ancestry-dialog{padding:18px}#ancestry-index{gap:0 8px}#ancestry-index li{font-size:15px}}
 
 /* O banner de 768 px atende ?s telas pequenas sem baixar a vers?o maior. */
-@media(max-width:600px){.masthead{background-image:url('ancestralidades/floratas/floresta.small.webp')}}
+@media(max-width:768px){.masthead{background-image:url('ancestralidades/floratas/floresta.small.webp')}}

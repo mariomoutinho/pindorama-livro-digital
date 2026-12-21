@@ -1,0 +1,90 @@
+.visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.mobile-dock,.reading-actions,.reading-feedback,.sheet-grip,.reading-resume{display:none}
+.mobile-header-space{display:contents}
+#ancestry-index .ancestry-label{display:inline;padding:0}
+#ancestry-index .ancestry-label:before{content:none}
+#ancestry-index li[hidden],.ancestry-empty[hidden]{display:none}
+.ancestry-filter{margin:12px 0 16px}
+.ancestry-filter input{margin:0;min-height:44px;border-radius:6px}
+.ancestry-empty{padding:12px 0;color:var(--wine)}
+#ancestry-dialog .ancestry-close{min-width:44px;min-height:44px}
+
+@media(max-width:768px){
+  :root{--mobile-header-height:clamp(112px,22vw,154px);--dock-height:68px;--dock-bottom:max(10px,env(safe-area-inset-bottom));--dock-space:calc(var(--dock-height) + var(--dock-bottom) + 24px);scroll-padding-top:84px}
+  html.dialog-active{overflow:hidden}
+  .skip{z-index:60}
+  body.has-mobile-ui{padding-bottom:var(--dock-space);background:#253521}
+  .has-mobile-ui .topbar,.has-mobile-ui .ancestry-floating{display:none}
+  .has-mobile-ui .mobile-header-space{display:block;position:sticky;top:0;z-index:20;height:var(--mobile-header-height);pointer-events:none}
+  .has-mobile-ui .masthead{position:absolute;top:0;left:0;width:100%;height:var(--mobile-header-height);border-bottom:1px solid #bd9659;pointer-events:auto;background-image:url('ancestralidades/floratas/floresta.small.webp');transition:height .2s ease;box-shadow:0 2px 8px #17251444}
+  .has-mobile-ui.is-reading .masthead{height:66px}
+  .has-mobile-ui .brand{left:14px;bottom:16px;gap:6px;font-size:clamp(24px,5.5vw,33px);max-width:calc(100% - 68px)}
+  .has-mobile-ui .brand img{width:37px}
+  .has-mobile-ui .brand small{font-size:7px;letter-spacing:1.35px;margin-top:7px}
+  .has-mobile-ui.is-reading .brand{bottom:13px;font-size:23px}
+  .has-mobile-ui.is-reading .brand img{width:32px}
+  .header-search{position:absolute;right:10px;bottom:11px;display:grid;place-items:center;width:44px;height:44px;padding:10px;border:0;border-radius:50%;background:#23391d55;color:#f6d58a}
+  .header-search svg{width:23px;height:23px}
+  .page{background:#ead2a3 url('pergaminho-continuo.svg') repeat;background-size:256px 256px}
+  .layout{padding:36px 16px 12px}
+  .ancestry-heading{margin-bottom:12px}
+  .epigraph{font-size:17px;line-height:1.5;padding-left:13px;margin-bottom:20px}
+  .story p{font-size:17px;line-height:1.65;margin-bottom:18px}
+  /* Faixa livre para os controles de leitura, sem encobrir as linhas. */
+  .story{padding-right:48px}
+  .story-layout{display:flow-root}
+  .kaiporah-page .characters,.characters{float:none;width:min(100%,480px);margin:0 auto 22px}
+  .traits{margin-top:28px;margin-right:48px}
+  .traits h2{font-size:23px}
+  .trait{scroll-margin-top:84px}
+  .world-layout{display:block;padding:44px 16px 30px}
+  .world-sidebar{position:static;margin:0 0 24px;width:100%}
+  .world-content{padding-right:48px}
+  #search-dialog [data-close]{min-width:44px;min-height:44px}
+  .chapter-section{scroll-margin-top:84px}
+  .mobile-dock{display:flex;align-items:stretch;justify-content:space-around;position:fixed;z-index:30;bottom:var(--dock-bottom);left:50%;transform:translateX(-50%);width:min(calc(100% - 24px),460px);min-height:var(--dock-height);padding:5px 7px;border:2px solid #b88b3e;border-radius:36px;background:linear-gradient(#2c4227,#192c1d);box-shadow:inset 0 0 0 1px #f2d08780,0 4px 12px #221b1470;color:#ead49b}
+  .mobile-dock a,.mobile-dock button{position:relative;flex:1;min-width:0;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border:0;border-radius:24px;background:none;color:inherit;text-decoration:none;font:12px Georgia,serif;line-height:1.1;padding:5px 3px}
+  .mobile-dock [data-section]+[data-section]:before{content:'';position:absolute;left:0;height:26px;width:1px;background:#b3944b66}
+  .mobile-dock svg{width:23px;height:23px;flex-shrink:0}
+  .mobile-dock .is-active{color:#ffe097;background:linear-gradient(125deg,#7b8447,#47582e);box-shadow:inset 0 1px #d5c57855}
+  .mobile-dock .is-active:before,.mobile-dock .is-active+[data-section]:before{opacity:0}
+  .mobile-dock a:focus-visible,.mobile-dock button:focus-visible{outline-offset:0}
+  #ancestry-dialog{position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,540px);max-width:100%;max-height:calc(100vh - 22px);max-height:calc(100dvh - 22px);padding:0 18px calc(14px + env(safe-area-inset-bottom));border:1px solid #b48c50;border-radius:22px 22px 0 0;background:#ead2a3 url('pergaminho-continuo.svg') repeat;box-shadow:0 -8px 28px #251c2444;overscroll-behavior:contain;overflow:hidden}
+  #ancestry-dialog[open]{display:flex;flex-direction:column;animation:sheet-enter .22s ease-out}
+  #ancestry-dialog.is-closing{animation:sheet-leave .17s ease-in forwards}
+  #ancestry-dialog.is-dragging{transform:translateY(var(--sheet-drag,0));animation:none}
+  #ancestry-dialog::backdrop{background:#171a20a6}
+  .sheet-grip{display:flex;align-items:center;justify-content:center;align-self:center;flex:0 0 44px;width:92px;min-height:44px;border:0;background:none;touch-action:none;padding:0}
+  .sheet-grip span{display:block;width:42px;height:4px;background:#977b49;border-radius:4px}
+  #ancestry-dialog .dialog-top{flex-shrink:0;gap:6px}
+  #ancestry-dialog .dialog-top h2{font-size:23px;line-height:1.2;text-transform:none;letter-spacing:0}
+  #ancestry-dialog>p:not(.ancestry-empty){display:none}
+  .ancestry-filter{flex-shrink:0;margin:10px 0 14px}
+  .ancestry-filter input{width:100%;padding:10px 12px;border:1px solid #b29159;background:#fbebca80;box-shadow:inset 0 1px 4px #82633922;font-size:16px}
+  .ancestry-filter input::placeholder{font-style:italic;color:#715d3b;opacity:1}
+  #ancestry-index{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 9px;padding:2px 2px 8px}
+  #ancestry-index li{border:0;min-width:0}
+  #ancestry-index li>a,#ancestry-index li>span{display:flex;flex-direction:column;justify-content:center;min-height:44px;padding:6px 9px;border:1px solid #c3a773;border-radius:6px;background:#d3b47825;font-size:15px}
+  #ancestry-index li>a:before,#ancestry-index li>span:before{content:none}
+  #ancestry-index li>a[aria-current=page]{background:#354c2c;color:#ffe3a2;box-shadow:inset 0 0 0 1px #d6b865;font-weight:bold}
+  #ancestry-index li>a[aria-current=page]:after{content:'✓';position:absolute;right:9px;color:#efd385}
+  #ancestry-index li>a[aria-current=page]{position:relative;padding-right:26px}
+  #ancestry-index small{margin:2px 0 0;font-size:11px;color:#78603d}
+  #ancestry-index [aria-disabled=true]{color:#725b3a}
+  .sheet-dock{position:static;flex-shrink:0;transform:none;width:100%;margin:14px auto 0}
+  .reading-actions{display:flex;position:fixed;right:max(10px,env(safe-area-inset-right));bottom:calc(var(--dock-space) + 4px);z-index:24;flex-direction:column;gap:10px;pointer-events:none}
+  .reading-actions button{display:grid;place-items:center;width:44px;height:44px;border:2px solid #d3b165;border-radius:50%;padding:10px;background:#2a4025;color:#f5d892;box-shadow:0 2px 7px #32250b66;pointer-events:auto}
+  .reading-actions button[hidden]{display:none}
+  .reading-actions svg{width:22px;height:22px}
+  .reading-actions .is-saved svg{fill:#c7a65b;stroke:#f7e3ac}
+  .reading-actions.gallery-overlap{visibility:hidden}
+  .reading-feedback{display:block;position:fixed;z-index:36;bottom:calc(var(--dock-space) + 8px);left:14px;max-width:calc(100% - 86px);padding:10px 13px;border:1px solid #b99554;border-radius:7px;background:#f5e2bb;color:#542b1d;font-size:14px;box-shadow:0 2px 10px #0003;visibility:hidden}
+  .reading-feedback.is-visible{visibility:visible}
+  .reading-resume{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:8px 10px;border:1px solid #c2a36b;border-radius:6px;background:#f6e6c7;font-size:14px}
+  .reading-resume button{min-height:44px;border:0;border-radius:4px;background:#405432;color:#ffedbd;padding:8px 10px;font:inherit}
+  .reading-resume button:last-child{margin-left:auto;background:none;color:#653522;font-size:24px;min-width:44px}
+  @keyframes sheet-enter{from{transform:translateY(100%)}to{transform:translateY(0)}}
+  @keyframes sheet-leave{from{transform:translateY(0)}to{transform:translateY(100%)}}
+}
+@media(max-width:360px){.trait .medallion{width:42px;height:42px;flex-basis:42px}.trait{gap:8px}.traits h2{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.has-mobile-ui .masthead,#ancestry-dialog[open],#ancestry-dialog.is-closing{animation:none;transition:none}}
