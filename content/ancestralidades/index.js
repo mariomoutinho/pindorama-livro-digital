@@ -18,6 +18,7 @@ window.ANCESTRALIDADES = [
 
 // Adicione os links das ancestralidades quando estiverem prontas.
 window.ANCESTRALIDADE_LINKS = {
+  'Candango': 'candango.html#candango',
   'Confluídos': 'confluidos.html#confluidos',
   'Floratas': 'index.html#floratas',
   'Kai’porah': 'kai-porah.html#kai-porah',
