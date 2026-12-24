@@ -1,21 +1,29 @@
-.ancestry-gallery{display:none}
-.art-dialog{position:fixed;width:min(94vw,1000px);max-height:94vh;max-height:94dvh;padding:46px 12px 12px;background:#ead2a3 url('pergaminho-continuo.svg') repeat;overflow:auto}
-.art-dialog img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(94vh - 78px);max-height:calc(94dvh - 78px);object-fit:contain;margin:auto}
-.art-close{position:absolute;right:5px;top:3px;width:44px;height:44px;padding:0;border:0;background:none;color:#642c20;font-size:32px}
-@media(max-width:768px){
-  .characters[data-gallery]>img{display:none}
-  .ancestry-gallery{display:block;width:100%;margin:0 auto 22px}
-  .gallery-stage{position:relative;height:clamp(290px,110vw,480px)}
-  .gallery-arrow{display:grid;place-items:center;min-width:44px;width:44px;height:44px;padding:9px;border:2px solid #c9a456;border-radius:50%;background:#2d4224;color:#f7d98a;box-shadow:inset 0 0 0 1px #ead39880,0 2px 5px #73512955;z-index:1}
-  .gallery-stage>.gallery-arrow{position:absolute;top:50%;transform:translateY(-50%)}
-  .gallery-previous{left:0}
-  .gallery-next{right:0}
-  .gallery-arrow svg{width:22px;height:22px}
-  .gallery-zoom{width:100%;height:100%;min-width:0;min-height:0;border:0;padding:0 12px;background:none;touch-action:pan-y pinch-zoom;cursor:zoom-in}
-  .gallery-zoom .gallery-image{display:block;width:100%;height:100%;object-fit:contain}
-  .gallery-thumbnails{display:flex;gap:9px;margin-top:12px;padding:3px;overflow-x:auto;scrollbar-width:thin}
-  .gallery-thumbnails button{flex:0 0 clamp(76px,25vw,112px);height:86px;padding:3px;border:1px solid #b29a6c;border-radius:9px;background:#d7bd8c33;overflow:hidden;min-height:44px}
-  .gallery-thumbnails button[aria-pressed=true]{border:2px solid #a67a26;box-shadow:0 0 0 2px #e1ba51,inset 0 0 10px #efd68b88;background:#e8cd91}
-  .gallery-thumbnails img{width:100%;height:100%;object-fit:contain}
+﻿/* Esteira compartilhada das cinco páginas de ancestralidades. */
+.characters[data-gallery] > img { display: block; }
+.ancestry-gallery { display: none; }
+.characters[data-gallery] .ancestry-conveyor { display: none; }
+.characters[data-gallery].has-gallery { float: none; width: 100%; max-width: none; margin: 0 0 28px; shape-outside: none; }
+.characters[data-gallery].has-gallery > img { display: none; }
+.characters[data-gallery].has-gallery .ancestry-conveyor {
+  --conveyor-height: clamp(270px, 27vw, 360px);
+  --conveyor-image-height: min(calc(var(--conveyor-height) - 8px), calc((100cqw - 16px) / var(--conveyor-max-aspect, 1.5)));
+  --conveyor-gap: 24px;
+  display: block;
+  width: 100%;
+  margin: 0;
 }
-@media(prefers-reduced-motion:reduce){.gallery-image{animation:none;transition:none}}
+.ancestry-conveyor .conveyor-viewport { container-type: inline-size; width: 100%; overflow: hidden; overflow: clip; touch-action: pan-y pinch-zoom; }
+.ancestry-conveyor .conveyor-track { display: flex; width: max-content; will-change: transform; }
+.ancestry-conveyor .conveyor-group { display: flex; flex: 0 0 auto; align-items: flex-end; gap: var(--conveyor-gap); padding: 8px var(--conveyor-gap) 8px 0; }
+.ancestry-conveyor .conveyor-item { position: relative; display: block; flex: 0 0 auto; width: calc(var(--conveyor-image-height) * var(--art-ratio, 1) + 8px); height: calc(var(--conveyor-image-height) + 8px); min-width: 44px; min-height: 44px; margin: 0; padding: 4px; border: 0; border-radius: 4px; background: transparent; cursor: zoom-in; }
+.ancestry-conveyor .conveyor-item:focus-visible { outline: 3px solid #a26b2b; outline-offset: -3px; }
+.ancestry-conveyor .conveyor-item .gallery-image { position: absolute; display: block; left: calc(4px - var(--conveyor-image-height) * var(--art-x, 0)); top: calc(4px - var(--conveyor-image-height) * var(--art-y, 0)); width: calc(var(--conveyor-image-height) * var(--art-width, 1)); height: calc(var(--conveyor-image-height) * var(--art-height, 1)); max-width: none; object-fit: contain; object-position: left top; pointer-events: none; user-select: none; }
+.art-dialog { position: fixed; width: min(94vw,1000px); max-height: 94vh; max-height: 94dvh; padding: 46px 12px 12px; background: #ead2a3 url('pergaminho-continuo.svg') repeat; overflow: auto; }
+.art-dialog img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(94vh - 78px); max-height: calc(94dvh - 78px); object-fit: contain; margin: auto; }
+.art-close { position: absolute; right: 5px; top: 3px; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: #642c20; font-size: 32px; }
+@media (max-width:768px) {
+  .characters[data-gallery].has-gallery .ancestry-conveyor { --conveyor-gap: 20px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .ancestry-conveyor .conveyor-track { will-change: auto; }
+}

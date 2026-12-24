@@ -32,5 +32,4 @@
     }
   ]);
   new window.AncestryGallery(host, items, 'Ilustrações dos Kai’porah');
-  host.classList.add('has-gallery');
 })();

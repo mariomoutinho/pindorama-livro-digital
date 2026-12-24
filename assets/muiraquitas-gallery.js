@@ -14,5 +14,5 @@
  ];
  const dimensions=[[220,524],[228,516],[214,492],[167,431],[228,366],[284,517],[280,498]];
  const items=alts.map((alt,i)=>{const src=folder+'personagem-'+String(i+1).padStart(2,'0')+'.webp';const [width,height]=dimensions[i];return {src,srcset:src+' '+width+'w',thumbnail:src,width,height,alt}});
- new AncestryGallery(host,items,'Ilustrações dos Muiraquitãs');host.classList.add('has-gallery');
+ new AncestryGallery(host,items,'Ilustrações dos Muiraquitãs');
 })();

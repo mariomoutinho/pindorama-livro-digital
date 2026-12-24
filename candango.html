@@ -13,6 +13,8 @@
   <script src="content/ancestralidades/index.js" defer></script>
   <script src="assets/navigation.js" defer></script>
   <script src="assets/candango.js" defer></script>
+  <link rel="preload" as="image" href="assets/ancestralidades/candango/banner.small.webp" media="(max-width:768px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/ancestralidades/candango/banner.screen.webp" media="(min-width:769px)" fetchpriority="high">
   <link rel="stylesheet" href="assets/mobile.css">
   <link rel="stylesheet" href="assets/gallery.css">
   <script src="assets/mobile-ui.js" defer></script>
@@ -24,7 +26,6 @@
   <a class="skip" href="#candango">Ir para o conteúdo</a>
   <div class="book" id="inicio">
     <header class="masthead">
-      <img class="candango-banner" src="assets/ancestralidades/candango/banner.webp" srcset="assets/ancestralidades/candango/banner.small.webp 800w, assets/ancestralidades/candango/banner.screen.webp 1500w, assets/ancestralidades/candango/banner.webp 2780w" sizes="100vw" width="2780" height="440" alt="" aria-hidden="true">
       <div class="brand"><img src="assets/marca.webp" alt=""><span>PINDORAMA<small>RPG DE FANTASIA
             BRASILEIRA</small></span></div>
     </header>
@@ -40,11 +41,11 @@
       <button id="search-open" type="button" aria-label="Pesquisar no livro">⌕</button>
     </nav>
     <div class="page">
+      <img class="top-ornament" src="assets/ancestralidades/candango/moldura.webp" width="1500" height="641" decoding="async" alt="" aria-hidden="true">
 <div class="layout">
         <main id="candango">
           <header class="ancestry-heading">
-            <img class="top-ornament" src="assets/ancestralidades/candango/moldura.webp" width="1280" height="420" alt="" aria-hidden="true">
-            <h1><span class="ancestry-name">Candangos</span><img src="assets/ancestralidades/candango/titulo.webp" width="1320" height="420" alt="" aria-hidden="true"></h1>
+            <h1><span class="ancestry-name">Candangos</span><img src="assets/ancestralidades/candango/titulo.webp" width="900" height="276" decoding="async" alt="" aria-hidden="true"></h1>
           </header>
           <p class="epigraph" id="epigraph"><em>“Meu amigo, onde come um, comem dois. Onde dorme um, dormem três. Mas se vier aperrear os meus, vai descobrir que até bicho pequeno sabe fazer estrago.”</em><br><span>— Provérbio candango.</span></p>
           <div class="story-layout">
@@ -58,16 +59,16 @@
 </div>
           </div>
 
-          <img class="candango-divider" src="assets/ancestralidades/candango/divisor.webp" width="1290" height="160" loading="lazy" alt="" aria-hidden="true">
+          <img class="candango-divider" src="assets/ancestralidades/candango/divisor.webp" width="1283" height="135" loading="lazy" alt="" aria-hidden="true">
 
           <section class="traits" id="tracos" aria-labelledby="traits-title">
             <h2 id="traits-title">Traços Ancestrais</h2>
 
             <div id="traits-list">
-<article class="trait" id="traco-1"><img class="candango-trait-icon" src="assets/ancestralidades/candango/sobrevivente-implacavel.webp" width="627" height="627" loading="lazy" decoding="async" alt="" aria-hidden="true"><div><h3>Sobrevivente Implacável.</h3> <p>Você possui uma habilidade inata para sobreviver em condições adversas. Recebe +2 de bônus em testes Fortitude e Sobrevivência.</p></div></article>
-<article class="trait" id="traco-2"><img class="candango-trait-icon" src="assets/ancestralidades/candango/espelunqueiro.webp" width="627" height="627" loading="lazy" decoding="async" alt="" aria-hidden="true"><div><h3>Espelunqueiro.</h3> <p>Você recebe visão no escuro, +2 em Percepção e deslocamento de escalada igual ao seu deslocamento terrestre.</p></div></article>
-<article class="trait" id="traco-3"><img class="candango-trait-icon" src="assets/ancestralidades/candango/pequenos-ligeiros.webp" width="627" height="627" loading="lazy" decoding="async" alt="" aria-hidden="true"><div><h3>Pequenos Ligeiros.</h3> <p>Seu tamanho é Pequeno (veja a página ##), mas seu deslocamento se mantém 9m. Além disso você recebe o poder Aparência Inofensiva (ver a página ##).</p></div></article>
-<article class="trait" id="traco-4"><img class="candango-trait-icon" src="assets/ancestralidades/candango/faro.webp" width="627" height="627" loading="lazy" decoding="async" alt="" aria-hidden="true"><div><h3>Faro.</h3> <p>Você tem olfato apurado. Contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha.</p></div></article>
+<article class="trait" id="traco-1"><img class="candango-trait-icon" src="assets/ancestralidades/candango/sobrevivente-implacavel.webp" width="264" height="264" loading="lazy" decoding="async" alt="" aria-hidden="true"><div><h3>Sobrevivente Implacável.</h3> <p>Você possui uma habilidade inata para sobreviver em condições adversas. Recebe +2 de bônus em testes Fortitude e Sobrevivência.</p></div></article>
+<article class="trait" id="traco-2"><img class="candango-trait-icon" src="assets/ancestralidades/candango/espelunqueiro.webp" width="264" height="264" loading="lazy" decoding="async" alt="" aria-hidden="true"><div><h3>Espelunqueiro.</h3> <p>Você recebe visão no escuro, +2 em Percepção e deslocamento de escalada igual ao seu deslocamento terrestre.</p></div></article>
+<article class="trait" id="traco-3"><img class="candango-trait-icon" src="assets/ancestralidades/candango/pequenos-ligeiros.webp" width="264" height="264" loading="lazy" decoding="async" alt="" aria-hidden="true"><div><h3>Pequenos Ligeiros.</h3> <p>Seu tamanho é Pequeno (veja a página ##), mas seu deslocamento se mantém 9m. Além disso você recebe o poder Aparência Inofensiva (ver a página ##).</p></div></article>
+<article class="trait" id="traco-4"><img class="candango-trait-icon" src="assets/ancestralidades/candango/faro.webp" width="264" height="264" loading="lazy" decoding="async" alt="" aria-hidden="true"><div><h3>Faro.</h3> <p>Você tem olfato apurado. Contra inimigos em alcance curto que não possa ver, você não fica desprevenido e camuflagem total lhe causa apenas 20% de chance de falha.</p></div></article>
 </div>
 </section>
 

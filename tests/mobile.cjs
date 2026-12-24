@@ -1,25 +1,22 @@
 // node tests/mobile.cjs — gestos reais via CDP e regressão mobile/desktop.
 const assert=require('node:assert/strict');
+const checkGallery=require('./gallery-assertions.cjs');
 require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,tap,key,screenshot,delay})=>{
   for(const width of [320,360,390,430,768]){
     await viewport(width);await navigate('index.html');
-    await until(`document.querySelector('.gallery-image')?.complete&&document.querySelector('.gallery-image').naturalWidth>0`,'Galeria pronta');
+    await until(`document.querySelector('[data-gallery].has-gallery')?.ancestryGallery?.animation`,'Esteira pronta');
     assert.equal(await evaluate(`JSON.stringify([...document.querySelectorAll('#story p')].map(p=>p.textContent))===JSON.stringify(FLORATAS.paragraphs)&&document.querySelector('#epigraph').textContent===FLORATAS.epigraph`),true,'Texto oficial preservado');
-    const layout=await evaluate(`(()=>{const nav=document.querySelector('.mobile-dock:not(.sheet-dock)'),header=document.querySelector('.masthead'),search=document.querySelector('#search-open');return {overflow:document.documentElement.scrollWidth>innerWidth,topbar:getComputedStyle(document.querySelector('.topbar')).display,labels:[...nav.children].map(item=>item.textContent),touch:[...nav.children].every(item=>{const r=item.getBoundingClientRect();return r.width>=44&&r.height>=44}),height:header.getBoundingClientRect().height,searchAtHeader:header.contains(search),thumbs:document.querySelectorAll('.gallery-thumbnails button').length};})()`);
+    const layout=await evaluate(`(()=>{const nav=document.querySelector('.mobile-dock:not(.sheet-dock)'),header=document.querySelector('.masthead'),search=document.querySelector('#search-open');return {overflow:document.documentElement.scrollWidth>innerWidth,topbar:getComputedStyle(document.querySelector('.topbar')).display,labels:[...nav.children].map(item=>item.textContent),touch:[...nav.children].every(item=>{const r=item.getBoundingClientRect();return r.width>=44&&r.height>=44}),height:header.getBoundingClientRect().height,searchAtHeader:header.contains(search),thumbs:document.querySelector('[data-gallery]').ancestryGallery.buttons.length};})()`);
     assert.equal(layout.overflow,false);assert.equal(layout.topbar,'none');assert.deepEqual(layout.labels,['Início','Mundo','Povos','Deuses','Traços']);assert.ok(layout.touch);assert.ok(layout.height<=170);assert.ok(layout.searchAtHeader);assert.equal(layout.thumbs,await evaluate(`FLORATAS_GALLERY.length`));
     await screenshot('floratas-'+width+'-top');
     if(width===390){
       assert.equal(await evaluate(`(async()=>{await Promise.all(FLORATAS_GALLERY.flatMap(item=>[item.src,item.thumbnail]).map(async src=>{const image=new Image();image.src=src;await image.decode();if(!image.naturalWidth)throw Error(src);}));return true;})()`),true,'Todas as artes e miniaturas carregam');
-      await evaluate(`document.querySelector('.gallery-zoom').focus()`);await key('End');
-      await until(`document.querySelector('.gallery-thumbnails button:last-child').getAttribute('aria-pressed')==='true'`);
-      assert.equal(await evaluate(`(()=>{const active=document.querySelector('.gallery-thumbnails button:last-child').getBoundingClientRect(),strip=document.querySelector('.gallery-thumbnails').getBoundingClientRect();return active.left>=strip.left&&active.right<=strip.right+1;})()`),true,'Miniatura selecionada visível');
-      await screenshot('florata-manguezal-390');
-      await key('Home');await until(`document.querySelector('.gallery-thumbnails button:first-child').getAttribute('aria-pressed')==='true'`);
+      await checkGallery({evaluate,until,key},7);
     }
     await evaluate(`document.querySelector('.mobile-dock:not(.sheet-dock) [data-section=peoples]').focus();document.querySelector('.mobile-dock:not(.sheet-dock) [data-section=peoples]').click()`);
     await delay(250);
     assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open&&document.documentElement.classList.contains('dialog-active')`),true);
-    assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li').length`),15);assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index a').length`),4,'Disponibilidade preservada');
+    assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li').length`),15);assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index a').length`),await evaluate(`Object.keys(ANCESTRALIDADE_LINKS).length`),'Disponibilidade preservada');
     assert.equal(await evaluate(`document.querySelector('#ancestry-index a[aria-current=page]').textContent`),'Floratas');
     await evaluate(`document.querySelector('#ancestry-filter').value='curinqueas';document.querySelector('#ancestry-filter').dispatchEvent(new Event('input'))`);
     assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li:not([hidden])').length`),1,'Busca sem acentos');
@@ -34,21 +31,7 @@ require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,tap,key
     const inside=await evaluate(`(()=>{const r=document.querySelector('#ancestry-dialog').getBoundingClientRect();return {x:r.left+5,y:r.top+5};})()`);
     await tap(inside.x,inside.y);assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open`),true,'Toque dentro mantém painel');
     await tap(2,2);await until(`!document.querySelector('#ancestry-dialog').open`,'Toque fora fecha painel');
-    await evaluate(`document.querySelector('.ancestry-gallery').scrollIntoView({block:'center',behavior:'instant'})`);await delay(250);
-    await evaluate(`document.querySelector('.gallery-next').click()`);await until(`document.querySelector('.gallery-thumbnails button:nth-child(2)').getAttribute('aria-pressed')==='true'`);
-    await evaluate(`document.querySelector('.gallery-thumbnails button:nth-child(3)').click()`);await until(`document.querySelector('.gallery-thumbnails button:nth-child(3)').getAttribute('aria-pressed')==='true'`);
-    await evaluate(`document.querySelector('.gallery-zoom').focus()`);await key('Home');await until(`document.querySelector('.gallery-thumbnails button:first-child').getAttribute('aria-pressed')==='true'`);
-    const swipe=await evaluate(`(()=>{const r=document.querySelector('.gallery-zoom').getBoundingClientRect();return {x:r.left+r.width*.8,y:r.top+r.height*.5,dx:r.width*.6};})()`);
-    await command('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:swipe.x,y:swipe.y}]});
-    for(let i=1;i<=4;i++)await command('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:swipe.x-swipe.dx*i/4,y:swipe.y}]});
-    await command('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
-    await until(`document.querySelector('.gallery-thumbnails button:nth-child(2)').getAttribute('aria-pressed')==='true'`,'Gesto horizontal troca imagem');
-    assert.equal(await evaluate(`document.querySelector('.art-dialog').open`),false,'Gesto não amplia imagem');await delay(400);
-    await evaluate(`document.querySelector('.gallery-zoom').click()`);await until(`document.querySelector('.art-dialog').open`);
-    assert.equal(await evaluate(`document.querySelector('.art-dialog img').alt===document.querySelector('.gallery-image').alt`),true);
-    await key('Escape');await until(`!document.querySelector('.art-dialog').open`);
-    assert.equal(await evaluate(`document.activeElement.className`),'gallery-zoom');
-    await evaluate(`document.querySelector('.gallery-thumbnails button:first-child').click()`);await until(`document.querySelector('.gallery-thumbnails button:first-child').getAttribute('aria-pressed')==='true'`);
+    await checkGallery({evaluate,until,key},7);
     await evaluate(`scrollTo({top:800,behavior:'instant'})`);await delay(280);
     assert.ok(await evaluate(`document.querySelector('.masthead').getBoundingClientRect().height<=67`),'Cabeçalho compacto');
     assert.ok(await evaluate(`Math.abs(document.querySelector('.masthead').getBoundingClientRect().top)<1`),'Cabeçalho permanece visível');
@@ -92,7 +75,7 @@ require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,tap,key
     assert.equal(await evaluate(`getComputedStyle(document.querySelector('.mobile-dock:not(.sheet-dock)')).display`),'none');
     assert.equal(await evaluate(`getComputedStyle(document.querySelector('.topbar')).display`),'flex');
     assert.equal(await evaluate(`document.querySelector('.topbar').contains(document.querySelector('#search-open'))`),true);
-    assert.equal(await evaluate(`!!document.querySelector('.ancestry-gallery')`),page==='kai-porah.html','Galeria desktop segue a configuração de cada página');
+    assert.equal(await evaluate(`!!document.querySelector('.ancestry-gallery')`),page!=='mundo.html','Esteira disponível também no desktop');
     if(page==='index.html')await screenshot('desktop-1440');
   }
   console.log('PASS pesquisa nas três páginas, movimento reduzido, retorno ao topo e desktop preservado');
