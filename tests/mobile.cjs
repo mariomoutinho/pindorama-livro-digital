@@ -19,7 +19,7 @@ require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,tap,key
     await evaluate(`document.querySelector('.mobile-dock:not(.sheet-dock) [data-section=peoples]').focus();document.querySelector('.mobile-dock:not(.sheet-dock) [data-section=peoples]').click()`);
     await delay(250);
     assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open&&document.documentElement.classList.contains('dialog-active')`),true);
-    assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li').length`),15);assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index a').length`),3,'Disponibilidade preservada');
+    assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li').length`),15);assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index a').length`),4,'Disponibilidade preservada');
     assert.equal(await evaluate(`document.querySelector('#ancestry-index a[aria-current=page]').textContent`),'Floratas');
     await evaluate(`document.querySelector('#ancestry-filter').value='curinqueas';document.querySelector('#ancestry-filter').dispatchEvent(new Event('input'))`);
     assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li:not([hidden])').length`),1,'Busca sem acentos');
@@ -92,7 +92,7 @@ require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,tap,key
     assert.equal(await evaluate(`getComputedStyle(document.querySelector('.mobile-dock:not(.sheet-dock)')).display`),'none');
     assert.equal(await evaluate(`getComputedStyle(document.querySelector('.topbar')).display`),'flex');
     assert.equal(await evaluate(`document.querySelector('.topbar').contains(document.querySelector('#search-open'))`),true);
-    assert.equal(await evaluate(`document.querySelector('.ancestry-gallery')===null`),true,'Desktop sem galeria substituindo original');
+    assert.equal(await evaluate(`!!document.querySelector('.ancestry-gallery')`),page==='kai-porah.html','Galeria desktop segue a configuração de cada página');
     if(page==='index.html')await screenshot('desktop-1440');
   }
   console.log('PASS pesquisa nas três páginas, movimento reduzido, retorno ao topo e desktop preservado');

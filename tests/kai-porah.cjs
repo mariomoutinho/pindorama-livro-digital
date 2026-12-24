@@ -70,7 +70,7 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
       await command('Emulation.setTouchEmulationEnabled',{enabled:width<600});
       await navigate('kai-porah.html');
       await evaluate(`document.fonts.ready`);
-      assert.equal(await evaluate(`(()=>{const image=document.querySelector('.ancestry-heading img');return image.complete&&image.naturalWidth>0&&image.getAttribute('alt')===''&&image.currentSrc.includes('/cabecalhos/kaiporah.');})()`),true,'Arte do título carregada com nome acessível');
+      assert.equal(await evaluate(`(()=>{const image=document.querySelector('.ancestry-heading img');return image.complete&&image.naturalWidth>0&&image.getAttribute('alt')===''&&image.currentSrc.includes('/kai-porah/kit/titulo.webp');})()`),true,'Arte do título carregada com nome acessível');
       assert.equal(await evaluate(`getComputedStyle(document.querySelector('.ancestry-heading'),'::before').content`),'none','Sem galho sobreposto');
       assert.equal(await evaluate(`(()=>{const h=document.querySelector('.ancestry-heading h1').getBoundingClientRect(),r=document.querySelector('.ancestry-heading').getBoundingClientRect();return h.right<=r.right+1&&h.bottom<=r.bottom;})()`),true,'Nome cabe no título');
       assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open`),false,'Índice fechado ao entrar');

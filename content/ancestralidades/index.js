@@ -8,7 +8,7 @@ window.ANCESTRALIDADES = [
   "Goiazi",
   "Iakaré",
   "Kai’porah",
-  "Muiraquitã",
+  "Muiraquitãs",
   "Oiára",
   "Saci",
   "Tapuias",
@@ -20,7 +20,8 @@ window.ANCESTRALIDADES = [
 window.ANCESTRALIDADE_LINKS = {
   'Confluídos': 'confluidos.html#confluidos',
   'Floratas': 'index.html#floratas',
-  'Kai’porah': 'kai-porah.html#kai-porah'
+  'Kai’porah': 'kai-porah.html#kai-porah',
+  'Muiraquitãs': 'muiraquitas.html#muiraquitas'
 };
 
 // Cabeçalhos fornecidos pelo autor; os nomes do índice permanecem inalterados.
@@ -34,7 +35,7 @@ window.ANCESTRALIDADE_CABECALHOS = {
   'Goiazi': 'goiazi',
   'Iakaré': 'iakare',
   'Kai’porah': 'kaiporah',
-  'Muiraquitã': 'muiraquita',
+  'Muiraquitãs': 'muiraquita',
   'Oiára': 'oiara',
   'Saci': 'saci',
   'Tapuias': 'tapuias',

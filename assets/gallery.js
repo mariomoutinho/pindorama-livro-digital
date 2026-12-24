@@ -52,7 +52,9 @@
     update() {
       this.buttons.forEach((button,index)=>button.setAttribute('aria-pressed',String(index===this.index)));
       const active=this.buttons[this.index],strip=active.parentElement;
-      if(active.offsetLeft<strip.scrollLeft||active.offsetLeft+active.offsetWidth>strip.scrollLeft+strip.clientWidth)strip.scrollLeft=active.offsetLeft-strip.offsetLeft;
+      const itemBounds=active.getBoundingClientRect(),stripBounds=strip.getBoundingClientRect();
+      if(itemBounds.left<stripBounds.left)strip.scrollLeft+=itemBounds.left-stripBounds.left-3;
+      else if(itemBounds.right>stripBounds.right)strip.scrollLeft+=itemBounds.right-stripBounds.right+3;
       this.status.textContent='Ilustração '+(this.index+1)+' de '+this.items.length;
     }
     async select(index) {
