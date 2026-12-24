@@ -4,4 +4,22 @@
 .kaiporah-page .kai-medallion{background:radial-gradient(circle,#f7df98 0%,#d6ac57 56%,#967031 65%,#e9ca7d 69%,transparent 71%);color:#755020}
 .kaiporah-page .trait p{margin-left:0}
 .kaiporah-page .trait h3:after{content:' '}
+.kaiporah-page .characters.has-gallery>img{display:none}
+.kaiporah-page .ancestry-gallery{display:block;width:100%;margin:0 auto 22px}
+.kaiporah-page .gallery-stage{position:relative;height:clamp(290px,40vw,480px)}
+.kaiporah-page .gallery-arrow{display:grid;place-items:center;width:44px;height:44px;padding:9px;border:2px solid #c9a456;border-radius:50%;background:#2d4224;color:#f7d98a;box-shadow:inset 0 0 0 1px #ead39880,0 2px 5px #73512955;z-index:1}
+.kaiporah-page .gallery-stage>.gallery-arrow{position:absolute;top:50%;transform:translateY(-50%)}
+.kaiporah-page .gallery-previous{left:0}
+.kaiporah-page .gallery-next{right:0}
+.kaiporah-page .gallery-arrow svg{width:22px;height:22px}
+.kaiporah-page .gallery-zoom{width:100%;height:100%;border:0;padding:0 12px;background:none;touch-action:pan-y pinch-zoom;cursor:zoom-in}
+.kaiporah-page .gallery-zoom .gallery-image{display:block;width:100%;height:100%;object-fit:contain}
+.kaiporah-page .gallery-thumbnails{display:flex;gap:9px;margin-top:12px;padding:3px;overflow-x:auto}
+.kaiporah-page .gallery-thumbnails button{flex:0 0 86px;height:86px;padding:3px;border:1px solid #b29a6c;border-radius:9px;background:#d7bd8c33;overflow:hidden}
+.kaiporah-page .gallery-thumbnails button[aria-pressed=true]{border:2px solid #a67a26;box-shadow:0 0 0 2px #e1ba51,inset 0 0 10px #efd68b88;background:#e8cd91}
+.kaiporah-page .gallery-thumbnails img{width:100%;height:100%;object-fit:contain}
+@media(max-width:768px){
+ .kaiporah-page .gallery-stage{height:clamp(290px,110vw,480px)}
+ .kaiporah-page .story p,.kaiporah-page .trait>div,.kaiporah-page .epigraph{text-align:justify;hyphens:auto}
+}
 @media(max-width:600px){.kaiporah-page .characters{float:none;width:min(100%,430px);margin:0 auto 20px;shape-outside:none}}
