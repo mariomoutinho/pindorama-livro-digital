@@ -2,6 +2,7 @@ window.ANCESTRALIDADES = [
   "Arajubá",
   "Candango",
   "Cáucazi",
+  "Confluídos",
   "Curinqueãs",
   "Floratas",
   "Goiazi",
@@ -9,7 +10,6 @@ window.ANCESTRALIDADES = [
   "Kai’porah",
   "Muiraquitã",
   "Oiára",
-  "Orumerê",
   "Saci",
   "Tapuias",
   "Tupiniquins",
@@ -18,6 +18,7 @@ window.ANCESTRALIDADES = [
 
 // Adicione os links das ancestralidades quando estiverem prontas.
 window.ANCESTRALIDADE_LINKS = {
+  'Confluídos': 'confluidos.html#confluidos',
   'Floratas': 'index.html#floratas',
   'Kai’porah': 'kai-porah.html#kai-porah'
 };
@@ -27,6 +28,7 @@ window.ANCESTRALIDADE_CABECALHOS = {
   'Arajubá': 'arajuba',
   'Candango': 'candango',
   'Cáucazi': 'caucazi',
+  'Confluídos': 'confluidos',
   'Curinqueãs': 'curinqueas',
   'Floratas': 'floratas',
   'Goiazi': 'goiazi',
@@ -34,7 +36,6 @@ window.ANCESTRALIDADE_CABECALHOS = {
   'Kai’porah': 'kaiporah',
   'Muiraquitã': 'muiraquita',
   'Oiára': 'oiara',
-  'Orumerê': 'orumere',
   'Saci': 'saci',
   'Tapuias': 'tapuias',
   'Tupiniquins': 'tupiniquins',

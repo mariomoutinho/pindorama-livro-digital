@@ -6,7 +6,7 @@ require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,tap,key
     await until(`document.querySelector('.gallery-image')?.complete&&document.querySelector('.gallery-image').naturalWidth>0`,'Galeria pronta');
     assert.equal(await evaluate(`JSON.stringify([...document.querySelectorAll('#story p')].map(p=>p.textContent))===JSON.stringify(FLORATAS.paragraphs)&&document.querySelector('#epigraph').textContent===FLORATAS.epigraph`),true,'Texto oficial preservado');
     const layout=await evaluate(`(()=>{const nav=document.querySelector('.mobile-dock:not(.sheet-dock)'),header=document.querySelector('.masthead'),search=document.querySelector('#search-open');return {overflow:document.documentElement.scrollWidth>innerWidth,topbar:getComputedStyle(document.querySelector('.topbar')).display,labels:[...nav.children].map(item=>item.textContent),touch:[...nav.children].every(item=>{const r=item.getBoundingClientRect();return r.width>=44&&r.height>=44}),height:header.getBoundingClientRect().height,searchAtHeader:header.contains(search),thumbs:document.querySelectorAll('.gallery-thumbnails button').length};})()`);
-    assert.equal(layout.overflow,false);assert.equal(layout.topbar,'none');assert.deepEqual(layout.labels,['Início','Mundo','Povos','Traços']);assert.ok(layout.touch);assert.ok(layout.height<=170);assert.ok(layout.searchAtHeader);assert.equal(layout.thumbs,await evaluate(`FLORATAS_GALLERY.length`));
+    assert.equal(layout.overflow,false);assert.equal(layout.topbar,'none');assert.deepEqual(layout.labels,['Início','Mundo','Povos','Deuses','Traços']);assert.ok(layout.touch);assert.ok(layout.height<=170);assert.ok(layout.searchAtHeader);assert.equal(layout.thumbs,await evaluate(`FLORATAS_GALLERY.length`));
     await screenshot('floratas-'+width+'-top');
     if(width===390){
       assert.equal(await evaluate(`(async()=>{await Promise.all(FLORATAS_GALLERY.flatMap(item=>[item.src,item.thumbnail]).map(async src=>{const image=new Image();image.src=src;await image.decode();if(!image.naturalWidth)throw Error(src);}));return true;})()`),true,'Todas as artes e miniaturas carregam');
@@ -19,7 +19,7 @@ require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,tap,key
     await evaluate(`document.querySelector('.mobile-dock:not(.sheet-dock) [data-section=peoples]').focus();document.querySelector('.mobile-dock:not(.sheet-dock) [data-section=peoples]').click()`);
     await delay(250);
     assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open&&document.documentElement.classList.contains('dialog-active')`),true);
-    assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li').length`),15);assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index a').length`),2,'Disponibilidade preservada');
+    assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li').length`),15);assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index a').length`),3,'Disponibilidade preservada');
     assert.equal(await evaluate(`document.querySelector('#ancestry-index a[aria-current=page]').textContent`),'Floratas');
     await evaluate(`document.querySelector('#ancestry-filter').value='curinqueas';document.querySelector('#ancestry-filter').dispatchEvent(new Event('input'))`);
     assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li:not([hidden])').length`),1,'Busca sem acentos');

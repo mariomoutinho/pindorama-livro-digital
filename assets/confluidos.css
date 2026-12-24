@@ -1,0 +1,13 @@
+.confluidos-page .masthead{background-image:url('ancestralidades/confluidos/banner.screen.webp')}
+.confluidos-page .topbar,.confluidos-page footer{background-color:#3e3044}
+.confluidos-page .topbar .active{background-color:#604462}
+.confluidos-page .epigraph{border-color:#9b7840;color:#59415d}
+.confluidos-page .characters{width:36%;max-width:390px}
+.confluidos-page .traits{border-color:#a78348}
+.confluidos-page .traits h2{color:#614366}
+.confluidos-page .trait h3{color:#614366}
+.confluidos-page .trait .medallion{background:none;object-fit:contain}
+@media(max-width:768px){
+ .confluidos-page .masthead,.confluidos-page.has-mobile-ui .masthead{background-image:url('ancestralidades/confluidos/banner.small.webp')}
+ .confluidos-page .characters{float:none;width:min(80%,400px);margin:0 auto 22px}
+}

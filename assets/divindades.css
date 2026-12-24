@@ -1,0 +1,14 @@
+.divindades-page .world-sidebar{max-height:calc(100vh - 40px);overflow:auto}
+.divindades-page .world-sidebar summary{cursor:pointer;text-align:center;font-size:19px;font-weight:bold;color:#652b20}
+.divindades-page .world-sidebar details[open] summary{margin-bottom:14px}
+.divindades-page .source-note{border-left:3px solid #a57f42;padding:12px 16px;background:#f3e3be;line-height:1.55}
+.divindades-page .chapter-section p:first-of-type:first-letter{float:none;font-size:inherit;line-height:inherit;margin:0;color:inherit}
+.divindades-page .chapter-section p{overflow-wrap:anywhere}
+.divindades-page .deity-section .era-subtitle{font-style:italic;color:#705b3d}
+.deity-table-wrap{max-width:100%;overflow-x:auto}
+.deity-table-wrap table{width:100%;border-collapse:collapse;min-width:560px;background:#f4e5c2;line-height:1.5}
+.deity-table-wrap caption{text-align:left;font-weight:bold;color:#652b20;padding:8px}
+.deity-table-wrap th,.deity-table-wrap td{border:1px solid #b99b6e;padding:10px;text-align:left;vertical-align:top}
+.deity-table-wrap thead{background:#e7cea0;color:#63291d}
+.deity-reference{padding:0 0 8px}
+@media(max-width:768px){.divindades-page .world-sidebar{max-height:none}.divindades-page .chapter-section{scroll-margin-top:95px}}

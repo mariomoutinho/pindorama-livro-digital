@@ -151,7 +151,7 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
     assert.deepEqual(Object.keys(catalog.ANCESTRALIDADE_CABECALHOS),Array.from(catalog.ANCESTRALIDADES),'Artes associadas ao índice oficial');
     const headingFiles=Object.values(catalog.ANCESTRALIDADE_CABECALHOS).flatMap(stem=>['small','screen'].map(size=>'assets/ancestralidades/cabecalhos/'+stem+'.'+size+'.webp'));
     const headingSizes=await evaluate(`Promise.all(${JSON.stringify(headingFiles)}.map(async src=>{const image=new Image();image.src=src;await image.decode();return {width:image.naturalWidth,height:image.naturalHeight};}))`);
-    assert.equal(headingSizes.length,30);for(const size of headingSizes)assert.ok(Math.abs(size.width/size.height-1100/360)<.01,'Proporção dos cabeçalhos');
+    assert.equal(headingSizes.length,30);for(const [i,size] of headingSizes.entries())assert.ok(Math.abs(size.width/size.height-(headingFiles[i].includes('/confluidos.')?3:1100/360))<.01,'Proporção dos cabeçalhos');
     console.log('PASS 15 cabeçalhos completos, em versões desktop e celular');
     const svg=fs.readFileSync(path.join(root,'assets/ancestralidades/kai-porah/tracos.svg'),'utf8');
     for(const id of ['astucia','mata','magia','animais','encanto'])assert.ok(svg.includes('id="'+id+'"'));

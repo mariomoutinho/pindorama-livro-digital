@@ -11,6 +11,7 @@
     previous:'<path d="m15 5-7 7 7 7"/>',
     next:'<path d="m9 5 7 7-7 7"/>',
     search:'<circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/>'
+    ,divine:'<circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/>'
   };
   const icon = name => '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+paths[name]+'</svg>';
   window.PindoramaIcons = icon;
@@ -22,7 +23,7 @@
     dock.setAttribute('aria-label', sheet ? 'Navegação do painel de povos' : 'Navegação do livro');
     const items = [
       ['home','Início','index.html#inicio'], ['world','Mundo','mundo.html'],
-      ['peoples','Povos',null], ['traits','Traços',onWorld ? 'index.html#tracos' : '#tracos']
+      ['peoples','Povos',null], ['divine','Deuses','divindades.html#conteudo'], ['traits','Traços',onWorld ? 'index.html#tracos' : '#tracos']
     ];
     for (const [section,label,href] of items) {
       const item = document.createElement(href ? 'a' : 'button');
@@ -104,7 +105,7 @@
     const reading = scrollY > 100;
     document.body.classList.toggle('is-reading', reading); top.hidden = scrollY < 360;
     const traits = document.querySelector('#tracos');
-    const section = traits && traits.getBoundingClientRect().top < innerHeight*.6 ? 'traits' : onWorld ? 'world' : 'peoples';
+    const section = document.body.classList.contains('divindades-page') ? 'divine' : traits && traits.getBoundingClientRect().top < innerHeight*.6 ? 'traits' : onWorld ? 'world' : 'peoples';
     document.querySelectorAll('.mobile-dock').forEach(nav => {
       nav.querySelectorAll('[data-section]').forEach(item => {
         const active = item.dataset.section === (nav.classList.contains('sheet-dock') ? 'peoples' : section);
