@@ -1,0 +1,11 @@
+.ancestry-slideshow[hidden]{display:none}
+.characters[data-gallery].has-gallery .ancestry-slideshow{display:block}
+.ancestry-slideshow .slideshow-main{display:block;position:relative;width:100%;height:clamp(350px,36vw,500px);border:0;padding:6px;background:transparent;cursor:zoom-in}
+.ancestry-slideshow .slideshow-image{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:contain;opacity:1;transition:opacity .25s ease}
+.ancestry-slideshow .slideshow-image.is-entering,.ancestry-slideshow .slideshow-image.is-leaving{opacity:0}
+.slideshow-thumbnails{position:relative;display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;touch-action:pan-x pan-y;scrollbar-width:thin;padding:8px 4px 10px}
+.slideshow-thumbnail{flex:0 0 78px;height:110px;border:1px solid #aa8953;border-radius:6px;padding:4px;background:transparent;cursor:pointer}
+.slideshow-thumbnail[aria-pressed=true]{border:2px solid #655e33;background:#70844b20}
+.slideshow-thumbnail img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:768px){.ancestry-slideshow .slideshow-main{height:clamp(350px,85vw,460px)}.slideshow-thumbnail{flex-basis:72px;height:102px}}
+@media(prefers-reduced-motion:reduce){.ancestry-slideshow .slideshow-image{transition:none}.slideshow-thumbnails{scroll-behavior:auto}}

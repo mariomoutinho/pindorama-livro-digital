@@ -109,16 +109,16 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
       fs.writeFileSync(path.join(artifacts,'kai-'+width+'.png'),Buffer.from(shot.data,'base64'));
       console.log('PASS conteúdo, layout, índice inicialmente fechado, toque dentro/fora, Esc e pesquisa:',width+'px');
     }
-    for(const page of ['index.html','mundo.html']){
+    for(const page of ['floratas.html','mundo.html']){
       await navigate(page);
-      if(page==='index.html'){
+      if(page==='floratas.html'){
         await evaluate(`document.fonts.ready`);
         assert.equal(await evaluate(`(()=>{const image=document.querySelector('.ancestry-heading img');return image.complete&&image.naturalWidth>0&&image.currentSrc.includes('/cabecalhos/floratas.');})()`),true,'Arte dos Floratas carregada');
         const clip=await evaluate(`(()=>{const r=document.querySelector('.ancestry-heading').getBoundingClientRect();return {x:r.x,y:r.y+scrollY,width:r.width,height:r.height};})()`);
         const image=await command('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{...clip,scale:1}});
         fs.writeFileSync(path.join(artifacts,'floratas-heading-320.png'),Buffer.from(image.data,'base64'));
       }
-      if(page==='index.html')assert.equal(await evaluate(`JSON.stringify([...document.querySelectorAll('#story p')].map(p=>p.textContent))===JSON.stringify(FLORATAS.paragraphs)`),true,'Floratas preservados');
+      if(page==='floratas.html')assert.equal(await evaluate(`JSON.stringify([...document.querySelectorAll('#story p')].map(p=>p.textContent))===JSON.stringify(FLORATAS.paragraphs)`),true,'Floratas preservados');
       await evaluate(`document.querySelector('.ancestry-open').click()`);
       assert.equal(await evaluate(`document.querySelector('#ancestry-index a[href^="kai-porah.html"]').textContent`),'Kai’porah');
       await evaluate(`document.querySelector('#ancestry-index a[href^="kai-porah.html"]').click()`);
@@ -130,7 +130,7 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
     const optimized=JSON.parse(fs.readFileSync(path.join(root,'scripts/image-optimization.json'),'utf8'));
     const variants=new Map(optimized.flatMap(entry=>entry.variants.map(variant=>[variant.file,entry])));
     const variantDimensions=new Map(optimized.flatMap(entry=>entry.variants.map(variant=>[variant.file,variant])));
-    for(const [width,dpr] of [[1440,1],[390,1],[390,2]])for(const page of ['index.html','kai-porah.html','mundo.html']){
+    for(const [width,dpr] of [[1440,1],[390,1],[390,2]])for(const page of ['floratas.html','kai-porah.html','mundo.html']){
       await command('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:dpr,mobile:width<600});
       await navigate(page);
       await evaluate(`document.fonts.ready`);
@@ -148,11 +148,11 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
       console.log('PASS imagens responsivas, carregamento e proporção:',page,width+'px @'+dpr+'x',Math.round(before/1024)+' -> '+Math.round(bytes/1024)+' KB');
     }
     const catalog={};require('node:vm').runInNewContext(fs.readFileSync(path.join(root,'content/ancestralidades/index.js'),'utf8'),{window:catalog});
-    assert.deepEqual(Object.keys(catalog.ANCESTRALIDADE_CABECALHOS),Array.from(catalog.ANCESTRALIDADES).filter(name=>name!=='Jaguaretês'),'Artes associadas ao índice oficial');
+    assert.deepEqual(Object.keys(catalog.ANCESTRALIDADE_CABECALHOS),Array.from(catalog.ANCESTRALIDADES).filter(name=>!['Jaguaretês','Humano','Matuyús'].includes(name)),'Artes disponíveis associadas ao índice oficial; Jaguaretês e Matuyús possuem cabeçalhos próprios');
     const headingFiles=Object.values(catalog.ANCESTRALIDADE_CABECALHOS).flatMap(stem=>['small','screen'].map(size=>'assets/ancestralidades/cabecalhos/'+stem+'.'+size+'.webp'));
     const headingSizes=await evaluate(`Promise.all(${JSON.stringify(headingFiles)}.map(async src=>{const image=new Image();image.src=src;await image.decode();return {width:image.naturalWidth,height:image.naturalHeight};}))`);
-    assert.equal(headingSizes.length,30);for(const [i,size] of headingSizes.entries())assert.ok(Math.abs(size.width/size.height-(headingFiles[i].includes('/confluidos.')?3:1100/360))<.01,'Proporção dos cabeçalhos');
-    console.log('PASS 15 cabeçalhos completos, em versões desktop e celular');
+    assert.equal(headingSizes.length,Object.keys(catalog.ANCESTRALIDADE_CABECALHOS).length*2);for(const [i,size] of headingSizes.entries())assert.ok(Math.abs(size.width/size.height-(headingFiles[i].includes('/confluidos.')?3:1100/360))<.01,'Proporção dos cabeçalhos');
+    console.log('PASS '+Object.keys(catalog.ANCESTRALIDADE_CABECALHOS).length+' cabeçalhos disponíveis, em versões desktop e celular');
     const svg=fs.readFileSync(path.join(root,'assets/ancestralidades/kai-porah/tracos.svg'),'utf8');
     for(const id of ['astucia','mata','magia','animais','encanto'])assert.ok(svg.includes('id="'+id+'"'));
     assert.deepEqual(failures,[],'Recursos sem erro HTTP');assert.deepEqual(runtimeErrors,[],'JavaScript sem exceções');

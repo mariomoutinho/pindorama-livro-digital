@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 76">
+  <defs>
+    <g id="anel" fill="none" stroke="currentColor">
+      <circle cx="38" cy="38" r="33" stroke-width="1.5"/>
+      <circle cx="38" cy="38" r="29" stroke-width="1" stroke-dasharray="2 4"/>
+      <path d="m38 2 3 3-3 3-3-3Zm0 66 3 3-3 3-3-3ZM2 38l3-3 3 3-3 3Zm66 0 3-3 3 3-3 3Z" fill="currentColor"/>
+    </g>
+  </defs>
+  <symbol id="transformacao-anfibia" viewBox="0 0 76 76">
+    <use href="#anel"/>
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M27 18c14 7 18 15 13 24-5 9-3 12 8 15-2-7-1-10 7-14-12 1-15-1-12-9 3-8-1-14-7-17M40 44l6 5m-14-23 8-1m-6 8 9-1"/>
+      <path d="M17 49q5-5 10 0t10 0M18 56q5-5 10 0t10 0M45 57l5 3 7-7"/>
+    </g>
+  </symbol>
+  <symbol id="filhos-das-aguas" viewBox="0 0 76 76">
+    <use href="#anel"/>
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19 31q12-14 24 0-12 14-24 0Zm0 0-6-7v14Zm14-7 3-6 4 7M37 48q10-12 20 0-10 12-20 0Zm0 0-5-6v12Z"/>
+      <circle cx="36" cy="30" r="1.2" fill="currentColor"/><circle cx="51" cy="47" r="1.2" fill="currentColor"/>
+      <path d="M19 47q-4-5-2-10m29-15q10 0 12 9M20 58q9 5 17 1m21-20q4 7 1 14"/>
+    </g>
+  </symbol>
+  <symbol id="melodia-fascinante" viewBox="0 0 76 76">
+    <use href="#anel"/>
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M39 53C22 47 17 34 25 28c4-4 8-2 10 0 1-8 8-9 12-5 5-2 10 3 8 9 7 5 1 14-16 21Z"/>
+      <path d="m39 49-5-19m7 17 4-21m-9 21L26 31m17 15 9-12M18 28q-5 10 1 19m-6-24q-9 15 0 28m45-31q5 4 5 11"/>
+      <path d="M34 54h10l-2 5h-7Z"/>
+    </g>
+  </symbol>
+  <symbol id="aparencia-encantada" viewBox="0 0 76 76">
+    <use href="#anel"/>
+    <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="38" cy="38" r="14"/>
+      <path d="M30 37a8 8 0 0 1 8-8M21 49q17 17 34 0M38 13v7m-4-3h8M17 31v6m-3-3h6m38 10v6m-3-3h6M52 20l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/>
+      <circle cx="38" cy="57" r="2" fill="currentColor"/>
+    </g>
+  </symbol>
+</svg>

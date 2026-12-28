@@ -1,0 +1,30 @@
+{
+  "epigraph": "“Se em alto-mar você for navegar, dos Oiáras deve se lembrar.” — Raniere da Ciranda da Ilha, Unhabá Feiticeire.",
+  "paragraphs": [
+    "Entre as profundezas dos oceanos, as correntezas dos grandes rios e as raízes dos manguezais, habitam os Oiáras, encantados cuja existência está intimamente ligada às águas de Pindorama. Excelentes nadadores, possuem a capacidade de respirar debaixo d’água e de se comunicar com as criaturas aquáticas. Quando submersos, apresentam caudas que lhes permitem movimentar-se com surpreendente velocidade e agilidade. Em terra firme, suas caudas dão lugar a pernas e pés, permitindo-lhes transitar naturalmente entre os dois ambientes.",
+    "A aparência dos Oiáras é tão diversa quanto as criaturas que habitam as águas. Alguns possuem escamas delicadas e coloridas, enquanto outros apresentam características semelhantes às de tubarões, arraias, enguias e outras criaturas aquáticas. Nadadeiras, membranas entre os dedos, dentes pontiagudos e marcas bioluminescentes são algumas das características que podem apresentar. Sua beleza assume inúmeras formas, podendo despertar admiração, fascínio ou mesmo temor entre os demais povos.",
+    "Segundo suas tradições, os primeiros Oiáras manifestaram-se nos lugares onde as águas doces de Axumewá encontram as águas salgadas de Yaomí. Da vontade conjunta dessas duas divindades, por meio da Confluência, surgiu uma ancestralidade capaz de habitar ambos os domínios. Por essa razão, os estuários e manguezais possuem especial importância espiritual para muitos Oiáras, que os reconhecem como territórios sagrados onde as forças das duas divindades se encontram.",
+    "Novos Oiáras podem se manifestar quando escamas naturalmente desprendidas de outros membros de sua ancestralidade entram em contato com águas suficientemente enriquecidas de Brazix. Sob determinadas condições, essas escamas tornam-se catalisadoras da Confluência, possibilitando a manifestação de uma nova vida. A preservação desses territórios é, portanto, fundamental para a continuidade de sua ancestralidade, tornando a degradação das águas e a exploração indiscriminada da essência ameaças à própria existência de seu povo.",
+    "Ao longo dos séculos, os Oiáras estabeleceram grandes civilizações subaquáticas, erguendo cidades entre recifes, cavernas, formações rochosas e leitos de rios. Enquanto algumas comunidades constituíram verdadeiros reinos, outras adotaram costumes itinerantes, acompanhando as correntes e os ciclos das águas. Aqueles que escolheram viver em terra firme estabeleceram-se predominantemente em comunidades ribeirinhas e costeiras, pois o contato frequente com a água é indispensável à manutenção de sua vitalidade e à recuperação de suas energias mágicas. Nessas comunidades, tornaram-se navegadores, comerciantes, artistas e aventureiros. Muito antes da chegada dos povos caucázis, os Oiáras já mantinham relações comerciais com os Tapuias, compartilhando conhecimentos sobre as águas e suas criaturas. A própria forma de concha do Aqüé preserva a memória dessas antigas relações.",
+    "Entre os Oiáras, poucos bens são tão preciosos quanto a memória. Suas histórias, conhecimentos e tradições são preservados principalmente através de cantos transmitidos entre gerações. Suas melodias narram acontecimentos de tempos remotos, descrevem rotas marítimas, celebram grandes feitos e perpetuam a lembrança daqueles que já partiram. Os grandes cantores são respeitados como guardiões da história, e alguns dedicam suas vidas a percorrer diferentes comunidades, recolhendo e compartilhando suas tradições. Para muitos Oiáras, permitir que uma história seja esquecida é perder uma parte da própria ancestralidade.",
+    "A musicalidade também está presente em suas atividades cotidianas, acompanhando o trabalho, as celebrações, os cortejos, os rituais religiosos e as despedidas. Embora nem todo canto possua propriedades mágicas, os Oiáras apresentam uma afinidade natural com o Soprar, sendo capazes de manifestar encantamentos através de suas vozes. Dizem que algumas de suas mais antigas melodias ainda preservam histórias de civilizações desaparecidas e acontecimentos que há muito foram esquecidos pelos povos da superfície."
+  ],
+  "traits": [
+    {
+      "title": "Transformação Anfíbia.",
+      "text": "Você pode respirar debaixo d’água e possui uma cauda que fornece deslocamento de natação de 12m e +1 em Defesa enquanto estiver submerso. Fora d’água, sua cauda desaparece e dá lugar a pernas, concedendo deslocamento terrestre de 9m. Se permanecer mais de um dia sem contato com a água, você não recupera PM com descanso até voltar para a água, ou, pelo menos, tomar um bom banho!"
+    },
+    {
+      "title": "Filhos das Águas.",
+      "text": "Você pode se comunicar com criaturas aquáticas, sejam elas de água doce ou salgada."
+    },
+    {
+      "title": "Melodia Fascinante.",
+      "text": "Você pode lançar duas magias à sua escolha entre Amedrontar, Comando, Despedaçar, Enfeitiçar, Hipnotismo e Sono. O atributo-chave dessas magias é Carisma. Caso aprenda novamente uma dessas magias, seu custo diminui em 1 PM."
+    },
+    {
+      "title": "Aparência Encantada.",
+      "text": "Você recebe +1 em testes de Carisma."
+    }
+  ]
+}

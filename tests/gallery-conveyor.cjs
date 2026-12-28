@@ -1,6 +1,6 @@
 ﻿const assert=require('node:assert/strict');
 const checkGallery=require('./gallery-assertions.cjs');
-const pages=[['index.html',7],['kai-porah.html',9],['confluidos.html',7],['muiraquitas.html',7],['candango.html',6]];
+const pages=[['floratas.html',7],['kai-porah.html',9],['confluidos.html',7],['muiraquitas.html',7],['candango.html',6]];
 require('./browser.cjs')(async browser=>{
  const {evaluate,until,navigate,viewport,key,command,delay,screenshot}=browser;
  const heights=new Map();

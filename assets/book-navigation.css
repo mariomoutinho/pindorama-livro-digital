@@ -1,0 +1,20 @@
+/* Navegação editorial compartilhada. Não interfere nas artes das ancestralidades. */
+.brand{text-decoration:none}
+.topbar{gap:4px}
+.topbar>a,.topbar .world-menu>a,.topbar .ancestry-menu>a{font-size:16px}
+.topbar .ancestry-menu{display:flex;align-items:stretch}
+.topbar .ancestry-menu>a{display:flex;align-items:center}
+.topbar .ancestry-menu .ancestry-open{padding:8px 10px;border-left:1px solid #a88a59;font-size:13px}
+.ancestry-menu.current{background:#722d22;outline:1px solid #c8a165}
+.chapters-menu{position:relative}
+.chapters-menu summary{cursor:pointer;padding:9px 15px;min-height:40px}
+.chapters-menu summary:focus-visible{outline:3px solid #c88021;outline-offset:3px}
+.chapters-submenu{position:absolute;right:0;top:100%;width:280px;max-height:70vh;overflow:auto;background:#263b26;border:1px solid #bc9459;box-shadow:0 5px 12px #0008}
+.topbar .chapters-submenu a,.chapters-submenu>span{display:block;padding:12px 15px;font-size:15px;line-height:1.3}
+.chapters-submenu small{display:block;font-size:12px;color:#d5be8d;margin-top:3px}
+.topbar [aria-current=page]{background:#722d22}
+.ancestry-directory-link{display:block;margin:12px 0;padding:10px;border-block:1px solid #b99b66;text-align:center}
+@media(max-width:768px){
+  #ancestry-dialog .ancestry-directory-link{margin:6px 0 0;padding:8px;font-size:14px;min-height:40px;flex-shrink:0}
+  body.home-page .mobile-dock [data-section=traits],body.ancestralidades-page .mobile-dock [data-section=traits]{font-size:11px}
+}

@@ -8,6 +8,15 @@
   const current = document.body.dataset.ancestry || (document.querySelector('#floratas') ? 'Floratas' : null);
   let opener = null, closingTimer = null;
 
+  const directory = document.createElement('a');
+  directory.className = 'ancestry-directory-link'; directory.href = 'ancestralidades.html';
+  directory.textContent = 'Ver o índice ilustrado de ancestralidades →';
+  list.after(directory);
+  document.querySelectorAll('.chapters-menu').forEach(menu => {
+    document.addEventListener('click', event => { if (!menu.contains(event.target)) menu.open = false; });
+    menu.addEventListener('keydown', event => { if (event.key === 'Escape') { menu.open = false; menu.querySelector('summary').focus(); } });
+  });
+
   document.querySelectorAll('.world-menu').forEach(menu => {
     const toggle = menu.querySelector('.world-toggle');
     function setOpen(open) { toggle.setAttribute('aria-expanded', String(open)); menu.classList.toggle('open', open); }

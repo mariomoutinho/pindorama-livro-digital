@@ -1,0 +1,40 @@
+.matuyus-page{--wine:#7c3825;--olive:#305b3c;--gold:#ab7f3c}
+.matuyus-page .page{background:#ead2a3 url('pergaminho-continuo.svg') repeat}
+.matuyus-page .masthead{height:clamp(150px,12.7vw,190px);background-image:url('ancestralidades/kai-porah/kit/banner.screen.webp')}
+.matuyus-page .topbar,.matuyus-page footer{background-color:#253f2c}
+.matuyus-page .layout{max-width:1200px;padding-top:clamp(110px,12vw,180px)}
+.matuyus-page .matuyus-frame{width:100%;height:auto;pointer-events:none}
+.matuyus-page .ancestry-heading{width:min(76%,760px);margin:0 auto 28px}
+.matuyus-page .epigraph{max-width:780px;margin:0 auto 28px;color:#614231;border-color:#a26731;font-style:normal;line-height:1.6}
+.matuyus-page .characters{float:right;width:43%;max-width:470px;margin:0 0 24px 30px}
+.matuyus-page .characters.has-gallery>img{display:none}
+.matuyus-page .characters>img{height:calc(clamp(350px,36vw,500px) + 128px);object-fit:contain}
+.matuyus-page .story p{line-height:1.75}
+.matuyus-page .traits{border-color:#a47a43;background:#f0deb6}
+.matuyus-page .traits h2{color:#3a5435;background:#dfd8ad;border-color:#a47a43}
+.matuyus-page .trait{gap:18px;line-height:1.65}
+.matuyus-page .trait h3{display:block;margin:0 0 8px;color:#704026;font-size:21px}
+.matuyus-page .trait p{display:block;margin:0 0 12px;font-size:18px;line-height:1.7}
+.matuyus-page .matuyus-medallion{background:none;object-fit:contain}
+.matuyus-page .curupira-form{border-top:3px double #9a7c49;margin-top:12px}
+.matuyus-page .curupira-powers{border-left:3px solid #70814a;margin:0 0 10px 36px;padding-left:18px;background:#657c3a08}
+.matuyus-page .curupira-powers .trait h3{color:#35553b;font-size:20px}
+.matuyus-page .curupira-powers .medallion{flex-basis:64px;width:64px;height:64px}
+.matuyus-page .matuyus-divider{height:28px;margin:30px auto 15px;max-width:720px;border-top:1px solid #9d814b;border-bottom:3px double #9d814b;position:relative;clear:both}
+.matuyus-page .matuyus-divider:after{content:'✦';position:absolute;top:-12px;left:calc(50% - 12px);padding:0 6px;background:#ead2a3;color:#7a653b}
+@media(max-width:1000px){.matuyus-page .characters{float:none;width:min(100%,470px);margin:0 auto 26px}}
+@media(max-width:768px){
+ .matuyus-page.has-mobile-ui .masthead{height:var(--mobile-header-height);background-image:url('ancestralidades/kai-porah/kit/banner.small.webp')}
+ .matuyus-page.has-mobile-ui.is-reading .masthead{height:66px}
+ .matuyus-page .layout{padding-top:clamp(65px,12vw,100px)}
+ .matuyus-page .ancestry-heading{width:86%;margin-bottom:24px}
+ .matuyus-page .epigraph{font-size:17px;margin-inline:8px}
+ .matuyus-page .characters{float:none;width:min(100%,470px);margin:0 auto 28px}
+ .matuyus-page .characters>img{height:calc(clamp(350px,85vw,460px) + 120px)}
+ .matuyus-page .trait{display:flow-root}
+ .matuyus-page .matuyus-medallion,.matuyus-page .curupira-powers .medallion{float:left;width:52px;height:52px;margin:0 12px 8px 0}
+ .matuyus-page .trait>div{display:contents}
+ .matuyus-page .trait h3,.matuyus-page .curupira-powers .trait h3{font-size:18px}
+ .matuyus-page .trait p{font-size:17px;line-height:1.7}
+ .matuyus-page .curupira-powers{margin-left:4px;padding-left:10px;border-left-width:2px}
+}

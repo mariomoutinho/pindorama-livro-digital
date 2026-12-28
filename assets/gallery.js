@@ -1,7 +1,7 @@
 ﻿'use strict';
 (() => {
   class AncestryGallery {
-    constructor(host, items, label) {
+    constructor(host, items, label, options = {}) {
       if (host.ancestryGallery) return host.ancestryGallery;
       this.host = host;
       this.items = items;
@@ -15,6 +15,9 @@
       this.duration = 0;
       this.layouts = [];
       host.ancestryGallery = this;
+
+      // Variantes reutilizam imagens e ampliação sem inicializar a esteira contínua.
+      if (options.view === 'slideshow') return;
 
       this.root = document.createElement('div');
       this.root.className = 'ancestry-gallery ancestry-conveyor';

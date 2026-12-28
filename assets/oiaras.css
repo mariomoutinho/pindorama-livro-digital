@@ -1,0 +1,28 @@
+/* Personalizações locais; a navegação e a galeria são componentes compartilhados. */
+.oiaras-page {--wine:#174650;--olive:#29534d;--gold:#b68d51}
+.oiaras-page .masthead {height:clamp(150px,12.7vw,190px);background-image:url('ancestralidades/kai-porah/kit/banner.screen.webp');background-position:center}
+.oiaras-page .topbar,.oiaras-page footer {background-color:#193f43}
+.oiaras-page .topbar .active {background:#285a59}
+.oiaras-page .layout {padding-top:clamp(100px,10vw,150px)}
+.oiaras-page .oiaras-frame {width:100%;height:auto;max-width:none;object-fit:contain}
+.oiaras-page .ancestry-heading {width:min(100%,800px);margin:0 auto 24px}
+.oiaras-page .epigraph {max-width:760px;margin:0 auto 28px;border-color:#678e81;color:#254e50;font-style:normal}
+.oiaras-page .characters {float:none;width:min(100%,500px);margin:0 auto 24px}
+.oiaras-page .conveyor-item:focus-visible {outline-color:#326d70}
+.oiaras-page .oiaras-divider {display:block;width:min(100%,720px);height:auto;margin:32px auto 18px}
+.oiaras-page .traits {border-color:#8b8d61;background:#eee0bb}
+.oiaras-page .traits h2 {background:#dae0bc;color:#174650;border-color:#98a17c}
+.oiaras-page .trait {border-color:#b5b68b}
+.oiaras-page .trait h3 {color:#174650}
+.oiaras-page .trait p {margin-left:0}
+.oiaras-page .oiaras-medallion {background:radial-gradient(circle at 36% 30%,#347877,#1b4951 65%,#12323c 72%,transparent 73%);color:#e2c789;border-radius:50%}
+@media(max-width:768px){
+ .oiaras-page .masthead,.oiaras-page.has-mobile-ui .masthead {background-image:url('ancestralidades/kai-porah/kit/banner.small.webp')}
+ .oiaras-page.has-mobile-ui .masthead {height:var(--mobile-header-height)}
+ .oiaras-page.has-mobile-ui.is-reading .masthead {height:66px}
+ .oiaras-page .layout {padding-top:clamp(58px,8vw,80px)}
+ .oiaras-page .ancestry-heading {width:82%;margin-bottom:22px}
+ .oiaras-page .epigraph {margin-left:12px;margin-right:12px}
+ .oiaras-page .mobile-dock {background:linear-gradient(#285855,#173c42)}
+ .oiaras-page .mobile-dock .is-active {background:linear-gradient(125deg,#527f6b,#30605c)}
+}

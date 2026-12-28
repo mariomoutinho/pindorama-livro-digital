@@ -1,0 +1,71 @@
+@font-face{font-family:'Cinzel Decorative';src:url('fonts/CinzelDecorative-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+.editorial-page .masthead{height:126px;background:#253521 url('ancestralidades/kai-porah/kit/banner.screen.webp') center/cover}
+.editorial-page .brand{font-size:34px;bottom:22px}
+.editorial-page .brand img{width:46px}
+.editorial-paper{background:#ead2a3 url('pergaminho-continuo.svg') repeat;overflow:hidden}
+.folio{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#73613f}
+.cover{position:relative;isolation:isolate;text-align:center;padding:65px 30px 0;border-bottom:3px double #a6854b}
+.cover:before{content:'';position:absolute;z-index:-1;inset:20px 20px 12px;border:1px solid #a6854b;outline:1px solid #a6854b;outline-offset:6px;pointer-events:none}
+.cover .folio{margin:0 0 25px}
+.cover h1{font:700 clamp(36px,6.8vw,94px)/1.15 'Cinzel Decorative',Georgia,serif;letter-spacing:.05em;color:#652b20;margin:0}
+.cover-subtitle{font-size:clamp(19px,2vw,27px);letter-spacing:2px;margin:12px 0 28px}
+.cover-quote{max-width:650px;margin:0 auto;font-size:clamp(19px,2.1vw,26px);line-height:1.55;font-style:italic;color:#53603b}
+.cover-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px 42px;margin:30px auto 12px}
+.cover-actions>a{display:inline-block;padding:12px 20px;border:1px solid #637045;text-decoration:none;background:#344a30;color:#fff0c9;font-size:17px}
+.cover-actions>a:hover{background:#4a5d37}
+.pending-action{display:inline-flex;flex-direction:column;gap:4px;font-size:17px;color:#655539}
+.pending-action small{font-size:12px;font-style:italic}
+.cover-panorama{margin:26px -30px 0;position:relative}
+.cover-panorama img{display:block;width:100%;height:auto;object-fit:cover}
+.cover-panorama figcaption{font-size:12px;line-height:1.5;margin:0;padding:10px 24px 26px;color:#635332}
+.editorial-intro{max-width:880px;margin:auto;padding:65px 45px 60px;text-align:center}
+.editorial-intro h2,.contents-heading h2,.directory-heading h1{font-weight:normal;color:#652b20;font-size:clamp(30px,3.2vw,43px);line-height:1.2;margin:0 0 24px}
+.editorial-intro p{font-size:19px;line-height:1.8;margin:0 0 18px}
+.editorial-intro p:last-child{font-style:italic;color:#53603b}
+.editorial-intro:before,.contents-heading:before{content:'✦';display:block;color:#a1783d;font-size:24px;margin:0 auto 24px}
+.contents{padding:0 6% 75px;scroll-margin-top:90px}
+.contents-heading{text-align:center;border-top:1px solid #aa8857;padding:28px 0 12px}
+.contents-heading .folio{margin:0 0 10px}
+.chapter-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:50px}
+.chapter-entry{position:relative;padding:27px 0;border-bottom:1px solid #b3935b}
+.chapter-content{display:grid;grid-template-columns:145px minmax(0,1fr);gap:22px;text-decoration:none;height:100%;align-items:center}
+a.chapter-content:hover h3{text-decoration:underline;text-underline-offset:5px}
+.chapter-content img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.chapter-number{display:block;font-size:12px;color:#776141;letter-spacing:2px;margin-bottom:8px}
+.chapter-content h3{font-size:24px;font-weight:normal;color:#652b20;margin:0 0 8px;line-height:1.2}
+.chapter-content p{font-size:16px;line-height:1.55;margin:0 0 10px}
+.chapter-status{font-size:12px;color:#655539;font-style:italic}
+.chapter-turn{font-size:13px;color:#46532b}
+.directory-heading{text-align:center;max-width:800px;margin:auto;padding:55px 30px 30px}
+.directory-heading p:not(.folio){font-size:18px;line-height:1.7}
+.directory-list{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px 45px;padding:0 6% 70px;margin:0}
+.directory-list>li{border-bottom:1px solid #a98952;padding-bottom:28px;min-width:0}
+.ancestry-preview{display:flex;flex-direction:column;text-decoration:none;height:100%;padding:8px}
+.preview-art{display:grid;place-items:center;height:260px;margin-bottom:20px}
+.preview-art img{height:100%;width:100%;object-fit:contain;max-height:260px}
+.ancestry-preview h2{font-size:29px;font-weight:normal;color:#652b20;text-align:center;margin:0 0 15px}
+.ancestry-preview p{font-size:17px;line-height:1.65;margin:0 0 20px}
+.ancestry-preview .chapter-turn{margin-top:auto;text-align:center}
+.ancestry-preview:hover h2{text-decoration:underline;text-underline-offset:6px}
+.directory-forthcoming{margin:0 6% 65px;border-top:3px double #a6854b;padding-top:24px;text-align:center;line-height:1.7}
+.directory-forthcoming h2{font-size:23px;font-weight:normal;color:#652b20}
+.editorial-page .reading-actions{display:none}
+.editorial-page .ancestry-floating{display:none}
+.home-border{display:block;width:100%;height:auto;pointer-events:none}
+.home-title-art{display:block;width:min(100%,1000px);height:auto;margin:auto}
+.cover.has-final-art .cover-panorama img{aspect-ratio:auto;height:auto;object-fit:contain}
+@media(max-width:1100px){.chapter-list{column-gap:28px}.chapter-content{grid-template-columns:110px minmax(0,1fr);gap:17px}.directory-list{gap:25px}.preview-art{height:220px}}
+@media(max-width:768px){
+  .editorial-page.has-mobile-ui .masthead{height:var(--mobile-header-height);background-image:url('ancestralidades/kai-porah/kit/banner.small.webp')}
+  .editorial-page.has-mobile-ui.is-reading .masthead{height:66px}
+  .cover{padding:46px 24px 0}.cover:before{inset:15px 13px 12px;outline-offset:4px}
+  .cover .folio{font-size:10px;letter-spacing:2px;margin-bottom:22px}.cover h1{font-size:clamp(30px,7.6vw,58px);letter-spacing:.02em}
+  .cover-subtitle{font-size:18px;margin:12px 0 22px}.cover-quote{font-size:19px;max-width:480px}
+  .cover-actions{gap:20px 25px;margin-top:25px}.cover-actions>a{font-size:16px}.pending-action{font-size:16px}
+  .cover-panorama{margin:28px -24px 0}.cover-panorama img{aspect-ratio:4/1;object-position:center}.cover-panorama figcaption{font-size:11px;padding:12px 28px 26px}
+  .editorial-intro{padding:42px 28px 35px;text-align:left}.editorial-intro h2{text-align:center}.editorial-intro p{font-size:17px;line-height:1.75}
+  .contents{padding:0 24px 50px}.chapter-list{grid-template-columns:1fr}.chapter-content{grid-template-columns:100px minmax(0,1fr);gap:18px}.chapter-content h3{font-size:23px}.chapter-entry{padding:24px 0}
+  .directory-heading{padding:40px 24px 20px}.directory-list{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 24px 40px;gap:24px}.ancestry-preview{padding:0}.preview-art{height:210px}.ancestry-preview h2{font-size:25px}.ancestry-preview p{font-size:16px}
+}
+@media(max-width:480px){.directory-list{grid-template-columns:1fr}.preview-art{height:270px}.preview-art img{max-height:270px}.ancestry-preview p{max-width:380px;margin-inline:auto}.directory-list>li{padding-bottom:30px}.chapter-content{grid-template-columns:80px minmax(0,1fr);gap:15px}.chapter-content h3{font-size:21px}.cover-actions{flex-direction:column}.cover-panorama img{aspect-ratio:3/1}}
+@media(prefers-reduced-motion:reduce){.editorial-page *{scroll-behavior:auto}}

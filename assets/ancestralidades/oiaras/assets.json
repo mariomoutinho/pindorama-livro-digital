@@ -1,0 +1,191 @@
+[
+  {
+    "file": "guerreira-oceanos",
+    "bounds": {
+      "left": 2,
+      "top": 7,
+      "right": 440,
+      "bottom": 478
+    },
+    "screen": {
+      "file": "guerreira-oceanos.screen.webp",
+      "width": 459,
+      "height": 492,
+      "bytes": 103460
+    },
+    "small": {
+      "file": "guerreira-oceanos.small.webp",
+      "width": 336,
+      "height": 360,
+      "bytes": 54796
+    }
+  },
+  {
+    "file": "feiticeiro-profundezas",
+    "bounds": {
+      "left": 439,
+      "top": 6,
+      "right": 784,
+      "bottom": 487
+    },
+    "screen": {
+      "file": "feiticeiro-profundezas.screen.webp",
+      "width": 366,
+      "height": 502,
+      "bytes": 90488
+    },
+    "small": {
+      "file": "feiticeiro-profundezas.small.webp",
+      "width": 262,
+      "height": 360,
+      "bytes": 47108
+    }
+  },
+  {
+    "file": "ancia-memorias",
+    "bounds": {
+      "left": 787,
+      "top": 5,
+      "right": 1167,
+      "bottom": 472
+    },
+    "screen": {
+      "file": "ancia-memorias.screen.webp",
+      "width": 401,
+      "height": 488,
+      "bytes": 96170
+    },
+    "small": {
+      "file": "ancia-memorias.small.webp",
+      "width": 296,
+      "height": 360,
+      "bytes": 50894
+    }
+  },
+  {
+    "file": "ladino-manguezais",
+    "bounds": {
+      "left": 1203,
+      "top": 44,
+      "right": 1530,
+      "bottom": 466
+    },
+    "screen": {
+      "file": "ladino-manguezais.screen.webp",
+      "width": 348,
+      "height": 443,
+      "bytes": 69082
+    },
+    "small": {
+      "file": "ladino-manguezais.small.webp",
+      "width": 283,
+      "height": 360,
+      "bytes": 41510
+    }
+  },
+  {
+    "file": "sacerdote-duas-aguas",
+    "bounds": {
+      "left": 75,
+      "top": 471,
+      "right": 509,
+      "bottom": 1020
+    },
+    "screen": {
+      "file": "sacerdote-duas-aguas.screen.webp",
+      "width": 455,
+      "height": 570,
+      "bytes": 123258
+    },
+    "small": {
+      "file": "sacerdote-duas-aguas.small.webp",
+      "width": 287,
+      "height": 360,
+      "bytes": 53816
+    }
+  },
+  {
+    "file": "navegadora-ribeirinha",
+    "bounds": {
+      "left": 622,
+      "top": 475,
+      "right": 988,
+      "bottom": 1020
+    },
+    "screen": {
+      "file": "navegadora-ribeirinha.screen.webp",
+      "width": 387,
+      "height": 566,
+      "bytes": 94634
+    },
+    "small": {
+      "file": "navegadora-ribeirinha.small.webp",
+      "width": 246,
+      "height": 360,
+      "bytes": 42858
+    }
+  },
+  {
+    "file": "crianca-aguas",
+    "bounds": {
+      "left": 1075,
+      "top": 500,
+      "right": 1522,
+      "bottom": 1017
+    },
+    "screen": {
+      "file": "crianca-aguas.screen.webp",
+      "width": 468,
+      "height": 538,
+      "bytes": 86196
+    },
+    "small": {
+      "file": "crianca-aguas.small.webp",
+      "width": 313,
+      "height": 360,
+      "bytes": 43096
+    }
+  },
+  {
+    "file": "moldura-oiaras",
+    "bounds": {
+      "left": 21,
+      "top": 15,
+      "right": 2150,
+      "bottom": 683
+    },
+    "screen": {
+      "file": "moldura-oiaras.screen.webp",
+      "width": 1500,
+      "height": 483,
+      "bytes": 99582
+    },
+    "small": {
+      "file": "moldura-oiaras.small.webp",
+      "width": 720,
+      "height": 232,
+      "bytes": 34378
+    }
+  },
+  {
+    "file": "titulo-oiaras",
+    "bounds": {
+      "left": 138,
+      "top": 91,
+      "right": 2019,
+      "bottom": 657
+    },
+    "screen": {
+      "file": "titulo-oiaras.webp",
+      "width": 1100,
+      "height": 341,
+      "bytes": 168562
+    },
+    "small": {
+      "file": "titulo-oiaras.small.webp",
+      "width": 720,
+      "height": 223,
+      "bytes": 76346
+    }
+  }
+]

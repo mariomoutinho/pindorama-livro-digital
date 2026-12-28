@@ -1,0 +1,12 @@
+{
+  "cover": {
+    "src": "assets/home/capa-provisoria.screen.webp",
+    "small": "assets/home/capa-provisoria.small.webp",
+    "alt": "Aldeia suspensa entre árvores, com pontes, rio e cachoeiras, diante de montanhas e florestas ao pôr do sol.",
+    "caption": "Paisagem provisória do acervo do livro. A ilustração do Grande Brasil, o pau-brasil primordial plantado por Sãín, está em preparação.",
+    "provisional": true
+  },
+  "title": null,
+  "topBorder": null,
+  "bottomBorder": null
+}

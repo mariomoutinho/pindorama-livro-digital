@@ -7,13 +7,13 @@
     const folder = 'assets/ancestralidades/confluidos/';
 
     const items = [{
-        src: folder + 'personagem-quiantumare.screen.webp',
-        srcset: folder + 'personagem-quiantumare.small.webp 640w, ' +
-            folder + 'personagem-quiantumare.screen.webp 937w',
-        thumbnail: folder + 'personagem-quiantumare.small.webp',
-        width: 937,
-        height: 1679,
-        alt: 'Confluído de Quiantumaré com olhos amarelos e aura iridescente.'
+        src: folder + 'guerreiro-serpente-iridescente.screen.webp',
+        srcset: folder + 'guerreiro-serpente-iridescente.small.webp 270w, ' +
+            folder + 'guerreiro-serpente-iridescente.screen.webp 548w',
+        thumbnail: folder + 'guerreiro-serpente-iridescente.small.webp',
+        width: 548,
+        height: 730,
+        alt: 'Guerreiro confluído com serpente nos ombros, tatuagens, adornos dourados e tecidos e aura iridescentes.'
     }];
 
     const figures = [

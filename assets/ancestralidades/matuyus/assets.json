@@ -1,0 +1,146 @@
+{
+  "moldura-matuyus": {
+    "screen": {
+      "file": "moldura-matuyus.screen.webp",
+      "width": 1500,
+      "height": 277,
+      "bytes": 120284
+    },
+    "small": {
+      "file": "moldura-matuyus.small.webp",
+      "width": 720,
+      "height": 133,
+      "bytes": 36532
+    }
+  },
+  "titulo-matuyus": {
+    "screen": {
+      "file": "titulo-matuyus.screen.webp",
+      "width": 1056,
+      "height": 409,
+      "bytes": 153966
+    },
+    "small": {
+      "file": "titulo-matuyus.small.webp",
+      "width": 720,
+      "height": 279,
+      "bytes": 79530
+    }
+  },
+  "paje": {
+    "screen": {
+      "file": "paje.screen.webp",
+      "width": 533,
+      "height": 800,
+      "bytes": 131286
+    },
+    "small": {
+      "file": "paje.small.webp",
+      "width": 240,
+      "height": 360,
+      "bytes": 31508
+    },
+    "thumb": {
+      "file": "paje.thumb.webp",
+      "width": 107,
+      "height": 160,
+      "bytes": 7954
+    }
+  },
+  "ladina": {
+    "screen": {
+      "file": "ladina.screen.webp",
+      "width": 533,
+      "height": 800,
+      "bytes": 104118
+    },
+    "small": {
+      "file": "ladina.small.webp",
+      "width": 240,
+      "height": 360,
+      "bytes": 26944
+    },
+    "thumb": {
+      "file": "ladina.thumb.webp",
+      "width": 107,
+      "height": 160,
+      "bytes": 7726
+    }
+  },
+  "patrulheiro": {
+    "screen": {
+      "file": "patrulheiro.screen.webp",
+      "width": 533,
+      "height": 800,
+      "bytes": 123938
+    },
+    "small": {
+      "file": "patrulheiro.small.webp",
+      "width": 240,
+      "height": 360,
+      "bytes": 31096
+    },
+    "thumb": {
+      "file": "patrulheiro.thumb.webp",
+      "width": 107,
+      "height": 160,
+      "bytes": 8688
+    }
+  },
+  "pegadas-enganosas": {
+    "icon": {
+      "file": "pegadas-enganosas.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 17204
+    }
+  },
+  "assobio-desnorteador": {
+    "icon": {
+      "file": "assobio-desnorteador.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 16980
+    }
+  },
+  "forma-curupira": {
+    "icon": {
+      "file": "forma-curupira.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 18012
+    }
+  },
+  "protecao-antepassados": {
+    "icon": {
+      "file": "protecao-antepassados.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 18582
+    }
+  },
+  "dominio-chamas": {
+    "icon": {
+      "file": "dominio-chamas.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 18364
+    }
+  },
+  "fogo-ancestral": {
+    "icon": {
+      "file": "fogo-ancestral.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 18890
+    }
+  },
+  "controle-chamas": {
+    "icon": {
+      "file": "controle-chamas.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 17548
+    }
+  }
+}

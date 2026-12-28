@@ -1,0 +1,44 @@
+[
+  {
+    "stem": "moldura-candangos",
+    "bounds": {
+      "left": 12,
+      "top": 11,
+      "right": 2162,
+      "bottom": 699
+    },
+    "variants": [
+      {
+        "suffix": "screen",
+        "width": 1500,
+        "height": 492
+      },
+      {
+        "suffix": "small",
+        "width": 720,
+        "height": 236
+      }
+    ]
+  },
+  {
+    "stem": "titulo-candangos",
+    "bounds": {
+      "left": 136,
+      "top": 88,
+      "right": 2017,
+      "bottom": 635
+    },
+    "variants": [
+      {
+        "suffix": "screen",
+        "width": 1100,
+        "height": 330
+      },
+      {
+        "suffix": "small",
+        "width": 720,
+        "height": 216
+      }
+    ]
+  }
+]

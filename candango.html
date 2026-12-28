@@ -20,36 +20,33 @@
   <script src="assets/mobile-ui.js" defer></script>
   <script src="assets/gallery.js" defer></script>
   <script src="assets/candango-gallery.js" defer></script>
-</head>
+<link rel="stylesheet" href="assets/book-navigation.css"></head>
 
 <body class="candango-page" data-ancestry="Candango">
   <a class="skip" href="#candango">Ir para o conteúdo</a>
   <div class="book" id="inicio">
     <header class="masthead">
-      <div class="brand"><img src="assets/marca.webp" alt=""><span>PINDORAMA<small>RPG DE FANTASIA
-            BRASILEIRA</small></span></div>
+      <a class="brand" href="index.html" aria-label="Pindorama — página inicial"><img src="assets/marca.webp" alt=""><span>PINDORAMA<small>RPG DE FANTASIA
+            BRASILEIRA</small></span></a>
     </header>
     <nav class="topbar" aria-label="Navegação principal">
-      <a href="index.html#inicio">Início</a>
-      <div class="world-menu"><a href="mundo.html">O Mundo</a><button class="world-toggle" type="button"
-          aria-label="Abrir submenu O Mundo" aria-expanded="false" aria-controls="world-submenu">▾</button>
-        <div class="world-submenu" id="world-submenu"><a href="mundo.html">Uma breve história de Pindorama</a></div>
-      </div>
-      <a href="divindades.html#conteudo">Divindades</a><button class="ancestry-open active" type="button"
-        aria-haspopup="dialog">Ancestralidades &#9662;</button>
-      <a href="#tracos">Traços Ancestrais</a>
-      <button id="search-open" type="button" aria-label="Pesquisar no livro">⌕</button>
-    </nav>
+<a href="index.html">Início</a>
+<div class="world-menu"><a href="mundo.html">O Mundo</a><button class="world-toggle" type="button" aria-label="Abrir submenu O Mundo" aria-expanded="false" aria-controls="world-submenu">▾</button><div class="world-submenu" id="world-submenu"><a href="mundo.html">Uma breve história de Pindorama</a></div></div>
+<div class="ancestry-menu current"><a href="ancestralidades.html" aria-current="location">Ancestralidades</a><button class="ancestry-open" type="button" aria-label="Escolher ancestralidade" aria-haspopup="dialog">▾</button></div>
+<a href="divindades.html#conteudo">Divindades</a>
+<details class="chapters-menu"><summary>Capítulos</summary><div class="chapters-submenu"><a href="mundo.html">O mundo de Pindorama</a><a href="ancestralidades.html">Ancestralidades</a><span aria-disabled="true">Classes<small>Em desenvolvimento</small></span><a href="divindades.html#conteudo">Divindades</a><span aria-disabled="true">Magia e Confluência<small>Em desenvolvimento</small></span><span aria-disabled="true">Regras do jogo<small>Em desenvolvimento</small></span><span aria-disabled="true">Bestiário<small>Em desenvolvimento</small></span><span aria-disabled="true">Aventuras<small>Em desenvolvimento</small></span></div></details>
+<a href="#tracos">Traços Ancestrais</a>
+<button id="search-open" type="button" aria-label="Pesquisar no livro">⌕</button></nav>
     <div class="page">
-      <img class="top-ornament" src="assets/ancestralidades/candango/moldura.webp" width="1500" height="641" decoding="async" alt="" aria-hidden="true">
+      <img class="top-ornament" src="assets/ancestralidades/candango/moldura-candangos.screen.webp" srcset="assets/ancestralidades/candango/moldura-candangos.small.webp 720w, assets/ancestralidades/candango/moldura-candangos.screen.webp 1500w" sizes="(max-width:1500px) 100vw, 1500px" width="1500" height="492" decoding="async" alt="" aria-hidden="true">
 <div class="layout">
         <main id="candango">
           <header class="ancestry-heading">
-            <h1><span class="ancestry-name">Candangos</span><img src="assets/ancestralidades/candango/titulo.webp" width="900" height="276" decoding="async" alt="" aria-hidden="true"></h1>
+            <h1><span class="ancestry-name">Candangos</span><img src="assets/ancestralidades/candango/titulo-candangos.screen.webp" srcset="assets/ancestralidades/candango/titulo-candangos.small.webp 720w, assets/ancestralidades/candango/titulo-candangos.screen.webp 1100w" sizes="(max-width:768px) calc(100vw - 32px), 720px" width="1100" height="330" decoding="async" alt="" aria-hidden="true"></h1>
           </header>
           <p class="epigraph" id="epigraph"><em>“Meu amigo, onde come um, comem dois. Onde dorme um, dormem três. Mas se vier aperrear os meus, vai descobrir que até bicho pequeno sabe fazer estrago.”</em><br><span>— Provérbio candango.</span></p>
           <div class="story-layout">
-            <figure class="characters" data-gallery="candango"><img src="assets/ancestralidades/candango/guerreiro.webp" width="656" height="730" decoding="async" alt="Guerreiro candango com lança e escudo de madeira."></figure>
+            <figure class="characters" data-gallery="candango"><img src="assets/ancestralidades/candango/guerreiro-rato.webp" width="667" height="730" decoding="async" alt="Guerreiro candango de cabelos cacheados, com lança, escudo de madeira, orelhas e cauda de rato."></figure>
             <div class="story" id="story">
 <p>Pouco se sabe sobre a origem dos Candangos. Os primeiros relatos de sua existência remontam aos tempos das grandes disputas territoriais entre os lusinos e os povos de Pindorama, quando inúmeras comunidades foram obrigadas a abandonar suas terras. Acredita-se que, em meio a essas grandes migrações, a Confluência tenha possibilitado o surgimento desses encantados em diferentes regiões. Entretanto, nem mesmo os mais antigos Candangos conhecem ao certo a história de sua ancestralidade.</p>
 <p>De estatura pouco menor que a dos humanos e geralmente franzinos, possuem orelhas e caudas semelhantes às dos ratos, dos quais compartilham os sentidos aguçados, a agilidade e uma extraordinária capacidade de adaptação. Dotados de grande desenvoltura e inteligência prática, são conhecidos por encontrar soluções engenhosas para as mais diversas adversidades.</p>

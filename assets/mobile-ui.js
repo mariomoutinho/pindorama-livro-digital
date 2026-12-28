@@ -17,13 +17,16 @@
   window.PindoramaIcons = icon;
   document.body.classList.add('has-mobile-ui');
   const onWorld = document.body.classList.contains('world-page');
+  const editorial = document.body.classList.contains('editorial-page');
+  const onHome = document.body.classList.contains('home-page');
   function makeDock(sheet = false) {
     const dock = document.createElement('nav');
     dock.className = 'mobile-dock' + (sheet ? ' sheet-dock' : '');
     dock.setAttribute('aria-label', sheet ? 'Navegação do painel de povos' : 'Navegação do livro');
     const items = [
       ['home','Início','index.html#inicio'], ['world','Mundo','mundo.html'],
-      ['peoples','Povos',null], ['divine','Deuses','divindades.html#conteudo'], ['traits','Traços',onWorld ? 'index.html#tracos' : '#tracos']
+      ['peoples','Povos',null], ['divine','Deuses','divindades.html#conteudo'],
+      ['traits',editorial ? 'Capítulos' : 'Traços',editorial ? (onHome ? '#capitulos' : 'index.html#capitulos') : document.querySelector('#tracos') ? '#tracos' : 'floratas.html#tracos']
     ];
     for (const [section,label,href] of items) {
       const item = document.createElement(href ? 'a' : 'button');
@@ -63,6 +66,16 @@
   let feedbackTimer;
   const notify = message => { clearTimeout(feedbackTimer); feedback.textContent = message; feedback.classList.add('is-visible'); feedbackTimer = setTimeout(() => feedback.classList.remove('is-visible'),3500); };
   const storageKey = 'pindorama:reading:' + location.pathname;
+  if (document.body.classList.contains('floratas-page')) {
+    try {
+      const base = location.pathname.replace(/floratas\.html$/, '');
+      const legacyKeys = ['pindorama:reading:' + base + 'index.html', 'pindorama:reading:' + base];
+      const legacy = legacyKeys.map(key => localStorage.getItem(key)).find(Boolean);
+      if (legacy && !localStorage.getItem(storageKey)) localStorage.setItem(storageKey, legacy);
+      // Depois de transferido, esquecer a posição não deve importar o marcador antigo novamente.
+      if (localStorage.getItem(storageKey)) legacyKeys.forEach(key => localStorage.removeItem(key));
+    } catch { /* A migração é opcional se o armazenamento não estiver disponível. */ }
+  }
   // IDs estáveis permitem retomar depois de mudar a largura da tela.
   const blocks = [...document.querySelectorAll('main .story p, main .trait, main .chapter-section p')];
   blocks.forEach((block,index) => { if (!block.id) block.id = 'reading-block-'+index; });
@@ -105,7 +118,7 @@
     const reading = scrollY > 100;
     document.body.classList.toggle('is-reading', reading); top.hidden = scrollY < 360;
     const traits = document.querySelector('#tracos');
-    const section = document.body.classList.contains('divindades-page') ? 'divine' : traits && traits.getBoundingClientRect().top < innerHeight*.6 ? 'traits' : onWorld ? 'world' : 'peoples';
+    const section = onHome ? 'home' : document.body.classList.contains('divindades-page') ? 'divine' : traits && traits.getBoundingClientRect().top < innerHeight*.6 ? 'traits' : onWorld ? 'world' : 'peoples';
     document.querySelectorAll('.mobile-dock').forEach(nav => {
       nav.querySelectorAll('[data-section]').forEach(item => {
         const active = item.dataset.section === (nav.classList.contains('sheet-dock') ? 'peoples' : section);

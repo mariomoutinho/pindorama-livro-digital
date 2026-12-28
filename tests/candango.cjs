@@ -2,7 +2,7 @@
 const checkGallery = require('./gallery-assertions.cjs');
 require('./browser.cjs')(async ({viewport,navigate,evaluate,until,key,delay,command,screenshot}) => {
  for (const width of [360,768,1440,1902]) {
-  await viewport(width); await navigate('index.html#floratas');
+  await viewport(width); await navigate('floratas.html#floratas');
   assert.equal(await evaluate(`document.querySelector('#ancestry-index a[href="candango.html#candango"]')?.textContent`),'Candango');
   await evaluate(`document.querySelector('.ancestry-open').click();document.querySelector('#ancestry-index a[href="candango.html#candango"]').click()`);
   await until(`location.pathname.endsWith('/candango.html') && document.querySelector('.gallery-image')?.naturalWidth>0`);
@@ -10,7 +10,7 @@ require('./browser.cjs')(async ({viewport,navigate,evaluate,until,key,delay,comm
   assert.equal(await evaluate(`document.documentElement.scrollWidth<=innerWidth`),true);
   const border=await evaluate(`(()=>{const page=document.querySelector('.page').getBoundingClientRect(),frame=document.querySelector('.page > .top-ornament').getBoundingClientRect(),heading=document.querySelector('.ancestry-heading').getBoundingClientRect();return {pageWidth:page.width,width:frame.width,height:frame.height,left:frame.left-page.left,right:frame.right-page.right,titleBelowCrown:heading.top>=frame.top+frame.width*.082};})()`);
   assert.ok(Math.abs(border.width-border.pageWidth)<1&&Math.abs(border.left)<1&&Math.abs(border.right)<1,'Moldura preenche a largura do pergaminho');
-  assert.ok(Math.abs(border.height-border.width*641/1500)<1,'Moldura mantém a proporção original');
+  assert.ok(Math.abs(border.height-border.width*492/1500)<1,'Nova moldura mantém a proporção original');
   assert.equal(border.titleBelowCrown,true,'Título fica abaixo do ornamento central');
   assert.equal(await evaluate(`(()=>{const frame=document.querySelector('.page > .top-ornament').getBoundingClientRect(),inset=frame.width*.08;return [...document.querySelectorAll('.epigraph,#story p')].every(block=>{const r=block.getBoundingClientRect();return r.top>=frame.bottom||(r.left>=frame.left+inset&&r.right<=frame.right-inset);});})()`),true,'Texto permanece dentro da área livre da moldura');
   assert.equal(await evaluate(`parseFloat(getComputedStyle(document.querySelector('#story p')).fontSize)>=18`),true,'Texto mantém tamanho legível');
@@ -21,9 +21,11 @@ require('./browser.cjs')(async ({viewport,navigate,evaluate,until,key,delay,comm
   assert.ok(icons.every(icon=>icon.alt===''&&icon.width===264&&icon.height===264));
   assert.equal(await evaluate(`document.querySelectorAll('[data-gallery="candango"] figcaption').length`),0,'Galeria sem nomes visíveis');
   assert.equal(await evaluate(`document.querySelector('#ancestry-index [aria-current=page]').textContent`),'Candango');
-  const dimensions=[[656,730],[895,730],[841,730],[537,730],[478,730],[712,730]];
+  const dimensions=[[667,730],[667,730],[841,730],[537,730],[478,730],[712,730]];
   for(let i=0;i<dimensions.length;i++) {
-   assert.deepEqual(await evaluate(`(async()=>{const image=new Image();image.src=document.querySelector('[data-gallery]').ancestryGallery.buttons[${i}].firstElementChild.currentSrc;await image.decode();return [image.naturalWidth,image.naturalHeight]})()`),dimensions[i]);
+   const resource=await evaluate(`(async()=>{const image=new Image();image.src=document.querySelector('[data-gallery]').ancestryGallery.buttons[${i}].firstElementChild.currentSrc;await image.decode();return {src:image.src,dimensions:[image.naturalWidth,image.naturalHeight]}})()`);
+   if(i===1)assert.match(resource.src,/feiticeiro-rato-vento-verde(?:\.small)?\.webp$/);
+   assert.deepEqual(resource.dimensions,i===1&&resource.src.endsWith('.small.webp')?[329,360]:dimensions[i]);
    assert.equal(await evaluate(`getComputedStyle(document.querySelector('.gallery-image')).objectFit`),'contain');
   }
   assert.equal(await evaluate(`document.querySelector('.gallery-toggle')`),null,'Botão de pausa removido');
@@ -33,10 +35,10 @@ require('./browser.cjs')(async ({viewport,navigate,evaluate,until,key,delay,comm
    await evaluate(`document.querySelector('#search-dialog [data-close]').click()`);
   }
   assert.equal(await evaluate(`document.querySelector('a[href="#tracos"]').hash`),'#tracos');
-  assert.equal(await evaluate(`document.querySelector('#ancestry-index a[href="index.html#floratas"]').textContent`),'Floratas');
+  assert.equal(await evaluate(`document.querySelector('#ancestry-index a[href="floratas.html#floratas"]').textContent`),'Floratas');
   await evaluate(`document.querySelector('a[href="#tracos"]').click()`); await until(`location.hash==='#tracos'`);
-  await evaluate(`document.querySelector('.ancestry-open').click();document.querySelector('#ancestry-index a[href="index.html#floratas"]').click()`);
-  await until(`location.pathname.endsWith('/index.html') && location.hash==='#floratas' && document.querySelector('#story p')`);
+  await evaluate(`document.querySelector('.ancestry-open').click();document.querySelector('#ancestry-index a[href="floratas.html#floratas"]').click()`);
+  await until(`location.pathname.endsWith('/floratas.html') && location.hash==='#floratas' && document.querySelector('#story p')`);
   await navigate('candango.html#candango'); await until(`document.querySelector('.gallery-image')?.naturalWidth>0`);
   await evaluate(`(async()=>{const images=[...document.querySelectorAll('img[loading="lazy"]')];images.forEach(image=>image.loading='eager');await Promise.all(images.map(image=>image.decode()));})()`);
   await evaluate(`window.scrollTo({top:0,behavior:'instant'});document.activeElement.blur()`); await delay(250);
