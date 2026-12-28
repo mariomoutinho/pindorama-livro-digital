@@ -1,0 +1,8 @@
+.jaguaretes-page .masthead {height:clamp(150px,12.7vw,190px);background-image:url('ancestralidades/kai-porah/kit/banner.screen.webp');background-position:center}
+.jaguaretes-page .layout{padding-top:clamp(130px,12vw,180px)}
+.jaguaretes-page .ancestry-heading{margin-left:auto;margin-right:auto}
+.jaguaretes-page .epigraph{margin-left:clamp(32px,6vw,90px);font-style:normal}
+.jaguaretes-page .jag-icon{object-fit:contain;background:none;border:0}
+.jaguaretes-page .trait p{margin-left:0}
+@media(max-width:768px){.jaguaretes-page .masthead,.jaguaretes-page.has-mobile-ui .masthead{background-image:url('ancestralidades/kai-porah/kit/banner.small.webp')}.jaguaretes-page .layout{padding-top:85px}.jaguaretes-page .ancestry-heading{width:calc(100% - 72px)}.jaguaretes-page .epigraph{margin-left:32px;margin-right:32px}}
+.jaguaretes-page .trait h3:after{content:" "}

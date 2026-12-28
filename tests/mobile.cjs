@@ -16,7 +16,7 @@ require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,tap,key
     await evaluate(`document.querySelector('.mobile-dock:not(.sheet-dock) [data-section=peoples]').focus();document.querySelector('.mobile-dock:not(.sheet-dock) [data-section=peoples]').click()`);
     await delay(250);
     assert.equal(await evaluate(`document.querySelector('#ancestry-dialog').open&&document.documentElement.classList.contains('dialog-active')`),true);
-    assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li').length`),15);assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index a').length`),await evaluate(`Object.keys(ANCESTRALIDADE_LINKS).length`),'Disponibilidade preservada');
+    assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li').length`),16);assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index a').length`),await evaluate(`Object.keys(ANCESTRALIDADE_LINKS).length`),'Disponibilidade preservada');
     assert.equal(await evaluate(`document.querySelector('#ancestry-index a[aria-current=page]').textContent`),'Floratas');
     await evaluate(`document.querySelector('#ancestry-filter').value='curinqueas';document.querySelector('#ancestry-filter').dispatchEvent(new Event('input'))`);
     assert.equal(await evaluate(`document.querySelectorAll('#ancestry-index li:not([hidden])').length`),1,'Busca sem acentos');

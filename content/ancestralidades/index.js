@@ -7,6 +7,7 @@ window.ANCESTRALIDADES = [
   "Floratas",
   "Goiazi",
   "Iakaré",
+  "Jaguaretês",
   "Kai’porah",
   "Muiraquitãs",
   "Oiára",
@@ -21,6 +22,7 @@ window.ANCESTRALIDADE_LINKS = {
   'Candango': 'candango.html#candango',
   'Confluídos': 'confluidos.html#confluidos',
   'Floratas': 'index.html#floratas',
+  'Jaguaretês': 'jaguaretes.html#jaguaretes',
   'Kai’porah': 'kai-porah.html#kai-porah',
   'Muiraquitãs': 'muiraquitas.html#muiraquitas'
 };

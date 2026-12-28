@@ -1,0 +1,51 @@
+[
+  {
+    "file": "personagem-01",
+    "width": 298,
+    "height": 658,
+    "smallWidth": 190,
+    "smallHeight": 420
+  },
+  {
+    "file": "personagem-02",
+    "width": 334,
+    "height": 610,
+    "smallWidth": 230,
+    "smallHeight": 420
+  },
+  {
+    "file": "personagem-03",
+    "width": 250,
+    "height": 646,
+    "smallWidth": 163,
+    "smallHeight": 420
+  },
+  {
+    "file": "personagem-04",
+    "width": 273,
+    "height": 652,
+    "smallWidth": 176,
+    "smallHeight": 420
+  },
+  {
+    "file": "personagem-05",
+    "width": 325,
+    "height": 636,
+    "smallWidth": 215,
+    "smallHeight": 420
+  },
+  {
+    "file": "personagem-06",
+    "width": 302,
+    "height": 436,
+    "smallWidth": 291,
+    "smallHeight": 420
+  },
+  {
+    "file": "personagem-07",
+    "width": 235,
+    "height": 505,
+    "smallWidth": 195,
+    "smallHeight": 420
+  }
+]
