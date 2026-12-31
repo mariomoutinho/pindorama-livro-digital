@@ -42,7 +42,7 @@ const dialogs=`<dialog id="ancestry-dialog" aria-labelledby="ancestry-title"><di
 function document(page,title,description,main){return `<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="${description}"><meta name="theme-color" content="#263521"><title>${title} | Pindorama RPG</title>
 ${page==='index.html'?`<script src="assets/legacy-floratas.js"></script><link rel="preload" as="image" href="${escape(art.cover.src)}" imagesrcset="${escape(coverSrcset)}" imagesizes="(max-width:1500px) 100vw, 1500px" fetchpriority="high">`:''}
-<link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/mobile.css"><link rel="stylesheet" href="assets/book-navigation.css"><link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/mobile.css"><link rel="stylesheet" href="assets/book-navigation.css"><link rel="stylesheet" href="assets/home.css"><link rel="stylesheet" href="assets/theme-natureza.css">
 <script src="content/ancestralidades/index.js" defer></script><script src="content/capitulos.js" defer></script><script src="assets/navigation.js" defer></script><script src="assets/editorial.js" defer></script><script src="assets/mobile-ui.js" defer></script></head>
 <body class="editorial-page ${page==='index.html'?'home-page':'ancestralidades-page'}"><a class="skip" href="#conteudo">Ir para o conteúdo</a><div class="book" id="inicio">
 <header class="masthead"><a class="brand" href="index.html" aria-label="Pindorama — página inicial"><img src="assets/marca.webp" width="58" height="58" alt=""><span>PINDORAMA<small>RPG DE FANTASIA BRASILEIRA</small></span></a></header>
@@ -61,6 +61,7 @@ for(const page of fs.readdirSync(root).filter(file=>file.endsWith('.html')&&!['i
  html=html.replace(/<div class="brand">([\s\S]*?)<\/div>/, '<a class="brand" href="index.html" aria-label="Pindorama — página inicial">$1</a>');
  html=html.replaceAll('index.html#tracos','floratas.html#tracos');
  if(!html.includes('assets/book-navigation.css'))html=html.replace('</head>','<link rel="stylesheet" href="assets/book-navigation.css"></head>');
+ if(!html.includes('assets/theme-natureza.css'))html=html.replace('</head>','<link rel="stylesheet" href="assets/theme-natureza.css"></head>');
  if(page==='floratas.html')html=html.replace('<body>','<body class="floratas-page" data-ancestry="Floratas">');
  fs.writeFileSync(path.join(root,page),html);
 }

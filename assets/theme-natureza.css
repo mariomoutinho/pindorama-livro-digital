@@ -1,0 +1,29 @@
+﻿/* Sistema compartilhado: madeira, fibras e pergaminho de Pindorama. */
+:root{--nature-forest:#263a24;--nature-wood:#52271a;--nature-copper:#8b4725;--nature-gold:#bd8b46;--nature-paper:#f1deb5;--nature-ink:#392719}
+:focus-visible{outline:3px solid #a84f1f;outline-offset:3px}
+.topbar{background:linear-gradient(180deg,#674027,#3d2419);border-color:#bd8b46;box-shadow:inset 0 1px #e4be76}
+.topbar a[aria-current=page],.topbar .current{background:#694025}
+.masthead:after{content:'';position:absolute;inset:auto 0 0;height:clamp(22px,4vw,55px);background:url('ui/barra-ornamental.webp') center bottom/100% 100% no-repeat;pointer-events:none}
+.masthead .brand,.header-search{z-index:1}
+.editorial-paper,.page{background-color:var(--nature-paper)}
+.cover:before{border-color:#a77c40;outline-color:#a77c40}
+.editorial-intro:before,.contents-heading:before{content:'';height:32px;width:min(100%,400px);background:url('ui/divisor.webp') center/contain no-repeat}
+.ancestry-preview{border:1px solid #af8e57;border-radius:8px;background:#f5e5c266;box-shadow:inset 0 0 24px #a77c401c;padding:14px;transition:transform .2s ease,box-shadow .2s ease}
+.ancestry-preview:hover,.ancestry-preview:focus-visible{transform:translateY(-3px);box-shadow:0 5px 16px #603c242b}
+.traits,dialog{border-color:var(--nature-gold);box-shadow:inset 0 0 28px #8b47251c,0 6px 20px #301b1733}
+@media(max-width:768px){
+ .mobile-dock{background:linear-gradient(180deg,#684027,#3a2117);border-color:#bd8b46;box-shadow:inset 0 1px #f3d49288,0 5px 16px #21120880}
+ .mobile-dock svg{display:none}
+ .mobile-dock [data-section]:after{content:'';order:-1;display:block;width:29px;height:29px;background:center/contain no-repeat}
+ .mobile-dock [data-section=home]:after{background-image:url('ui/icons/inicio.webp')}
+ .mobile-dock [data-section=world]:after{background-image:url('ui/icons/mundo.webp')}
+ .mobile-dock [data-section=peoples]:after{background-image:url('ui/icons/ancestralidades.webp')}
+ .mobile-dock [data-section=traits]:after{background-image:url('ui/icons/capitulos.webp')}
+ .mobile-dock [data-section=divine] svg{display:block}
+ .mobile-dock [data-section=divine]:after{display:none}
+ .mobile-dock .is-active{background:#a473384f;box-shadow:inset 0 0 9px #f4ce8055}
+ .header-search svg{visibility:hidden}
+ .header-search{background:#3a2117 url('ui/icons/pesquisa.webp') center/contain no-repeat}
+ #ancestry-dialog{border-color:#a77943;box-shadow:inset 0 8px 25px #a7794329,0 -8px 28px #251c2444}
+}
+@media(prefers-reduced-motion:reduce){.ancestry-preview{transition:none}.ancestry-preview:hover,.ancestry-preview:focus-visible{transform:none}}
