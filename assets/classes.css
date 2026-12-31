@@ -8,3 +8,5 @@
 @media(prefers-reduced-motion:reduce){.class-paper *{scroll-behavior:auto}}
 .level-number{position:relative;isolation:isolate;background:none;border:0;transform:none}
 .level-number:before{content:'';position:absolute;inset:2px;z-index:-1;transform:rotate(45deg);background:#37522c;border:2px solid #b69652}
+.level-milestone details{border:2px solid #9c763c;background:#f5e5c2}.power summary span{display:flex;flex-direction:column;gap:6px}.power summary small{font-size:13px;font-weight:normal;line-height:1.35;color:#5d4b30}.reference-box{margin:18px 0;border:1px solid #9b7b46;background:#f4e4c2}.reference-box summary{min-height:44px;padding:12px;color:#31502c;font-weight:bold;cursor:pointer}.reference-box>div{padding:0 16px 12px}.reference-box section{border-top:1px solid #c1a676;padding-top:8px}.reference-box h4{font-size:19px;color:#34502c;margin:12px 0}.reference-box section .class-icon{float:right}.class-accordions details{scroll-margin-top:135px}.ability-link{color:#31502c;text-decoration:underline}
+.power,.reference-box{scroll-margin-top:135px}
