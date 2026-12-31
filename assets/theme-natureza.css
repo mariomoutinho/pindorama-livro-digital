@@ -1,4 +1,4 @@
-﻿/* Sistema compartilhado: madeira, fibras e pergaminho de Pindorama. */
+/* Sistema compartilhado: madeira, fibras e pergaminho de Pindorama. */
 :root{--nature-forest:#263a24;--nature-wood:#52271a;--nature-copper:#8b4725;--nature-gold:#bd8b46;--nature-paper:#f1deb5;--nature-ink:#392719}
 :focus-visible{outline:3px solid #a84f1f;outline-offset:3px}
 .topbar{background:linear-gradient(180deg,#674027,#3d2419);border-color:#bd8b46;box-shadow:inset 0 1px #e4be76}
@@ -27,3 +27,5 @@
  #ancestry-dialog{border-color:#a77943;box-shadow:inset 0 8px 25px #a7794329,0 -8px 28px #251c2444}
 }
 @media(prefers-reduced-motion:reduce){.ancestry-preview{transition:none}.ancestry-preview:hover,.ancestry-preview:focus-visible{transform:none}}
+
+.floratas-page .florata-medallion{background:none;object-fit:contain}

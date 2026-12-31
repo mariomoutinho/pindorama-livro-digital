@@ -1,6 +1,6 @@
-﻿const assert=require('node:assert/strict');
+const assert=require('node:assert/strict');
 require('./browser.cjs')(async({viewport,navigate,evaluate,screenshot})=>{
- const pages=['index.html','ancestralidades.html','humanos.html','floratas.html','kai-porah.html','muiraquitas.html','candango.html','confluidos.html','jaguaretes.html','oiaras.html','matuyus.html','mundo.html','divindades.html'];
+ const pages=['index.html','ancestralidades.html','humanos.html','iakares.html','floratas.html','kai-porah.html','muiraquitas.html','candango.html','confluidos.html','jaguaretes.html','oiaras.html','matuyus.html','mundo.html','divindades.html'];
  for(const width of [320,375,390,430,768,1024,1440]){
   await viewport(width);
   for(const page of pages){await navigate(page);assert.equal(await evaluate('document.documentElement.scrollWidth > innerWidth'),false,page+' em '+width);}

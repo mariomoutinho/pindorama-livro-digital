@@ -15,7 +15,7 @@
 .oiaras-page .trait {border-color:#b5b68b}
 .oiaras-page .trait h3 {color:#174650}
 .oiaras-page .trait p {margin-left:0}
-.oiaras-page .oiaras-medallion {background:radial-gradient(circle at 36% 30%,#347877,#1b4951 65%,#12323c 72%,transparent 73%);color:#e2c789;border-radius:50%}
+.oiaras-page .oiaras-medallion {background:none;object-fit:contain}
 @media(max-width:768px){
  .oiaras-page .masthead,.oiaras-page.has-mobile-ui .masthead {background-image:url('ancestralidades/kai-porah/kit/banner.small.webp')}
  .oiaras-page.has-mobile-ui .masthead {height:var(--mobile-header-height)}

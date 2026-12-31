@@ -1,4 +1,4 @@
-﻿const assert = require('node:assert/strict');
+const assert = require('node:assert/strict');
 const checkGallery = require('./gallery-assertions.cjs');
 require('./browser.cjs')(async ({viewport,navigate,evaluate,until,key,delay,command,screenshot}) => {
  for (const width of [360,768,1440,1902]) {
@@ -18,6 +18,8 @@ require('./browser.cjs')(async ({viewport,navigate,evaluate,until,key,delay,comm
   assert.equal(await evaluate(`document.querySelectorAll('#traits-list .trait').length`),4);
   const icons=await evaluate(`(async()=>{const icons=[...document.querySelectorAll('.candango-trait-icon')];icons.forEach(icon=>icon.loading='eager');await Promise.all(icons.map(icon=>icon.decode()));return icons.map(icon=>({src:icon.getAttribute('src'),alt:icon.alt,width:icon.naturalWidth,height:icon.naturalHeight}));})()`);
   assert.equal(icons.length,4); assert.equal(new Set(icons.map(icon=>icon.src)).size,4);
+  assert.deepEqual(icons.map(icon=>icon.src.split('/').pop()),['sobrevivente-implacavel.webp','espelunqueiro.webp','pequenos-ligeiros.webp','faro.webp']);
+  assert.ok(icons.every(icon=>icon.src.includes('/candango/emblemas/')));
   assert.ok(icons.every(icon=>icon.alt===''&&icon.width===264&&icon.height===264));
   assert.equal(await evaluate(`document.querySelectorAll('[data-gallery="candango"] figcaption').length`),0,'Galeria sem nomes visíveis');
   assert.equal(await evaluate(`document.querySelector('#ancestry-index [aria-current=page]').textContent`),'Candango');

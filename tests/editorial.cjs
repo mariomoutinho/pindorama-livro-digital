@@ -3,10 +3,10 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const root=path.resolve(__dirname,'..'),catalog={};
 vm.runInNewContext(fs.readFileSync(path.join(root,'content/ancestralidades/index.js'),'utf8'),{window:catalog});
 const floratas=fs.readFileSync(path.join(root,'floratas.html'),'utf8');
-const old=execFileSync('git',['-c','safe.directory='+root.replaceAll('\\','/'),'show','HEAD:index.html'],{cwd:root,encoding:'utf8'});
-const main=html=>html.match(/<main id="floratas">[\s\S]*?<\/main>/)[0];
+const old=execFileSync('git',['-c','safe.directory='+root.replaceAll('\\','/'),'show','HEAD:floratas.html'],{cwd:root,encoding:'utf8'});
+const main=html=>html.replace(/\r\n/g,'\n').match(/<main id="floratas">[\s\S]*?<\/main>/)[0];
 assert.equal(main(floratas),main(old),'Floratas: HTML do conteúdo, imagens, molduras e galeria preservado integralmente');
-assert.equal(floratas.match(/<div class="page">[\s\S]*?<footer>/)[0],old.match(/<div class="page">[\s\S]*?<footer>/)[0],'Molduras superior e inferior e toda a área de leitura preservadas');
+assert.equal(floratas.replace(/\r\n/g,'\n').match(/<div class="page">[\s\S]*?<footer>/)[0],old.replace(/\r\n/g,'\n').match(/<div class="page">[\s\S]*?<footer>/)[0],'Molduras superior e inferior e toda a área de leitura preservadas');
 // Links relativos funcionam em qualquer subdiretório do GitHub Pages.
 for(const page of ['index.html','ancestralidades.html','floratas.html']){
  const html=fs.readFileSync(path.join(root,page),'utf8');
@@ -18,7 +18,7 @@ for(const page of ['index.html','ancestralidades.html','floratas.html']){
  }
 }
 require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,key,screenshot,delay,artifacts})=>{
- const pages=['index.html','ancestralidades.html','floratas.html','mundo.html','divindades.html','candango.html','confluidos.html','kai-porah.html','muiraquitas.html','jaguaretes.html','oiaras.html','matuyus.html'];
+ const pages=['index.html','ancestralidades.html','floratas.html','mundo.html','divindades.html','candango.html','confluidos.html','kai-porah.html','muiraquitas.html','jaguaretes.html','oiaras.html','matuyus.html','iakares.html'];
  for(const width of [320,390,768,1024,1440,1920]){
   await viewport(width);
   for(const page of ['index.html','ancestralidades.html']){

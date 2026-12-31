@@ -5,7 +5,9 @@ FLORATAS.paragraphs.forEach(text => { const p = document.createElement('p'); p.t
 const list = document.querySelector('#traits-list');
 FLORATAS.traits.forEach((trait,i) => {
   const article = document.createElement('article'); article.className = 'trait'; article.id = 'traco-'+(i+1);
-  const icon = document.createElement('span'); icon.className = 'medallion medallion-'+i; icon.setAttribute('aria-hidden','true');
+  const icon = document.createElement('img'); icon.className = 'medallion florata-medallion';
+  icon.src = 'assets/ancestralidades/floratas/emblemas/'+['fotossintese','lamina-da-mata','protecao-da-mata','conexao-com-a-natureza'][i]+'.webp';
+  icon.width = 264; icon.height = 264; icon.loading = 'lazy'; icon.decoding = 'async'; icon.alt = ''; icon.setAttribute('aria-hidden','true');
   const body = document.createElement('div'); const heading = document.createElement('h3'); heading.textContent = trait.title+'.';
   const p = document.createElement('p');
   if (i === 1) { const pieces = trait.text.split(/(Controlar Plantas|Controlar Madeira)/g); pieces.forEach(piece => { if (/^Controlar (Plantas|Madeira)$/.test(piece)) { const em=document.createElement('em'); em.textContent=piece; p.append(em); } else p.append(document.createTextNode(piece)); }); } else p.textContent=trait.text;

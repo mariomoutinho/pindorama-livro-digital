@@ -1,0 +1,152 @@
+{
+  "personagens/cuca": {
+    "screen": {
+      "file": "personagens/cuca.screen.webp",
+      "width": 495,
+      "height": 520
+    },
+    "small": {
+      "file": "personagens/cuca.small.webp",
+      "width": 380,
+      "height": 399
+    }
+  },
+  "personagens/guerreiro": {
+    "screen": {
+      "file": "personagens/guerreiro.screen.webp",
+      "width": 485,
+      "height": 520
+    },
+    "small": {
+      "file": "personagens/guerreiro.small.webp",
+      "width": 380,
+      "height": 407
+    }
+  },
+  "personagens/xama": {
+    "screen": {
+      "file": "personagens/xama.screen.webp",
+      "width": 485,
+      "height": 500
+    },
+    "small": {
+      "file": "personagens/xama.small.webp",
+      "width": 380,
+      "height": 392
+    }
+  },
+  "personagens/cacadora": {
+    "screen": {
+      "file": "personagens/cacadora.screen.webp",
+      "width": 395,
+      "height": 475
+    },
+    "small": {
+      "file": "personagens/cacadora.small.webp",
+      "width": 380,
+      "height": 457
+    }
+  },
+  "personagens/rustico": {
+    "screen": {
+      "file": "personagens/rustico.screen.webp",
+      "width": 440,
+      "height": 500
+    },
+    "small": {
+      "file": "personagens/rustico.small.webp",
+      "width": 380,
+      "height": 432
+    }
+  },
+  "personagens/sacerdotisa": {
+    "screen": {
+      "file": "personagens/sacerdotisa.screen.webp",
+      "width": 355,
+      "height": 510
+    },
+    "small": {
+      "file": "personagens/sacerdotisa.small.webp",
+      "width": 355,
+      "height": 510
+    }
+  },
+  "personagens/cangaceiro": {
+    "screen": {
+      "file": "personagens/cangaceiro.screen.webp",
+      "width": 386,
+      "height": 500
+    },
+    "small": {
+      "file": "personagens/cangaceiro.small.webp",
+      "width": 380,
+      "height": 492
+    }
+  },
+  "moldura-iakares": {
+    "screen": {
+      "file": "moldura-iakares.screen.webp",
+      "width": 1200,
+      "height": 172
+    },
+    "small": {
+      "file": "moldura-iakares.small.webp",
+      "width": 600,
+      "height": 86
+    }
+  },
+  "titulo-iakares": {
+    "screen": {
+      "file": "titulo-iakares.screen.webp",
+      "width": 1000,
+      "height": 316
+    },
+    "small": {
+      "file": "titulo-iakares.small.webp",
+      "width": 500,
+      "height": 158
+    }
+  },
+  "emblemas/mandibulas": {
+    "screen": {
+      "file": "emblemas/mandibulas.screen.webp",
+      "width": 264,
+      "height": 251
+    }
+  },
+  "emblemas/couraca": {
+    "screen": {
+      "file": "emblemas/couraca.screen.webp",
+      "width": 264,
+      "height": 256
+    }
+  },
+  "emblemas/semiaquatico": {
+    "screen": {
+      "file": "emblemas/semiaquatico.screen.webp",
+      "width": 264,
+      "height": 251
+    }
+  },
+  "emblemas/emboscada": {
+    "screen": {
+      "file": "emblemas/emboscada.screen.webp",
+      "width": 264,
+      "height": 254
+    }
+  },
+  "emblemas/giro": {
+    "screen": {
+      "file": "emblemas/giro.screen.webp",
+      "width": 264,
+      "height": 259
+    }
+  },
+  "emblemas/sangue-frio": {
+    "screen": {
+      "file": "emblemas/sangue-frio.screen.webp",
+      "width": 264,
+      "height": 253
+    }
+  }
+}

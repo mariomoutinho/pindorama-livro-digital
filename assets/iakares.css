@@ -1,0 +1,8 @@
+﻿.iakares-page{--wine:#60412a;--olive:#3d5735;--gold:#a77c40}
+.iakares-page .page{background:#ead2a3 url('pergaminho-continuo.svg') repeat}
+.iakares-page .layout{max-width:1200px;padding-top:clamp(65px,8vw,115px)}
+.iakares-page .iakares-frame{width:100%;height:auto}
+.iakares-page .ancestry-heading{width:min(100%,760px);margin:0 auto 24px}
+.iakares-page .epigraph{max-width:780px;margin:0 auto 24px}
+.iakares-page .trait img.medallion{background:none;object-fit:contain}
+@media(max-width:768px){.iakares-page .layout{padding-top:clamp(55px,12vw,85px)}.iakares-page .ancestry-heading{width:90%}.iakares-page .epigraph{margin-inline:8px}}
