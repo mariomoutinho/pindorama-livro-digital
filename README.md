@@ -14,7 +14,7 @@ Validação da reorganização: `node tests/editorial.cjs`, além dos testes exi
 
 ## Títulos das ancestralidades
 
-Os Matuyús estão em `matuyus.html`, com sete traços oficiais e apenas as três artes aprovadas pelo autor. Sua galeria usa a variante optativa com imagem principal e miniaturas, sem legendas ou controles de reprodução; as esteiras das demais ancestralidades permanecem iguais. O [guia dos arquivos, fontes e preparação](assets/ancestralidades/matuyus/README.md) registra a implementação e os WebP. Validação: `node tests/matuyus.cjs`.
+Os Matuyús estão em `matuyus.html`, com sete traços oficiais e apenas as três artes aprovadas pelo autor. Sua galeria usa a esteira contínua compartilhada, sem legendas ou controles de reprodução, entre a epígrafe e o texto. O [guia dos arquivos, fontes e preparação](assets/ancestralidades/matuyus/README.md) registra a implementação e os WebP. Validação: `node tests/matuyus.cjs`.
 
 Floratas e Kai’porah usam as artes completas fornecidas pelo autor em `assets/ancestralidades/cabecalhos/`, com versões WebP responsivas e originais PNG preservados. Não há outro galho ou nome sobreposto. `assets/ancestry-heading.css` controla a apresentação e mantém o nome acessível em um `span.ancestry-name` dentro do `h1`, junto à imagem decorativa (`alt=""`). Para novas páginas, siga esse mesmo cabeçalho e escolha o arquivo correspondente em `ANCESTRALIDADE_CABECALHOS`, no índice oficial. Os 15 cabeçalhos estão preparados; somente as páginas com conteúdo implementado são publicadas.
 
