@@ -20,6 +20,7 @@ window.ANCESTRALIDADE_LINKS = {
   'Candango': 'candango.html#candango',
   'Confluídos': 'confluidos.html#confluidos',
   'Floratas': 'floratas.html#floratas',
+  'Humano': 'humanos.html#humanos',
   'Jaguaretês': 'jaguaretes.html#jaguaretes',
   'Kai’porah': 'kai-porah.html#kai-porah',
   'Matuyús': 'matuyus.html#matuyus',

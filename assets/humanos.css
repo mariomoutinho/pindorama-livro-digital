@@ -1,0 +1,6 @@
+﻿.humanos-page .ancestry-heading h1 img{width:min(100%,800px)}
+.humanos-page .top-ornament{width:100%;height:auto}
+.humanos-page .trait .human-icon{width:76px;height:76px;flex:0 0 76px;object-fit:contain}
+.humanos-page .heritage-options{margin:0;padding:0;list-style:none}
+.humanos-page .heritage-options .trait{padding-left:1em}
+@media(max-width:600px){.humanos-page .trait .human-icon{width:52px;height:52px;flex-basis:52px}}
