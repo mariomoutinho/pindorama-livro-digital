@@ -1,7 +1,7 @@
 /* Extensões locais dos componentes usados pelos Floratas. */
 .kaiporah-page .epigraph{font-style:normal}
 .kaiporah-page .characters{width:43%}
-.kaiporah-page .kai-medallion{background:radial-gradient(circle,#f7df98 0%,#d6ac57 56%,#967031 65%,#e9ca7d 69%,transparent 71%);color:#755020}
+.kaiporah-page .kai-medallion{background:none;object-fit:contain}
 .kaiporah-page .trait p{margin-left:0}
 .kaiporah-page .trait h3:after{content:' '}
 .kaiporah-page .masthead{height:clamp(150px,12.7vw,190px);background-image:url('ancestralidades/kai-porah/kit/banner.screen.webp');background-position:center}
