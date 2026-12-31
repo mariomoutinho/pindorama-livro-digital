@@ -3,7 +3,7 @@
 window.PINDORAMA_CAPITULOS = [
   {id:'mundo', title:'O mundo de Pindorama', description:'História, territórios, povos e conflitos.', href:'mundo.html'},
   {id:'ancestralidades', title:'Ancestralidades', description:'Conheça os diferentes povos e suas origens.', href:'ancestralidades.html'},
-  {id:'classes', title:'Classes', description:'Os caminhos que cada personagem pode trilhar.'},
+  {id:'classes', title:'Classes', description:'Os caminhos dos aventureiros de Pindorama.', href:'classes.html'},
   {id:'divindades', title:'Divindades', description:'O sagrado, as crenças e os poderes concedidos.', href:'divindades.html#conteudo'},
   {id:'magia-confluencia', title:'Magia e Confluência', description:'As forças sobrenaturais que transformam Pindorama.'},
   {id:'regras', title:'Regras do jogo', description:'Atributos, perícias, combate e progressão.'},

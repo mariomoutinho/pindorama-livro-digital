@@ -32,7 +32,7 @@ require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,key,scr
    if(page==='index.html'){
     assert.equal(await evaluate(`document.querySelector('h1').textContent`),'PINDORAMA');
     assert.equal(await evaluate(`document.querySelectorAll('.chapter-entry').length`),8);
-    assert.equal(await evaluate(`document.querySelectorAll('a.chapter-content').length`),3);
+    assert.equal(await evaluate(`document.querySelectorAll('a.chapter-content').length`),4);
     assert.equal(await evaluate(`document.querySelector('.cover-actions>a').getAttribute('href')`),'#capitulos');
     assert.equal(await evaluate(`document.querySelector('.pending-action').textContent`),'Criar personagemEm desenvolvimento');
     assert.equal(await evaluate(`document.querySelector('main .story')`),null);
@@ -52,8 +52,8 @@ require('./browser.cjs')(async({command,evaluate,until,navigate,viewport,key,scr
   await viewport(1440);await navigate(page);
   assert.equal(await evaluate(`document.querySelector('.brand').getAttribute('href')`),'index.html',page+' marca retorna à capa');
   assert.equal(await evaluate(`document.querySelector('.topbar>a').getAttribute('href')`),'index.html');
-  assert.equal(await evaluate(`document.querySelectorAll('.chapters-submenu>a').length`),3);
-  assert.equal(await evaluate(`document.querySelectorAll('.chapters-submenu>span[aria-disabled]').length`),5);
+  assert.equal(await evaluate(`document.querySelectorAll('.chapters-submenu>a').length`),4);
+  assert.equal(await evaluate(`document.querySelectorAll('.chapters-submenu>span[aria-disabled]').length`),4);
   await evaluate(`document.querySelector('.chapters-menu summary').click();document.querySelector('.chapters-menu summary').focus()`);
   assert.equal(await evaluate(`document.querySelector('.chapters-menu').open`),true);await key('Escape');
   assert.equal(await evaluate(`document.querySelector('.chapters-menu').open`),false);

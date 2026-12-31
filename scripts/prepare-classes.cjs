@@ -1,0 +1,5 @@
+// Recortes retangulares dos ícones com fundo de pergaminho da prancha fornecida.
+const fs=require('fs'),path=require('path'),withBrowser=require('../tests/browser.cjs');
+const root=path.resolve(__dirname,'..'),source=fs.readFileSync(path.join(root,'assets/classes/xama/prancha-original.png')).toString('base64');
+const names=['vida','mana','pericias','proficiencias','sabedoria','espiritual','poder','natureza','agua','percepcao','arvore'];
+withBrowser(async({command})=>{const result=await command('Runtime.evaluate',{awaitPromise:true,returnByValue:true,expression:`(async()=>{let i=new Image();i.src='data:image/png;base64,${source}';await i.decode();return ${JSON.stringify(names)}.map((name,n)=>{let c=document.createElement('canvas');c.width=84;c.height=78;c.getContext('2d').drawImage(i,18+n*93,713,84,78,0,0,84,78);return [name,c.toDataURL('image/webp',.88)]})})()`});if(result.exceptionDetails)throw Error(JSON.stringify(result.exceptionDetails));for(const [name,data] of result.result.value)fs.writeFileSync(path.join(root,'assets/classes/shared/icons',name+'.webp'),Buffer.from(data.split(',')[1],'base64'));}).catch(e=>{console.error(e);process.exitCode=1});
