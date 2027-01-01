@@ -1,0 +1,527 @@
+Guerreiro
+“A força pode decidir um golpe, mas é o conhecimento que decide uma batalha.” — Provérbio guerreiro.
+
+Entre os diferentes povos de Pindorama, inúmeras tradições de combate foram desenvolvidas ao longo dos séculos. Algumas nasceram da necessidade de proteger comunidades e territórios, outras surgiram das guerras entre nações, das disputas por recursos ou da busca pelo aperfeiçoamento individual. Aqueles que dedicam suas vidas ao domínio das armas e ao aprimoramento das técnicas de combate são conhecidos como guerreiros.
+
+Entre os Unhabás e os Tapuias, conhecimentos marciais são transmitidos de geração em geração, preservando técnicas de combate com tacapes, lanças, arcos e outras armas. Os Muiraquitãs combinam seus conhecimentos de metalurgia com o desenvolvimento de técnicas de combate armado. Os Iakarés cultivam tradições guerreiras nas quais os confrontos físicos ocupam um importante papel cultural. Entre os Cáucazis, escolas de esgrima e instituições militares formam combatentes especializados em diferentes estilos de luta. Cada povo possui suas próprias tradições marciais, desenvolvidas de acordo com sua história, seus conhecimentos e suas necessidades.
+
+O que distingue o guerreiro dos demais combatentes é sua dedicação ao estudo e à prática da arte do combate. Conhecer as propriedades de uma arma, reconhecer os movimentos de um adversário, identificar falhas em sua defesa e compreender o momento adequado para atacar ou recuar são conhecimentos tão importantes quanto a força necessária para empunhar uma arma. Através do treinamento e da experiência, o guerreiro desenvolve a capacidade de adaptar suas técnicas às circunstâncias de cada confronto.
+
+Não existe um único caminho para alcançar a maestria marcial. Enquanto alguns guerreiros dedicam suas vidas ao domínio de uma única arma, outros buscam desenvolver habilidades com diferentes armamentos. Há aqueles que privilegiam a precisão e a velocidade de seus movimentos, os que se especializam em técnicas defensivas e os que empregam armas pesadas para desferir golpes devastadores. Outros dedicam-se ao estudo das estratégias militares, das formações de combate e da condução de tropas.
+
+A condição de guerreiro não está necessariamente associada à honra, à lealdade ou a qualquer código moral. Entre eles encontram-se defensores de comunidades, soldados, mercenários, conquistadores, guardas, mestres de armas e duelistas. Alguns colocam seus conhecimentos a serviço de grandes causas, enquanto outros buscam riquezas, reconhecimento, poder ou simplesmente a satisfação de superar seus próprios limites.
+
+Muitos guerreiros tornam-se aventureiros, encontrando em suas jornadas oportunidades de conhecer novas armas, enfrentar adversários extraordinários e aprender técnicas desconhecidas. O contato com diferentes culturas permite que seus conhecimentos ultrapassem as fronteiras das tradições nas quais foram instruídos, possibilitando a criação de estilos próprios de combate e o desenvolvimento de técnicas que poderão ser transmitidas às gerações futuras.
+
+Os mais experientes alcançam tamanha maestria que seus feitos desafiam os limites considerados possíveis para um combatente comum. São capazes de enfrentar criaturas colossais, resistir a ferimentos devastadores, antecipar movimentos adversários e superar inimigos dotados de capacidades sobrenaturais. Seus nomes tornam-se conhecidos entre exércitos, comunidades e escolas de combate, e suas técnicas podem sobreviver durante séculos, mesmo após suas mortes.
+
+Em um mundo onde sacerdotes realizam milagres, xamãs convocam espíritos e feiticeiros manifestam poderes extraordinários, os guerreiros demonstram que o conhecimento, a disciplina e o aperfeiçoamento das próprias capacidades também são caminhos para alcançar feitos lendários.
+Características de classe
+Pontos de Vida. Um guerreiro começa com 20 PV + Constituição e ganha 5 PV + Constituição por nível subsequente.
+
+Pontos de Mana. 3 PM por nível.
+
+Perícias. Luta (For), Pontaria (Des) e Fortitude (Con), mais três à sua escolha entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Guerra (Int), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab) e Reflexos (Des).
+
+Proficiências. Armas marciais, armaduras pesadas e escudos.
+
+Natureza das habilidades. As técnicas marciais do guerreiro, ainda que capazes de produzir efeitos extraordinários, não são consideradas mágicas, salvo quando expressamente indicado.
+Habilidades de classe
+Ataque Especial — 1º nível
+Quando faz um ataque, você pode gastar 1 PM para receber +4 no teste de ataque ou na rolagem de dano.
+
+A cada quatro níveis, você pode gastar +1 PM para aumentar o bônus em +4. Você pode dividir esse bônus igualmente entre o teste de ataque e a rolagem de dano.
+
+No 5º nível, o bônus máximo aumenta para +8; no 9º nível, para +12; no 13º nível, para +16; e no 17º nível, para +20.
+Aprimoramentos do Ataque Especial — 1º nível
+Seu conhecimento marcial permite desenvolver técnicas capazes de modificar os efeitos de seus Ataques Especiais.
+
+No 1º nível, você aprende dois aprimoramentos do Ataque Especial à sua escolha.
+
+No 5º, 9º, 13º e 17º níveis, aprende dois aprimoramentos adicionais, totalizando dez aprimoramentos adquiridos através da progressão natural da classe.
+
+Você deve cumprir os pré-requisitos dos aprimoramentos escolhidos.
+
+Você também pode aprender aprimoramentos adicionais utilizando suas escolhas de Poder de Guerreiro.
+
+Quando realiza um Ataque Especial, pode combinar diferentes aprimoramentos, pagando seus respectivos custos adicionais em PM e respeitando seu limite de gasto de PM.
+
+Cada aprimoramento pode ser aplicado apenas uma vez por ataque, salvo indicação contrária.
+Posturas de Combate — 1º nível
+Seu treinamento marcial permite assumir diferentes posturas de combate, adaptando suas técnicas ofensivas e defensivas às circunstâncias da batalha.
+
+No 1º nível, você aprende três posturas de combate à sua escolha.
+
+No 5º, 9º, 13º e 17º níveis, aprende duas posturas adicionais.
+
+Assumir uma postura exige uma ação de movimento e 2 PM. Seus efeitos permanecem até o final da cena, salvo indicação contrária.
+
+Você pode manter apenas uma postura ativa por vez. Assumir uma nova postura encerra imediatamente a anterior.
+
+Você deve cumprir os requisitos de equipamento de uma postura para receber seus benefícios.
+Poder de Guerreiro — 2º nível
+No 2º nível e a cada nível subsequente, você escolhe um poder de guerreiro à sua escolha, desde que cumpra seus pré-requisitos.
+
+Você pode utilizar essa escolha para adquirir um poder convencional de guerreiro ou aprender um aprimoramento adicional do Ataque Especial.
+
+Os poderes adquiridos dessa maneira são independentes das posturas e dos aprimoramentos recebidos automaticamente através da progressão da classe.
+Durão — 3º nível
+Sua resistência física e sua experiência em combate permitem que você suporte ferimentos que seriam devastadores para outros combatentes.
+
+Quando sofre dano, você pode gastar 3 PM para reduzi-lo à metade.
+Transição Marcial — 5º nível
+Sua experiência permite alternar entre diferentes técnicas de combate sem comprometer seus movimentos ofensivos ou defensivos.
+
+Uma vez por rodada, enquanto estiver mantendo uma postura de combate, você pode assumir outra postura conhecida como uma ação livre em seu turno, pagando seu custo normalmente.
+Ataque Extra — 6º nível
+Sua maestria com as armas permite realizar sucessivos ataques com velocidade e precisão.
+
+Uma vez por rodada, quando utiliza a ação agredir, você pode gastar 2 PM para realizar um ataque adicional.
+Economia de Movimentos — 11º nível
+Após anos de treinamento e experiência, assumir diferentes posturas de combate torna-se um movimento natural.
+
+O custo em PM para assumir uma postura de combate é reduzido em 1 PM, até o mínimo de 1 PM.
+Maestria Marcial — 17º nível
+Seu domínio das técnicas marciais permite combinar diferentes estilos de combate, empregando simultaneamente conhecimentos que guerreiros menos experientes seriam incapazes de conciliar.
+
+Você pode manter duas posturas de combate simultaneamente, desde que cumpra os requisitos de ambas.
+
+Caso uma postura impeça determinada ação ou movimentação, a outra não elimina essa restrição.
+
+Bônus numéricos concedidos pelas duas posturas à mesma característica não se acumulam, prevalecendo o maior.
+Mestre das Artes Marciais — 20º nível
+Você alcançou o ápice do conhecimento marcial. Sua compreensão das armas, dos movimentos e das técnicas de combate permite adaptar seu estilo de luta instantaneamente às circunstâncias da batalha.
+
+Você conhece todas as posturas de combate da classe.
+
+No início de cada cena de combate, pode assumir gratuitamente até duas posturas, sem gastar ações ou PM para sua ativação básica.
+
+Além disso, uma vez por rodada, pode substituir uma de suas posturas ativas por outra conhecida, sem gastar ações ou PM para sua ativação básica.
+
+Aprimoramentos e efeitos adicionais das posturas continuam exigindo seus custos normais.
+Posturas de Combate
+Aríete Implacável
+Ao assumir esta postura, você recebe +2 em testes de ataque realizados durante investidas, além do bônus normal da investida.
+
+Para cada 2 PM adicionais gastos ao assumir esta postura, aumente esse bônus em +1.
+
+Além disso, suas investidas causam +2d8 pontos de dano contra construtos e objetos.
+
+Você precisa se deslocar pelo menos 3 metros durante seu turno para manter esta postura ativa.
+Castigo de Ferro
+Uma vez por rodada, quando um aliado adjacente sofrer um ataque corpo a corpo, você pode gastar 1 PM para realizar um ataque contra a criatura responsável, desde que ela esteja ao alcance de sua arma.
+Chamariz
+Enquanto mantiver esta postura, inimigos que iniciarem seus turnos em alcance curto devem realizar um teste de Vontade (CD Carisma).
+
+Se falharem, suas ações hostis que tenham uma criatura como alvo deverão priorizar você, desde que possam alcançá-lo.
+
+Uma criatura que passar no teste fica imune a esta postura até o final da cena.
+
+Efeito mental.
+Foco de Batalha
+Sempre que um inimigo realizar um ataque contra você, independentemente de acertar ou errar, você recebe 1 PM temporário.
+
+Você pode receber uma quantidade máxima de PM temporários por cena igual ao seu nível de guerreiro.
+
+Esses pontos desaparecem ao final da cena.
+Muralha Intransponível
+Para assumir esta postura, você precisa estar empunhando um escudo.
+
+Você recebe +1 na Defesa e em testes de Reflexos. Para cada 2 PM adicionais gastos ao assumir esta postura, aumente esses bônus em +1.
+
+Quando sofrer um efeito que permita um teste de Reflexos para reduzir o dano à metade, você não sofre nenhum dano caso seja bem-sucedido.
+
+Enquanto mantiver esta postura, seu deslocamento é reduzido para 3 metros.
+Torre Inabalável
+Você assume uma posição defensiva que o torna imune a efeitos que tentem deslocá-lo involuntariamente, sejam eles mundanos ou mágicos.
+
+Você soma sua Constituição à Defesa e pode substituir testes de Reflexos e Vontade por testes de Fortitude.
+
+Enquanto mantiver esta postura, você não pode se deslocar voluntariamente.
+Lâmina Voraz
+Você concentra seus esforços na potência dos ataques, sacrificando parte de sua capacidade defensiva.
+
+Enquanto mantiver esta postura, recebe +4 nas rolagens de dano com armas, mas sofre –2 na Defesa.
+
+Para cada 2 PM adicionais gastos ao assumir esta postura, aumente o bônus de dano em +2.
+Guarda do Duelista
+Você assume uma postura que privilegia movimentos precisos e a proteção oferecida pela própria arma.
+
+Enquanto estiver empunhando uma arma corpo a corpo leve ou ágil e mantendo uma das mãos livre, recebe +2 na Defesa e +1 na margem de ameaça de seus ataques com essa arma.
+Presas Gêmeas
+Você assume uma postura especializada no combate com duas armas.
+
+Enquanto estiver empunhando duas armas e utilizando o poder Ambidestria, não sofre a penalidade de –2 nos testes de ataque imposta por esse poder.
+
+Além disso, quando acertar os dois ataques concedidos pela Ambidestria contra uma mesma criatura, o segundo ataque causa +1d6 pontos de dano.
+
+Pré-requisito: Ambidestria.
+Olhar do Predador
+Você controla sua respiração e seus movimentos, concentrando-se na precisão dos disparos.
+
+Enquanto estiver utilizando uma arma de ataque à distância, recebe +2 nos testes de ataque e ignora as penalidades impostas por cobertura leve.
+
+Caso não tenha se deslocado durante seu turno, também recebe +1 na margem de ameaça dos ataques à distância realizados nesse turno.
+Domínio do Território
+Você utiliza o alcance de sua arma para controlar o espaço ao seu redor e dificultar a movimentação dos adversários.
+
+Enquanto estiver empunhando uma arma corpo a corpo, o espaço dentro do alcance de seus ataques é considerado terreno difícil para seus inimigos.
+
+Uma vez por rodada, quando um inimigo entrar voluntariamente nesse alcance, você pode gastar 1 PM para realizar um ataque contra ele.
+Retaliação
+Você mantém sua atenção voltada para os erros cometidos por seus adversários.
+
+Uma vez por rodada, quando uma criatura errar um ataque corpo a corpo contra você, pode gastar 1 PM para realizar imediatamente um ataque contra ela, desde que esteja ao alcance de sua arma.
+
+Esse ataque recebe +2 no teste de ataque.
+Quebra de Guarda
+Você direciona seus golpes para comprometer o equilíbrio, a postura e a capacidade defensiva dos adversários.
+
+Você recebe +2 em testes de manobras de combate.
+
+Uma vez por rodada, quando realizar com sucesso uma manobra de combate contra uma criatura, pode gastar 1 PM para deixá-la desprevenida até o início do seu próximo turno.
+Passos da Batalha
+Você assume uma postura dinâmica, utilizando deslocamentos rápidos para evitar ataques e alcançar posições vantajosas.
+
+Você recebe +3 metros de deslocamento e ignora terreno difícil não mágico.
+
+Sempre que se deslocar pelo menos 3 metros voluntariamente durante seu turno, recebe +2 na Defesa até o início do seu próximo turno.
+Golpe Demolidor
+Você emprega todo o peso de sua arma para superar as proteções inimigas.
+
+Enquanto estiver empunhando uma arma corpo a corpo de duas mãos, seus ataques ignoram 5 pontos de redução de dano.
+
+Além disso, o multiplicador de crítico dessa arma aumenta em +1.
+
+Pré-requisito: 5º nível de guerreiro.
+Aprimoramentos do Ataque Especial
+Os aprimoramentos representam técnicas ofensivas desenvolvidas pelo guerreiro ao longo de sua vida. Diferentemente das posturas, que modificam seu comportamento durante o combate, os aprimoramentos são aplicados individualmente aos ataques realizados.
+Ataque Preciso
+Quando realiza um Ataque Especial, você pode gastar 1 PM adicional para rolar dois dados no teste de ataque e utilizar o melhor resultado.
+Ataque Brutal
+Quando realiza um Ataque Especial, você pode gastar 1 PM adicional para acrescentar um dado de dano do mesmo tipo e tamanho dos dados de dano da arma utilizada.
+Ataque Penetrante
+Quando realiza um Ataque Especial, você pode gastar 1 PM adicional para ignorar 10 pontos de redução de dano do alvo.
+Ataque Impactante
+Quando realiza um Ataque Especial, você pode gastar 1 PM adicional para empurrar o alvo 1,5 metro para cada 10 pontos de dano causado.
+Ataque Ameaçador
+Quando realiza um Ataque Especial, você pode gastar 1 PM adicional para obrigar a criatura atingida a realizar um teste de Vontade (CD Força ou Destreza, conforme o atributo utilizado no ataque).
+
+Se falhar, a criatura fica abalada por uma rodada.
+
+Cada criatura pode ser afetada por este aprimoramento apenas uma vez por cena.
+Ataque Desarmante
+Quando realiza um Ataque Especial corpo a corpo, você pode gastar 1 PM adicional para realizar uma manobra desarmar contra o alvo, caso acerte o ataque.
+
+A manobra não exige uma ação adicional, mas requer seu próprio teste.
+Ataque Derrubador
+Quando realiza um Ataque Especial corpo a corpo, você pode gastar 1 PM adicional para realizar uma manobra derrubar contra o alvo, caso acerte o ataque.
+
+A manobra não exige uma ação adicional, mas requer seu próprio teste.
+Ataque Vislumbrante
+Quando realiza um Ataque Especial, você pode gastar 1 PM adicional para deixar a criatura atingida desprevenida até o final do seu próximo turno.
+Ataque de Longo Alcance
+Quando realiza um Ataque Especial com uma arma de ataque à distância, você pode gastar 1 PM adicional para aumentar o alcance da arma em um passo durante esse ataque.
+Ataque Perseguidor
+Quando realiza um Ataque Especial com uma arma de ataque à distância, você pode gastar 1 PM adicional para ignorar as penalidades impostas por camuflagem leve e cobertura leve.
+Ataque Letal
+Quando realiza um Ataque Especial, você pode gastar 2 PM adicionais para aumentar a margem de ameaça da arma em +2 durante esse ataque.
+
+Pré-requisito: 5º nível de guerreiro.
+Ataque Destruidor
+Quando realiza um Ataque Especial, você pode gastar 2 PM adicionais para aumentar o multiplicador de crítico da arma em +1 durante esse ataque.
+
+Pré-requisito: 5º nível de guerreiro.
+Ataque Atordoante
+Quando realiza um Ataque Especial, você pode gastar 2 PM adicionais para obrigar a criatura atingida a realizar um teste de Fortitude (CD Força ou Destreza, conforme o atributo utilizado no ataque).
+
+Se falhar, a criatura fica atordoada por uma rodada.
+
+Cada criatura pode ser afetada por este aprimoramento apenas uma vez por cena.
+
+Pré-requisito: 5º nível de guerreiro.
+Ataque Amplo
+Quando realiza um Ataque Especial corpo a corpo, você pode gastar 3 PM adicionais para atingir todas as criaturas ao alcance de sua arma, incluindo aliados.
+
+Faça um único teste de ataque e compare seu resultado com a Defesa de cada criatura.
+
+Todos os aprimoramentos utilizados nesse Ataque Especial são aplicados a todas as criaturas atingidas, sem custos adicionais.
+
+Caso algum aprimoramento permita um teste de resistência, cada criatura atingida deverá realizar seu próprio teste.
+
+Pré-requisito: 5º nível de guerreiro.
+Ataque Repartidor
+Quando realiza um Ataque Especial, você pode gastar 1 PM adicional para reduzir a Defesa da criatura atingida em –2 até o final da cena.
+
+Esse efeito é cumulativo, mas a penalidade máxima não pode ultrapassar seu nível de guerreiro.
+
+Pré-requisito: 5º nível de guerreiro.
+Ataque Elemental
+Seu domínio das técnicas marciais permite produzir efeitos elementais através de seus ataques, sem recorrer à conjuração de magias.
+
+Quando realiza um Ataque Especial, você pode gastar 2 PM adicionais para causar +1d6 pontos de dano elemental, escolhendo um dos seguintes elementos.
+
+Fogo. Causa dano de fogo. A criatura atingida deve realizar um teste de Fortitude. Se falhar, fica em chamas.
+
+Frio. Causa dano de frio. A criatura atingida deve realizar um teste de Fortitude. Se falhar, fica lenta por uma rodada.
+
+Eletricidade. Causa dano de eletricidade. A criatura atingida deve realizar um teste de Fortitude. Se falhar, fica atordoada por uma rodada. Cada criatura pode sofrer essa condição através deste aprimoramento apenas uma vez por cena.
+
+Ácido. Causa dano de ácido. A criatura atingida deve realizar um teste de Fortitude. Se falhar, fica vulnerável por uma rodada.
+
+A CD dos testes de resistência é determinada pela Força ou Destreza, conforme o atributo utilizado no ataque.
+
+Um sucesso no teste de resistência evita a condição, mas não o dano elemental adicional.
+
+O dano produzido por este aprimoramento é considerado não mágico, estando sujeito às imunidades, resistências e vulnerabilidades das criaturas.
+
+Pré-requisito: 5º nível de guerreiro.
+Ataque Debilitante
+Quando realiza um Ataque Especial, você pode gastar 2 PM adicionais para obrigar a criatura atingida a realizar um teste de Fortitude (CD Força ou Destreza, conforme o atributo utilizado no ataque).
+
+Se falhar, fica fraca até o final do seu próximo turno.
+
+Pré-requisito: 5º nível de guerreiro.
+Ataque Incapacitante
+Quando realiza um Ataque Especial, você pode gastar 2 PM adicionais para comprometer a mobilidade do adversário.
+
+A criatura atingida deve realizar um teste de Fortitude (CD Força ou Destreza, conforme o atributo utilizado no ataque). Se falhar, fica lenta por uma rodada.
+
+Pré-requisito: 5º nível de guerreiro.
+Ataque Sangrento
+Quando realiza um Ataque Especial com uma arma que cause dano de corte ou perfuração, você pode gastar 2 PM adicionais para obrigar a criatura atingida a realizar um teste de Fortitude (CD Força ou Destreza, conforme o atributo utilizado no ataque).
+
+Se falhar, fica sangrando.
+
+Pré-requisito: 5º nível de guerreiro.
+Ataque Exaustivo
+Quando realiza um Ataque Especial, você pode gastar 3 PM adicionais para obrigar a criatura atingida a realizar um teste de Fortitude (CD Força ou Destreza, conforme o atributo utilizado no ataque).
+
+Se falhar, fica fatigada até o final da cena.
+
+Cada criatura pode ser afetada por este aprimoramento apenas uma vez por cena.
+
+Pré-requisito: 9º nível de guerreiro.
+Ataque Irresistível
+Quando realiza um Ataque Especial, você pode gastar 3 PM adicionais para ignorar até 20 pontos de redução de dano do alvo.
+
+Esse efeito não se acumula com Ataque Penetrante.
+
+Pré-requisitos: Ataque Penetrante, 9º nível de guerreiro.
+Ataque Avassalador
+Quando realiza um Ataque Especial, você pode gastar 3 PM adicionais para aumentar o dano da arma em dois passos durante esse ataque.
+
+Pré-requisitos: Ataque Brutal, 9º nível de guerreiro.
+Ataque Cirúrgico
+Quando realiza um Ataque Especial, você pode gastar 2 PM adicionais para aumentar em +2 a CD dos testes de resistência exigidos pelos demais aprimoramentos utilizados nesse ataque.
+
+Pré-requisito: 9º nível de guerreiro.
+Ataque Devastador
+Quando realiza um Ataque Especial, você pode gastar 3 PM adicionais para aumentar a margem de ameaça da arma em +2 e seu multiplicador de crítico em +1.
+
+Esses benefícios não se acumulam com Ataque Letal e Ataque Destruidor.
+
+Pré-requisitos: Ataque Letal, Ataque Destruidor, 13º nível de guerreiro.
+Ataque Ricocheteante
+Quando realiza um Ataque Especial com uma arma de arremesso apropriada, você pode gastar 1 PM adicional para fazer com que ela retorne às suas mãos após o ataque.
+
+A trajetória de retorno não pode atravessar obstáculos sólidos.
+
+Pré-requisito: 5º nível de guerreiro.
+Ataque Concentrado
+Você pode realizar um Ataque Especial como uma ação completa, concentrando-se na execução de uma técnica marcial.
+
+Ao fazer isso, o custo total do Ataque Especial e de seus aprimoramentos é reduzido em 2 PM, até o mínimo de 1 PM.
+
+Essa redução não se acumula com Último Esforço.
+
+Pré-requisito: 5º nível de guerreiro.
+Último Esforço
+Quando estiver com um quarto ou menos de seus pontos de vida máximos, o custo de seus Ataques Especiais, incluindo seus aprimoramentos, é reduzido em 2 PM, até o mínimo de 1 PM.
+
+Essa redução não se acumula com Ataque Concentrado.
+
+Pré-requisito: 9º nível de guerreiro.
+Poderes de Guerreiro
+Além dos aprimoramentos do Ataque Especial, o guerreiro pode desenvolver conhecimentos e técnicas que ampliam suas capacidades ofensivas, defensivas e estratégicas.
+Ambidestria
+Se estiver empunhando duas armas, sendo pelo menos uma delas leve, e realizar a ação agredir, você pode fazer dois ataques, um com cada arma.
+
+Se fizer isso, sofre –2 em todos os testes de ataque até o início do seu próximo turno.
+
+Pré-requisito: Des 2.
+Aparar
+Uma vez por rodada, quando for atingido por um ataque, você pode gastar 1 PM para realizar um teste de ataque com um bônus adicional igual ao seu nível de guerreiro.
+
+Se o resultado do seu teste for superior ao resultado do teste de ataque do adversário, você evita o ataque.
+
+Você só pode utilizar este poder enquanto estiver empunhando uma arma corpo a corpo leve ou ágil.
+
+Pré-requisito: Esgrimista.
+Aparada Dupla
+Você pode utilizar Aparar enquanto estiver empunhando duas armas corpo a corpo leves ou ágeis.
+
+Pré-requisitos: Aparar, Ambidestria.
+Arqueiro
+Enquanto estiver utilizando uma arma de ataque à distância, você soma sua Sabedoria às rolagens de dano, limitado pelo seu nível de guerreiro.
+
+Pré-requisito: Sab 1.
+Ataque Reflexo
+Quando uma criatura ao alcance de seus ataques corpo a corpo ficar desprevenida ou se deslocar voluntariamente para fora desse alcance, você pode gastar 1 PM para realizar um ataque corpo a corpo contra ela.
+
+Você pode utilizar este poder apenas uma vez por criatura a cada rodada.
+
+Pré-requisito: Des 1.
+Aumento de Atributo
+Você recebe +1 em um atributo à sua escolha.
+
+Você pode escolher este poder diversas vezes, mas apenas uma vez por patamar para um mesmo atributo.
+Bater e Correr
+Quando realiza uma investida, você pode continuar se deslocando após o ataque, respeitando o limite de deslocamento permitido pela investida.
+
+Além disso, pode gastar 2 PM para realizar uma investida sobre terreno difícil e sem sofrer a penalidade na Defesa normalmente imposta por essa ação.
+Contra-atacar
+Uma vez por rodada, quando uma criatura errar um ataque corpo a corpo contra você, pode gastar 2 PM para realizar um ataque corpo a corpo contra ela, recebendo +2 no teste de ataque.
+Destruidor
+Quando causa dano com uma arma corpo a corpo de duas mãos, você pode rolar novamente quaisquer resultados 1 ou 2 nos dados de dano da arma.
+
+Pré-requisito: For 1.
+Equipamento Padrão
+Quando estiver empunhando uma arma com a qual possua o poder Especialização em Arma e utilizando uma armadura que conceda os benefícios de Especialização em Armadura, os benefícios desses dois poderes são dobrados.
+
+Pré-requisitos: Especialização em Arma, Especialização em Armadura.
+Esgrimista
+Enquanto estiver utilizando uma arma corpo a corpo leve ou ágil, você soma sua Inteligência às rolagens de dano, limitado pelo seu nível de guerreiro.
+
+Pré-requisito: Int 1.
+Especialização em Arma
+Escolha uma arma. Você recebe +2 nas rolagens de dano realizadas com essa arma.
+
+Você pode escolher este poder outras vezes para armas diferentes.
+Especialização em Armadura
+Você recebe redução de dano 5 enquanto estiver utilizando uma armadura pesada.
+
+Pré-requisito: 12º nível de guerreiro.
+Estocada
+Quando realiza um ataque com uma arma corpo a corpo, você pode gastar 1 PM para aumentar o alcance da arma em 1,5 metro durante esse ataque.
+Golpe de Raspão
+Uma vez por rodada, quando erra um ataque, você pode gastar 2 PM para causar metade do dano que causaria caso tivesse acertado.
+
+Efeitos adicionais que dependam do acerto do ataque não são aplicados.
+Golpe Demolidor
+Quando utiliza a manobra quebrar ou realiza um ataque contra um objeto, você pode gastar 2 PM para ignorar sua redução de dano.
+Ímpeto
+Você pode gastar 1 PM para aumentar seu deslocamento em 6 metros durante uma rodada.
+Manobra Ágil
+Escolha uma manobra de combate. Você pode realizar essa manobra como uma ação de movimento.
+Mestre em Arma
+Escolha uma arma com a qual possua o poder Especialização em Arma.
+
+O dano dessa arma aumenta em um passo. Além disso, você pode gastar 2 PM para rolar novamente um teste de ataque recém-realizado com ela.
+
+Pré-requisitos: Especialização em Arma com a arma escolhida, 12º nível de guerreiro.
+Mira Estável
+Quando realiza um ataque à distância com uma arma simples, marcial ou exótica, você não sofre a penalidade de –5 por atacar um adversário envolvido em combate corpo a corpo.
+
+Pré-requisito: Arqueiro.
+Passo Evasivo
+Caso possua espaço suficiente para se movimentar, você pode gastar 1 PM para receber +2 na Defesa até o final da próxima rodada.
+Planejamento Marcial
+Uma vez por dia, você pode gastar uma hora e 3 PM para escolher um poder de guerreiro ou de combate cujos pré-requisitos cumpra.
+
+Você recebe os benefícios desse poder até o próximo dia.
+
+Pré-requisitos: treinado em Guerra, 10º nível de guerreiro.
+Solidez
+Enquanto estiver utilizando um escudo, você aplica o bônus na Defesa concedido pelo escudo aos seus testes de resistência.
+Tornado de Dor
+Você pode gastar uma ação padrão e 2 PM para desferir uma sequência de golpes giratórios contra os inimigos ao seu redor.
+
+A descrição mecânica completa deste poder ainda precisa ser revisada, especialmente sua interação com Ataque Amplo.
+Progressão do Guerreiro
+1º nível. Ataque Especial +4, dois aprimoramentos do Ataque Especial e três Posturas de Combate.
+
+2º nível. Poder de Guerreiro.
+
+3º nível. Durão e Poder de Guerreiro.
+
+4º nível. Poder de Guerreiro.
+
+5º nível. Ataque Especial +8, dois novos aprimoramentos, duas novas posturas, Transição Marcial e Poder de Guerreiro.
+
+6º nível. Ataque Extra e Poder de Guerreiro.
+
+7º nível. Poder de Guerreiro.
+
+8º nível. Poder de Guerreiro.
+
+9º nível. Ataque Especial +12, dois novos aprimoramentos, duas novas posturas e Poder de Guerreiro.
+
+10º nível. Poder de Guerreiro.
+
+11º nível. Economia de Movimentos e Poder de Guerreiro.
+
+12º nível. Poder de Guerreiro.
+
+13º nível. Ataque Especial +16, dois novos aprimoramentos, duas novas posturas e Poder de Guerreiro.
+
+14º nível. Poder de Guerreiro.
+
+15º nível. Poder de Guerreiro.
+
+16º nível. Poder de Guerreiro.
+
+17º nível. Ataque Especial +20, dois novos aprimoramentos, duas novas posturas, Maestria Marcial e Poder de Guerreiro.
+
+18º nível. Poder de Guerreiro.
+
+19º nível. Poder de Guerreiro.
+
+20º nível. Mestre das Artes Marciais e Poder de Guerreiro.
+Resumo da classe
+Posturas disponíveis15
+
+Aprimoramentos disponíveis27
+
+Poderes convencionais24
+
+Total de opções66
+
+
+Guerreiro no 20º nível
+Posturas conhecidas
+
+15
+
+Aprimoramentos gratuitos
+
+10
+
+Poderes de livre escolha
+
+19
+
+Bônus máximo do Ataque Especial
+
++20
+
+Posturas simultâneas
+
+2
+
+
+Observações sobre o desenvolvimento da classe
+Esta é a versão consolidada do Guerreiro até o momento, preservando a descrição narrativa aprovada e incorporando as alterações que discutimos.
+
+Os poderes convencionais foram recuperados do documento de 2024, excluindo aqueles já incorporados aos aprimoramentos do Ataque Especial. classes 2024(2).docx
+ classes 2024(2).docx
+ classes 2024(2).docx
+ classes 2024(2).docx
+ classes 2024(2).docx
+
+
+Mantive como propostas a limitação do atordoamento elétrico, a ausência de escalonamento do Ataque Elemental, a redução de custo do Ataque Devastador e o limite de redução de dano ignorada pelo Ataque Irresistível. Esses detalhes ainda não receberam sua aprovação específica.
+
+Também permanecem pendentes a revisão de Tornado de Dor, a resolução das redundâncias entre determinados poderes e posturas, o desenvolvimento dos poderes de conhecimento marcial e dos poderes que aprimoram diretamente as Posturas de Combate.
+
+Ainda temos espaço para desenvolver uma habilidade automática de 15º nível, caso consideremos necessário, e realizar o balanceamento geral da classe.

@@ -9,3 +9,11 @@ A abertura usa a arte fornecida `Xamã Crocodilo da Floresta Encantada.png`, oti
 O conteúdo atualizado fornecido pelo autor está em `content/classes/xama-oficial.js`, `xama-poderes.js` e `xama-quadros.js`: dez parágrafos, nove habilidades, 28 poderes e dois quadros complementares. A progressão básica inclui Constituição nos PV e Sabedoria nos PM. Os poderes são publicados como autorizados, inclusive as referências a Forma Selvagem e Carisma, para posterior revisão mecânica pelo autor. O trecho incompleto sobre o boi foi registrado no quadro sem criar um custo. As artes individuais dos representantes continuam pendentes de extração satisfatória da prancha opaca.
 
 Validação: `node tests/classes.cjs` e `node tests/editorial.cjs`. O primeiro registra as seis capturas em 390 × 844 px e verifica oito dimensões, filtros, progressão, imagens e navegação sem JavaScript.
+
+## Guerreiro
+
+O texto fornecido está preservado em `content/classes/guerreiro-fonte.txt` e estruturado por `node scripts/parse-guerreiro.cjs` em `content/classes/guerreiro.js`. O item geral “Natureza das habilidades” foi excluído da apresentação, conforme orientação editorial; a regra específica de Ataque Elemental permanece. A fonte inclui 10 habilidades, 15 posturas, 27 aprimoramentos, 24 poderes e 20 níveis. Tornado de Dor conserva a observação oficial de que sua descrição mecânica precisa de revisão.
+
+As artes originais estão em `assets/classes/guerreiro/originais/`. `node scripts/prepare-guerreiro.cjs` cria versões WebP responsivas, recorta os 56 emblemas e gera o mapa em `icones.json`. O script usa as imagens fornecidas na pasta superior do projeto e mantém os originais. Após alterar dados ou assets, execute `node scripts/build-classes.cjs`; ele atualiza o catálogo, a página estática do Guerreiro e o índice de pesquisa. A galeria reaproveita o componente compartilhado e utiliza as versões corrigidas da Jaguaretê e do Candango.
+
+Validação: `node tests/guerreiro.cjs`, `node tests/classes.cjs` e `node tests/editorial.cjs`. As capturas da página estão em `docs/capturas-guerreiro/`.

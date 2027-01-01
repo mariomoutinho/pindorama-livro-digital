@@ -4,6 +4,8 @@ const root=path.resolve(__dirname,'..'),ctx={window:{}};
 vm.runInNewContext(fs.readFileSync(path.join(root,'content/classes/xama.js'),'utf8'),ctx);
 for(const file of ['xama-oficial.js','xama-poderes.js','xama-quadros.js'])vm.runInNewContext(fs.readFileSync(path.join(root,'content/classes',file),'utf8'),ctx);
 ctx.window.PINDORAMA_CLASSES[0].powers=ctx.window.XAMA_PODERES;
+vm.runInNewContext(fs.readFileSync(path.join(root,'content/classes/guerreiro.js'),'utf8'),ctx);
+ctx.window.PINDORAMA_CLASSES.push({...ctx.window.GUERREIRO,hero:{src:'assets/classes/guerreiro/principal.small.webp'}});
 const classes=ctx.window.PINDORAMA_CLASSES,template=fs.readFileSync(path.join(root,'ancestralidades.html'),'utf8');
 const nav=template.match(/<nav class="topbar"[\s\S]*?<\/nav>/)[0],dialogs=template.match(/<dialog id="ancestry-dialog"[\s\S]*<\/dialog>/)[0];
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -12,6 +14,7 @@ const icon=name=>`<img class="class-icon" src="assets/classes/shared/icons/${esc
 const intro=`<header class="class-heading"><p class="folio">Capítulo 03</p><h1>Classes</h1><p>Os caminhos dos aventureiros de Pindorama.</p></header><ul class="class-catalog">${classes.map(c=>`<li><a href="${esc(c.href)}"><img src="${esc(c.catalogImage||c.hero.src)}" width="485" height="500" loading="lazy" alt=""><span><strong>${esc(c.name)}</strong><small>${esc(c.description)}</small><b>Abrir classe →</b></span></a></li>`).join('')}</ul>`;
 fs.writeFileSync(path.join(root,'classes.html'),shell('Classes',intro));
 for(const c of classes){
+ if(c.id!=='xama')continue;
  const p=c.progression;
  const sections=[['visao-geral','Visão geral'],['caracteristicas','Características'],['progressao','Progressão'],['poderes','Poderes']];
  let main=`<div class="class-breadcrumb"><a href="classes.html">← Classes</a></div><header class="class-heading"><p class="folio">Classe de Pindorama</p><h1>${esc(c.name)}</h1><img class="class-hero" src="${esc(c.hero.src)}"${c.hero.small?` srcset="${esc(c.hero.small)} ${c.hero.smallWidth}w, ${esc(c.hero.src)} ${c.hero.width}w" sizes="(max-width:768px) 240px, 360px"`:''} width="${c.hero.width||485}" height="${c.hero.height||500}" fetchpriority="high" alt="${esc(c.hero.alt)}"></header><nav class="class-nav" aria-label="Seções da classe">${sections.map(([id,label],i)=>`<a href="#${id}"${!i?' aria-current="location"':''}>${label}</a>`).join('')}</nav><section class="class-section" id="visao-geral"><h2>Visão geral</h2>${c.introduction.map(p=>`<p>${esc(p)}</p>`).join('')}${c.introductionPending?'<p class="class-pending">Texto oficial completo de apresentação ainda não disponibilizado.</p>':''}<p class="class-pending">Galeria de representantes: artes individuais adicionais ainda não disponibilizadas.</p></section>`;
@@ -23,3 +26,4 @@ for(const c of classes){
  fs.writeFileSync(path.join(root,c.href),shell(c.name,main,'<script defer src="assets/classes.js"></script>'));
 }
 console.log('Páginas de classes geradas: '+classes.map(c=>c.name).join(', '));
+require('./build-guerreiro.cjs');

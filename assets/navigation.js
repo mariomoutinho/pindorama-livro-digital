@@ -126,3 +126,10 @@
   });
   window.PindoramaNavigation = {openPeoples, closePeoples, connect, dismissOutside};
 })();
+
+// Acrescenta o índice de Guerreiro às pesquisas já existentes em cada página.
+document.addEventListener('DOMContentLoaded',()=>{
+ const input=document.querySelector('#search-input'),results=document.querySelector('#search-results');if(!input||!results)return;
+ let dataPromise;const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ input.addEventListener('input',async()=>{const query=norm(input.value.trim());if(!query)return;dataPromise??=fetch('content/classes/guerreiro-busca.json').then(r=>r.ok?r.json():[]).catch(()=>[]);const entries=await dataPromise;if(norm(input.value.trim())!==query)return;results.querySelectorAll('[data-warrior-search]').forEach(e=>e.remove());const matches=entries.filter(e=>norm(e.title+' '+e.text).includes(query));if(matches.length&&!results.children.length)results.textContent='';for(const entry of matches){const a=document.createElement('a'),strong=document.createElement('strong');a.href=entry.href;a.dataset.warriorSearch='';strong.textContent=entry.title;a.append(strong);a.addEventListener('click',()=>document.querySelector('#search-dialog')?.close());results.append(a);}});
+});
