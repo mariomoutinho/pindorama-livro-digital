@@ -4,6 +4,8 @@ O catálogo e a página de classe são gerados como HTML estático, compatível 
 
 A prancha tem fundo opaco e vários elementos sobrepostos. Foram extraídos onze emblemas retangulares com seu fundo de pergaminho. Não foi possível separar com fidelidade os letreiros, personagens, molduras e paisagem sem inventar ou cortar detalhes; a interface usa tipografia, elementos e imagens transparentes existentes como solução provisória. A ilustração transparente reutilizada representa um personagem Iakaré da classe, não uma restrição da classe a essa ancestralidade.
 
+A abertura usa a arte fornecida `Xamã Crocodilo da Floresta Encantada.png`, otimizada em WebP nas larguras de 360 e 720 pixels, com transparência e proporções preservadas. Para recriar as versões, execute `node scripts/prepare-xama-hero.cjs` com o original na pasta superior do projeto ou informe o caminho do arquivo como argumento. O catálogo mantém sua ilustração anterior.
+
 O conteúdo atualizado fornecido pelo autor está em `content/classes/xama-oficial.js`, `xama-poderes.js` e `xama-quadros.js`: dez parágrafos, nove habilidades, 28 poderes e dois quadros complementares. A progressão básica inclui Constituição nos PV e Sabedoria nos PM. Os poderes são publicados como autorizados, inclusive as referências a Forma Selvagem e Carisma, para posterior revisão mecânica pelo autor. O trecho incompleto sobre o boi foi registrado no quadro sem criar um custo. As artes individuais dos representantes continuam pendentes de extração satisfatória da prancha opaca.
 
 Validação: `node tests/classes.cjs` e `node tests/editorial.cjs`. O primeiro registra as seis capturas em 390 × 844 px e verifica oito dimensões, filtros, progressão, imagens e navegação sem JavaScript.
